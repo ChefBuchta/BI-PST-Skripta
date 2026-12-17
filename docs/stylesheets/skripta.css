@@ -89,3 +89,65 @@
 .md-typeset a::after { font-size: inherit; }
 .md-typeset .admonition p > a::after { content: none; }
 .md-typeset .admonition p > a { text-decoration: underline; }
+
+/* The reader uses the section hierarchy and hanging indents of the printed notes. */
+.md-typeset:has(.source-page) {
+  line-height: 1.65;
+  overflow-wrap: break-word;
+}
+.md-typeset:has(.source-page) p:not(.admonition-title) {
+  margin-block: .62em;
+  text-wrap: pretty;
+}
+.md-typeset :is(h1, h2, h3, h4, .admonition-title) {
+  line-height: 1.35;
+  text-wrap: balance;
+}
+.md-typeset .topic-heading {
+  margin-block: 1.45em .35em;
+  font: 600 1.06em/1.4 "Noto Serif", serif !important;
+  letter-spacing: normal;
+}
+.md-typeset .topic-heading strong { font-weight: inherit; }
+.md-typeset .reading-list {
+  list-style: none;
+  margin-block: .6em .9em;
+  padding-inline-start: 1.85em;
+}
+.md-typeset .reading-list > li {
+  position: relative;
+  margin: .32em 0;
+  padding: 0;
+}
+.md-typeset .reading-list .reading-list {
+  margin-block: .3em .65em;
+  padding-inline-start: 1.45em;
+}
+.reading-list .item-marker {
+  position: absolute;
+  inset-inline-end: calc(100% + .5em);
+  color: var(--md-default-fg-color--light);
+  font-variant-numeric: tabular-nums;
+}
+.statement-name { font-size: .85em; }
+.md-typeset p:has(> .source-page:only-child) {
+  display: flex;
+  align-items: center;
+  gap: .65rem;
+  margin: 1.4rem 0 .45rem;
+}
+.md-typeset p:has(> .source-page:only-child)::after {
+  content: "";
+  flex: 1;
+  border-top: 1px solid var(--md-default-fg-color--lightest);
+}
+.md-typeset p > .source-page:only-child { margin: 0; }
+.md-typeset .admonition-title:has(.statement-name) { text-wrap: pretty; }
+.md-typeset .admonition > .reading-list:last-child { margin-bottom: 1em; }
+@media (min-width: 76.25em) {
+  .md-content__inner:has(.source-page) {
+    max-width: 76ch;
+    margin-inline: auto;
+    padding-inline: .8rem;
+  }
+}

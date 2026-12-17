@@ -264,17 +264,78 @@ def safe_text(text: str) -> str:
     return "".join(c for c in text if ord(c) >= 32 or c in "\n\t")
 
 
-def paragraph(group: Group, links: list[dict], skip: dict) -> str:
+def paragraph(lines: list[Line], links: list[dict], skip: dict) -> str:
     parts = []
-    for i, line in enumerate(group.lines):
+    for i, line in enumerate(lines):
         rendered = html_text(line, links, skip.get(id(line), 0))
         # Convert the printed discretionary break to a browser-controlled break.
-        if (i + 1 < len(group.lines) and line.text.endswith("-")
-                and group.lines[i+1].text[:1].islower()):
+        if (i + 1 < len(lines) and line.text.endswith("-")
+                and lines[i+1].text[:1].islower()):
             parts.append(re.sub(r"-(?=(?:</\w+>)*$)", "&shy;", rendered))
         else:
             parts.append(rendered + " ")
-    return "".join(parts).strip()
+    value = "".join(parts).strip()
+    # PDF font runs can split an italic or bold phrase into a tag for every word.
+    for tag in ("em", "strong"):
+        value = re.sub(fr"</{tag}>(\s*)<{tag}>", r"\1", value)
+    tokens = re.split(r"(<[^>]+>)", value)
+    for i in range(0, len(tokens), 2):
+        prose = tokens[i].replace("„ ", "„").replace(" “", "“")
+        tokens[i] = re.sub(r"\b([ksvzouiKaSVZOUAIa]) (?=[^\W\d_]|$)", r"\1 ", prose)
+    return "".join(tokens)
+
+
+ITEM = re.compile(r"^(•|–(?=\s)|(?:[ivx]+|[a-z]|\d+)[)](?=\s)|\d+\.(?=\s))\s*")
+
+
+def subheading(line: Line) -> bool:
+    return (abs(line.rect.x0 - 81) < 2 and bool(line.text.strip())
+            and all("Bold" in span["font"] for span in line.spans if span["text"].strip()))
+
+
+def paragraphs_from(lines: list[Line]) -> list[list[Line]]:
+    paragraphs = []
+    for line in lines:
+        continuation = False
+        if paragraphs and not ITEM.match(line.text) and not subheading(line):
+            previous = paragraphs[-1][-1]
+            first = paragraphs[-1][0]
+            indent = line.rect.x0 - first.rect.x0
+            hanging = ITEM.match(first.text) and 0 <= indent <= 19
+            # A full printed line followed at normal leading can span two PDF blocks.
+            wrapped = (previous.rect.x1 >= 490 and -2 < line.rect.y0 - previous.rect.y1 < 5
+                       and (abs(indent) < 2 or hanging or -19 <= indent < 0))
+            continuation = not subheading(previous) and (line.block == previous.block or wrapped)
+        if continuation:
+            paragraphs[-1].append(line)
+        else:
+            paragraphs.append([line])
+    return paragraphs
+
+
+@dataclass
+class ListItem:
+    marker: str
+    indent: float
+    body: str
+    children: list[ListItem] = field(default_factory=list)
+
+
+def render_list(items: list[ListItem]) -> str:
+    parts = []
+    current = ""
+    for item in items:
+        tag = "ul" if item.marker in {"–", "•"} else "ol"
+        if tag != current:
+            if current:
+                parts.append(f"</{current}>")
+            parts.append(f'<{tag} class="reading-list" role="list">')
+            current = tag
+        parts.append(f'<li><span class="item-marker" aria-hidden="true">{item.marker}</span>'
+                     f'{item.body}{render_list(item.children)}</li>')
+    if current:
+        parts.append(f"</{current}>")
+    return "\n".join(parts)
 
 
 class Reader:
@@ -282,6 +343,7 @@ class Reader:
         self.doc = doc
         self.sections = sections
         self.kind = ""
+        self.section_level = 1
         self.out = []
         self.assets = DOCS / "assets" / "sazba"
         self.assets.mkdir(parents=True, exist_ok=True)
@@ -291,12 +353,15 @@ class Reader:
             self.out.append("</details>" if self.kind == "proof" else "</div>")
             self.kind = ""
 
-    def event(self, event: Event):
+    def event(self, event: Event, page_link: str = ""):
         if event.kind == "end-proof" and self.kind != "proof":
             return
         self.close()
+        if page_link:
+            self.out.append(page_link)
         if event.section:
             s = event.section
+            self.section_level = s.level
             self.out.append(f"{'#' * s.level} {event.label} {{#{s.anchor}}}")
         elif event.kind == "proof":
             self.kind = event.kind
@@ -305,6 +370,42 @@ class Reader:
             self.kind = event.kind
             self.out.append(f'<div class="admonition {self.kind}">'
                             f'<p class="admonition-title">{escape(event.label)}</p>')
+
+    def prose(self, lines: list[Line], links: list[dict], skip: dict):
+        roots = []
+        stack = []
+        for rows in paragraphs_from(lines):
+            first = rows[0]
+            item = ITEM.match(first.text) if id(first) not in skip else None
+            if item:
+                node = ListItem(item[1], first.rect.x0,
+                                paragraph(rows, links, {**skip, id(first): item.end()}))
+                while stack and node.indent < stack[-1].indent + 18:
+                    stack.pop()
+                (stack[-1].children if stack else roots).append(node)
+                stack.append(node)
+                continue
+            if roots:
+                self.out.append(render_list(roots))
+                roots.clear()
+                stack.clear()
+            body = paragraph(rows, links, skip)
+            if not body:
+                continue
+            if (self.kind in KINDS.values() and self.out[-1].endswith("</p>")
+                    and self.out[-1].startswith('<div class="admonition')):
+                name = re.match(r"(\([^<>]+?\)(?:<strong>\.</strong>|\.))\s*", body)
+                if name:
+                    self.out[-1] = (self.out[-1][:-4] + ' <span class="statement-name">'
+                                    + name[1] + "</span></p>")
+                    body = body[name.end():]
+            if len(rows) == 1 and subheading(first) and id(first) not in skip:
+                tag = f"h{self.section_level + 1}"
+                self.out.append(f'<{tag} class="topic-heading">{body}</{tag}>')
+            elif body:
+                self.out.append(f"<p>{body}</p>")
+        if roots:
+            self.out.append(render_list(roots))
 
     def links(self, page: pdf.Page):
         result = []
@@ -329,27 +430,35 @@ class Reader:
         events, headings = events_for(page, lines, drawings, sections)
         lines = [line for line in lines if id(line) not in headings]
         links = self.links(page)
-        self.out.append(f'<a class="source-page" id="strana-{number}" '
-                        f'href="assets/BI-PST-Textbook.pdf#page={number}">Strana {number}</a>')
+        page_link = (f'<a class="source-page" id="strana-{number}" '
+                     f'href="assets/BI-PST-Textbook.pdf#page={number}">Strana {number}</a>')
         image = page.get_pixmap(matrix=pdf.Matrix(SCALE, SCALE)).pil_image()
         events = [Event(BODY_TOP, "continue"), *events, Event(BODY_BOTTOM, "stop")]
         for event, after in zip(events, events[1:]):
-            if event.kind != "continue":
-                self.event(event)
+            groups = groups_for(lines, graphics, event.y, after.y)
+            if event.kind == "continue" and not groups:
+                continue
+            if event.kind != "continue" and not (event.kind == "end-proof" and self.kind != "proof"):
+                self.event(event, page_link)
+            elif page_link:
+                self.out.append(page_link)
+            page_link = ""
             skip_label = event.label if event.kind in {*KINDS.values(), "proof"} else ""
-            for group in groups_for(lines, graphics, event.y, after.y):
-                skip = {}
+            pending = []
+            skip = {}
+            for group in groups:
                 if skip_label:
                     first = next((l for l in group.lines if l.text.startswith(skip_label)), None)
                     if first:
                         skip[id(first)] = len(skip_label)
                         skip_label = ""
                 if native(group):
-                    rendered = paragraph(group, links, skip)
-                    if rendered.strip():
-                        self.out.append(f"<p>{rendered.strip()}</p>")
+                    pending.extend(group.lines)
                 else:
+                    self.prose(pending, links, skip)
+                    pending.clear()
                     self.figure(image, number, group, skip, event.y, after.y)
+            self.prose(pending, links, skip)
 
     def figure(self, image: Image.Image, number: int, group: Group, skip: dict, top: float, bottom: float):
         r = group.rect + (-2.5, -2, 2.5, 2)
