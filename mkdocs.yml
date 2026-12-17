@@ -37,6 +37,9 @@ extra_css:
 nav:
   - Titulní strana a obsah: index.md
   - Organizace předmětu: organizace.md
+  - Zkoušky:
+      - zkousky/index.md
+      - Ukázková písemka: zkousky/ukazkova-pisemka.md
   - 1. Základní pojmy pravděpodobnosti: kapitola-01.md
   - 2. Podmíněná pravděp. a nezávislost: kapitola-02.md
   - 3. Náhodné veličiny: kapitola-03.md
