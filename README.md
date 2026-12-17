@@ -20,6 +20,8 @@ Statický web pro běžný webový server sestavíš příkazem `.\.venv\Scripts
 
 Zkouškové termíny mají vlastní přehled v `docs/zkousky/index.md`. Pro další termín přidej do stejné složky stránku se zadáním, odkaž na ni z přehledu a připiš ji do části Zkoušky v `mkdocs.yml`. Postup každé úlohy patří pod `??? proof "Řešení"` s odsazením čtyř mezer.
 
+Každou větu řešení piš jako samostatnou odrážku. Zápis Ω, dosazení a výsledek dej na vlastní řádky.
+
 Pořadí kapitol, číslování i znění vycházejí z dodaného PDF. Referencí pro navigaci, typografii a vzhled studijních bloků je [AG1](https://github.com/truepeak78/ag1).
 
 Definice mají zelené zvýraznění, příklady žluté a věty modré. Důkaz se otevírá kliknutím na jeho modré záhlaví nebo klávesou Enter.
