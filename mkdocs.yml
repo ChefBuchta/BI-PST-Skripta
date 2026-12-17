@@ -1,0 +1,49 @@
+site_name: BI-PST
+site_description: Pravděpodobnost a statistika – skripta FIT ČVUT
+use_directory_urls: false
+theme:
+  name: material
+  language: cs
+  font: false
+  icon:
+    logo: material/book-open-page-variant
+  features:
+    - navigation.footer
+    - navigation.indexes
+  palette:
+    - scheme: slate
+      primary: indigo
+      accent: light blue
+      toggle:
+        icon: material/weather-sunny
+        name: Přepnout na světlý vzhled
+    - scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/weather-night
+        name: Přepnout na tmavý vzhled
+markdown_extensions:
+  - attr_list
+  - toc
+  - admonition
+  - pymdownx.details
+plugins:
+  - search:
+      lang: [en]
+extra_css:
+  - stylesheets/ag1.css
+  - stylesheets/skripta.css
+nav:
+  - Titulní strana a obsah: index.md
+  - Organizace předmětu: organizace.md
+  - 1. Základní pojmy pravděpodobnosti: kapitola-01.md
+  - 2. Podmíněná pravděp. a nezávislost: kapitola-02.md
+  - 3. Náhodné veličiny: kapitola-03.md
+  - 4. Náhodné vektory: kapitola-04.md
+  - 5. Limitní věty: kapitola-05.md
+  - 6. Základní pojmy statistiky: kapitola-06.md
+  - 7. Bodové odhady: kapitola-07.md
+  - 8. Intervalové odhady: kapitola-08.md
+  - 9. Testování hypotéz: kapitola-09.md
+  - 10. Lineární regrese: kapitola-10.md
