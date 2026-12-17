@@ -11,11 +11,11 @@
 <div class="admonition example"><p class="admonition-title">Příklady 3.2.</p>
 
 <ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">•</span>Počítání (indikátor) hlav při hodech mincí: <em>X</em>(hlava) = 1<em>, X</em>(orel) = 0.</li>
-<li><span class="item-marker" aria-hidden="true">•</span>Moje výhra při hře s mincí: <em>X</em>(hlava) = 1<em>, X</em>(orel) = −1.</li>
-<li><span class="item-marker" aria-hidden="true">•</span>Pro hráče na pokerovém turnaji je zajímavé kolik vyhrál v dané hře.</li>
-<li><span class="item-marker" aria-hidden="true">•</span>Můžeme sledovat maximální hodnotu, která padla v <em>n</em> hodech kostkou.</li>
-<li><span class="item-marker" aria-hidden="true">•</span>Můžeme měřit výšku náhodně vybraného člověka.</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Počítání (indikátor) hlav při hodech mincí: <em>X</em>(hlava) = 1<em>, X</em>(orel) = 0.</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Moje výhra při hře s mincí: <em>X</em>(hlava) = 1<em>, X</em>(orel) = −1.</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Pro hráče na pokerovém turnaji je zajímavé kolik vyhrál v dané hře.</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Můžeme sledovat maximální hodnotu, která padla v <em>n</em> hodech kostkou.</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Můžeme měřit výšku náhodně vybraného člověka.</li>
 </ul>
 
 </div>
@@ -41,9 +41,9 @@
 <p>Poznámky:</p>
 
 <ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">•</span>Podrobněji pomocí vzoru množiny <em>X</em><sup>−</sup><sup>1</sup>(·) můžeme psát {<em>X</em> ≤ <em>x</em>} = {<em>X</em> ∈ (−∞<em>, x</em>]} = <em>X</em><sup>−</sup><sup>1</sup>((−∞<em>, x</em>]) = {<em>ω</em> ∈ Ω:<em> X</em>(<em>ω</em>) ∈ (−∞<em>, x</em>]} = {<em>ω</em> ∈ Ω:<em> X</em>(<em>ω</em>) ≤ <em>x</em>}.</li>
-<li><span class="item-marker" aria-hidden="true">•</span>Podmínka měřitelnosti říká, že {<em>X</em> ≤ <em>x</em>} je náhodný jev, a proto jsme schopni počítat pravděpodobnosti P(<em>X</em> ≤ <em>x</em>), P(<em>X</em> =<em> x</em>), P(<em>X</em> ∈ (<em>a, b</em>)), atp.</li>
-<li><span class="item-marker" aria-hidden="true">•</span>Bez této podmínky se neobejdeme, avšak v praxi ji obvykle nepotřebujeme ověřovat. Je potřebná především pro důkazy (a definice).</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Podrobněji pomocí vzoru množiny <em>X</em><sup>−</sup><sup>1</sup>(·) můžeme psát {<em>X</em> ≤ <em>x</em>} = {<em>X</em> ∈ (−∞<em>, x</em>]} = <em>X</em><sup>−</sup><sup>1</sup>((−∞<em>, x</em>]) = {<em>ω</em> ∈ Ω:<em> X</em>(<em>ω</em>) ∈ (−∞<em>, x</em>]} = {<em>ω</em> ∈ Ω:<em> X</em>(<em>ω</em>) ≤ <em>x</em>}.</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Podmínka měřitelnosti říká, že {<em>X</em> ≤ <em>x</em>} je náhodný jev, a proto jsme schopni počítat pravděpodobnosti P(<em>X</em> ≤ <em>x</em>), P(<em>X</em> =<em> x</em>), P(<em>X</em> ∈ (<em>a, b</em>)), atp.</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Bez této podmínky se neobejdeme, avšak v praxi ji obvykle nepotřebujeme ověřovat. Je potřebná především pro důkazy (a definice).</li>
 </ul>
 
 </div>
@@ -63,8 +63,8 @@
 <p>Rozlišujeme mezi různými typy náhodných veličin.</p>
 
 <ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">•</span>Některé mohou nabývat jen izolovaných hodnot (např. 0 nebo 1 pro hlavu a orla při hodu mincí, hodnoty 1,...,6 při hodu kostkou).</li>
-<li><span class="item-marker" aria-hidden="true">•</span>Některé mohou nabývat hodnot na spojité škále (např. váha novorozence, doba čekání na autobus,...).</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Některé mohou nabývat jen izolovaných hodnot (např. 0 nebo 1 pro hlavu a orla při hodu mincí, hodnoty 1,...,6 při hodu kostkou).</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Některé mohou nabývat hodnot na spojité škále (např. váha novorozence, doba čekání na autobus,...).</li>
 </ul>
 
 <p>Takto dělíme náhodné veličiny na <em>diskrétní</em> a <em>spojité</em>. U diskrétních náhodných veličin nás zajímají pravděpodobnosti jednotlivých hodnot, u spojitých se zajímáme o pravděpodobnosti podintervalů. Nehledě na typ, distribuční funkce nám dá úplný popis chování náhodné veličiny. Pro jakékoliv číslo<em> x</em> umíme zjistit, s jakou pravděpodobností bude náhodná veličina<em> X</em> menší nebo rovna tomuto číslu. To nám umožňuje zodpovědět libovolné otázky o rovnostech či nerovnostech.</p>
@@ -92,8 +92,8 @@
 <div class="facsimile" style="width:32.450em" data-crop="30,406,971,1468,1017" data-label-masks=""><img src="assets/sazba/p030-406-971.webp" loading="lazy" width="1062" height="46" alt=""><span class="transcript">F(y) = P(X ≤y) = P(X ≤x) + P(x &lt; X ≤y) ≥ P(X ≤x) = F(x).</span></div>
 
 <ol class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">ii)</span>Pro jednoduchost uvedeme pouze náznak důkazu pomocí posloupnosti jevů <em>B</em><sub><em>n</em></sub> = {<em>X</em> ≤ −<em>n</em>}. Ta je pro <em>n</em> → ∞ klesající ve smyslu inkluze s průnikem rovným ∅, t.j. <em>B</em><sub><em>n</em></sub> ↘ ∅. Takže dle věty o spojitosti pravděpodobnosti dostáváme P(<em>B</em><sub><em>n</em></sub>) → P(∅) = 0. Pro důkaz druhého tvrzení stačí vzít posloupnost <em>A</em><sub><em>n</em></sub> = {<em>X</em> ≤ <em>n</em>} ↗ Ω a dle stejné věty získat P(<em>A</em><sub><em>n</em></sub>) → P(Ω) = 1.</li>
-<li><span class="item-marker" aria-hidden="true">iii)</span>Důkaz provedeme podobně jako v <em>ii)</em> (viz doporučená literatura).</li>
+<li><span class="item-marker">ii)</span> Pro jednoduchost uvedeme pouze náznak důkazu pomocí posloupnosti jevů <em>B</em><sub><em>n</em></sub> = {<em>X</em> ≤ −<em>n</em>}. Ta je pro <em>n</em> → ∞ klesající ve smyslu inkluze s průnikem rovným ∅, t.j. <em>B</em><sub><em>n</em></sub> ↘ ∅. Takže dle věty o spojitosti pravděpodobnosti dostáváme P(<em>B</em><sub><em>n</em></sub>) → P(∅) = 0. Pro důkaz druhého tvrzení stačí vzít posloupnost <em>A</em><sub><em>n</em></sub> = {<em>X</em> ≤ <em>n</em>} ↗ Ω a dle stejné věty získat P(<em>A</em><sub><em>n</em></sub>) → P(Ω) = 1.</li>
+<li><span class="item-marker">iii)</span> Důkaz provedeme podobně jako v <em>ii)</em> (viz doporučená literatura).</li>
 </ol>
 
 <div class="facsimile" style="width:1.192em" data-crop="30,1534,1338,1573,1369" data-label-masks=""><img src="assets/sazba/p030-1534-1338.webp" loading="lazy" width="39" height="31" alt="Obrázek, strana 30"><span class="transcript"></span></div>
@@ -103,8 +103,8 @@
 <p>Poznámky:</p>
 
 <ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">•</span><em>F</em> je spojitá zprava, protože v její definici jsme povolili rovnost: <em>F</em>(<em>x</em>) = P(<em>X</em> ≤ <em>x</em>).</li>
-<li><span class="item-marker" aria-hidden="true">•</span>Některé knihy používají P(<em>X &lt; x</em>) a jejich distribuční funkce je pak spojitá zleva.</li>
+<li><span class="item-marker" aria-hidden="true">•</span> <em>F</em> je spojitá zprava, protože v její definici jsme povolili rovnost: <em>F</em>(<em>x</em>) = P(<em>X</em> ≤ <em>x</em>).</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Některé knihy používají P(<em>X &lt; x</em>) a jejich distribuční funkce je pak spojitá zleva.</li>
 </ul>
 
 <h3 class="topic-heading"><strong>Použití distribuční funkce</strong></h3>
@@ -122,19 +122,19 @@
 <div class="facsimile" style="width:40.914em" data-crop="30,235,2099,1574,2182" data-label-masks="8,3,105,36"><img src="assets/sazba/p030-235-2099.webp" loading="lazy" width="1339" height="83" alt=""><span class="transcript">i) Pro každé x lze sestavit disjunktní rozklad Ω = {X &gt; x} ∪ {X ≤x}, čili {X &gt; x} = {X ≤x}C.</span></div>
 
 <ol class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">ii)</span>Viz důkaz bodu <em>i)</em> předchozí věty.</li>
+<li><span class="item-marker">ii)</span> Viz důkaz bodu <em>i)</em> předchozí věty.</li>
 </ol>
 
 <a class="source-page" id="strana-31" href="assets/BI-PST-Textbook.pdf#page=31">Strana 31</a>
 
 <ol class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">iii)</span>Viz literatura. Idea důkazu pomocí neklesající posloupnosti a věty o spojitosti pravdě&shy;podobnosti:</li>
+<li><span class="item-marker">iii)</span> Viz literatura. Idea důkazu pomocí neklesající posloupnosti a věty o spojitosti pravdě&shy;podobnosti:</li>
 </ol>
 
 <div class="facsimile" style="width:37.522em" data-crop="31,323,449,1551,495" data-label-masks=""><img src="assets/sazba/p031-323-449.webp" loading="lazy" width="1228" height="46" alt=""><span class="transcript">{X ≤x −1/n} ↗ {X &lt; x} ⇒ F(x −1/n) = P(X ≤x −1/n) →P(X &lt; x).</span></div>
 
 <ol class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">iv)</span>{<em>X</em> ≤<em>x</em>}={<em>X &lt;x</em>} ∪ {<em>X</em> =<em>x</em>} je disjunktní rozklad. Proto P(<em>X</em> =<em>x</em>) = P(<em>X</em> ≤<em>x</em>) − P(<em>X &lt;</em></li>
+<li><span class="item-marker">iv)</span> {<em>X</em> ≤<em>x</em>}={<em>X &lt;x</em>} ∪ {<em>X</em> =<em>x</em>} je disjunktní rozklad. Proto P(<em>X</em> =<em>x</em>) = P(<em>X</em> ≤<em>x</em>) − P(<em>X &lt;</em></li>
 </ol>
 
 <div class="facsimile" style="width:38.897em" data-crop="31,300,575,1573,649" data-label-masks=""><img src="assets/sazba/p031-300-575.webp" loading="lazy" width="1273" height="74" alt=""><span class="transcript">x).</span></div>
@@ -154,8 +154,8 @@
 <div class="facsimile" style="width:12.558em" data-crop="31,699,1734,1110,1783" data-label-masks=""><img src="assets/sazba/p031-699-1734.webp" loading="lazy" width="411" height="49" alt=""><span class="transcript">P(X = xk), k = 1, 2, ....</span></div>
 
 <ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">•</span>Nenulovou pravděpodobnost mají pouze hodnoty <em>x</em><sub><em>k</em></sub>, kterých náh. vel. <em>X</em> nabývá.</li>
-<li><span class="item-marker" aria-hidden="true">•</span>Pravděpodobnost P(<em>X</em> = <em>x</em>) lze chápat jako funkci <em>x</em>, kterou pak nazýváme <em>pravděpo&shy;dobnostní funkcí</em> nebo <em>diskrétní hustotou</em> náhodné veličiny <em>X</em>.</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Nenulovou pravděpodobnost mají pouze hodnoty <em>x</em><sub><em>k</em></sub>, kterých náh. vel. <em>X</em> nabývá.</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Pravděpodobnost P(<em>X</em> = <em>x</em>) lze chápat jako funkci <em>x</em>, kterou pak nazýváme <em>pravděpo&shy;dobnostní funkcí</em> nebo <em>diskrétní hustotou</em> náhodné veličiny <em>X</em>.</li>
 </ul>
 
 <p><em>Distribuční funkce diskrétní</em> náhodné veličiny <em>X</em> má tvar</p>
@@ -207,14 +207,14 @@
 <div class="facsimile" style="width:20.594em" data-crop="33,235,517,909,572" data-label-masks="8,9,129,41 129,9,141,41 141,9,219,41"><img src="assets/sazba/p033-235-517.webp" loading="lazy" width="674" height="55" alt=""><span class="transcript">Házení šipek do terče T ⊂R2:</span></div>
 
 <ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">•</span>Terč může být rozdělen na různé části. Obvykle soustředná mezikruží, označená</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Terč může být rozdělen na různé části. Obvykle soustředná mezikruží, označená</li>
 </ul>
 
 <p>např. <em>T</em><sub>1</sub><em>, T</em><sub>2</sub><em>, T</em><sub>3</sub><em>, T</em><sub>4</sub><em>, T</em><sub>5</sub>.</p>
 
 <ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">•</span>Pak můžeme uvažovat diskrétní náhodnou veličinu <em>X</em>, která určuje počet bodů za pří&shy;slušnou trefu.</li>
-<li><span class="item-marker" aria-hidden="true">•</span>Např. <em>X</em>(<em>ω</em>) = 10 pro <em>ω</em> ∈ <em>T</em><sub>5</sub>, <em>X</em>(<em>ω</em>) = 5 pro <em>ω</em> ∈ <em>T</em><sub>4</sub> a <em>X</em>(<em>ω</em>) =<em> i</em> pro <em>ω</em> ∈ <em>T</em><sub><em>i</em></sub>, <em>i</em> = 3<em>,</em> 2<em>,</em> 1.</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Pak můžeme uvažovat diskrétní náhodnou veličinu <em>X</em>, která určuje počet bodů za pří&shy;slušnou trefu.</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Např. <em>X</em>(<em>ω</em>) = 10 pro <em>ω</em> ∈ <em>T</em><sub>5</sub>, <em>X</em>(<em>ω</em>) = 5 pro <em>ω</em> ∈ <em>T</em><sub>4</sub> a <em>X</em>(<em>ω</em>) =<em> i</em> pro <em>ω</em> ∈ <em>T</em><sub><em>i</em></sub>, <em>i</em> = 3<em>,</em> 2<em>,</em> 1.</li>
 </ul>
 
 </div>
@@ -236,25 +236,25 @@
 <div class="admonition example"><p class="admonition-title">Příklad 3.13.</p>
 
 <ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">•</span><em>Bernoulliho</em> (Alternativní) rozdělení s parametrem <em>p</em>, 0 ≤ <em>p</em> ≤ 1, <em>X</em> ∼ Be(<em>p</em>) nebo <em>X</em> ∼ Alt(<em>p</em>): (Jeden hod nevyváženou mincí.)</li>
+<li><span class="item-marker" aria-hidden="true">•</span> <em>Bernoulliho</em> (Alternativní) rozdělení s parametrem <em>p</em>, 0 ≤ <em>p</em> ≤ 1, <em>X</em> ∼ Be(<em>p</em>) nebo <em>X</em> ∼ Alt(<em>p</em>): (Jeden hod nevyváženou mincí.)</li>
 </ul>
 
 <div class="facsimile" style="width:13.597em" data-crop="34,723,535,1168,576" data-label-masks=""><img src="assets/sazba/p034-723-535.webp" loading="lazy" width="445" height="41" alt=""><span class="transcript">P(X = 1) = p, P(X = 0) = 1 −p.</span></div>
 
 <ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">•</span><em>Binomické</em> rozdělení s parametrem <em>p</em>, 0 ≤ <em>p</em> ≤ 1, <em>X</em> ∼ Binom(<em>n, p</em>): (Počet hlav v <em>n</em> hodech nevyváženou mincí.)</li>
+<li><span class="item-marker" aria-hidden="true">•</span> <em>Binomické</em> rozdělení s parametrem <em>p</em>, 0 ≤ <em>p</em> ≤ 1, <em>X</em> ∼ Binom(<em>n, p</em>): (Počet hlav v <em>n</em> hodech nevyváženou mincí.)</li>
 </ul>
 
 <div class="facsimile" style="width:12.039em" data-crop="34,748,673,1142,753" data-label-masks=""><img src="assets/sazba/p034-748-673.webp" loading="lazy" width="394" height="80" alt=""><span class="transcript">  n k pk(1 −p)n−k. P(X = k) =</span></div>
 
 <ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">•</span><em>Geometrické</em> rozdělení s parametrem <em>p</em> ∈ (0<em>,</em> 1), <em>X</em> ∼ Geom(<em>p</em>): (Počet hodů nevyváženou mincí než padne první hlava.)</li>
+<li><span class="item-marker" aria-hidden="true">•</span> <em>Geometrické</em> rozdělení s parametrem <em>p</em> ∈ (0<em>,</em> 1), <em>X</em> ∼ Geom(<em>p</em>): (Počet hodů nevyváženou mincí než padne první hlava.)</li>
 </ul>
 
 <div class="facsimile" style="width:14.239em" data-crop="34,710,848,1176,894" data-label-masks=""><img src="assets/sazba/p034-710-848.webp" loading="lazy" width="466" height="46" alt=""><span class="transcript">P(X = k) = (1 −p)k−1p, k = 1, 2, . . .</span></div>
 
 <ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">•</span><em>Poissonovo</em> rozdělení s parametrem <em>λ &gt;</em> 0, <em>X</em> ∼ Poisson(<em>λ</em>): (V jistém smyslu limita binomického pro <em>n</em> → ∞.)</li>
+<li><span class="item-marker" aria-hidden="true">•</span> <em>Poissonovo</em> rozdělení s parametrem <em>λ &gt;</em> 0, <em>X</em> ∼ Poisson(<em>λ</em>): (V jistém smyslu limita binomického pro <em>n</em> → ∞.)</li>
 </ul>
 
 <div class="facsimile" style="width:13.261em" data-crop="34,726,990,1160,1070" data-label-masks=""><img src="assets/sazba/p034-726-990.webp" loading="lazy" width="434" height="80" alt=""><span class="transcript">P(X = k) = λk k! e−λ, k = 0, 1, 2, . . .</span></div>
@@ -296,7 +296,7 @@
 <div class="facsimile" style="width:14.606em" data-crop="35,275,1262,753,1308" data-label-masks=""><img src="assets/sazba/p035-275-1262.webp" loading="lazy" width="478" height="46" alt=""><span class="transcript">• P(X ≤x) = P(X &lt; x) – z ii)</span></div>
 
 <ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">•</span><em>f</em><sub><em>X</em></sub>(<em>x</em>)d<em>x</em> ≈ P(<em>x &lt; X &lt; x</em> + d<em>x</em>) pro d<em>x &lt;&lt;</em> 1 – z <em>iv)</em></li>
+<li><span class="item-marker" aria-hidden="true">•</span> <em>f</em><sub><em>X</em></sub>(<em>x</em>)d<em>x</em> ≈ P(<em>x &lt; X &lt; x</em> + d<em>x</em>) pro d<em>x &lt;&lt;</em> 1 – z <em>iv)</em></li>
 </ul>
 
 <div class="facsimile" style="width:1.864em" data-crop="35,431,1419,492,1447" data-label-masks=""><img src="assets/sazba/p035-431-1419.webp" loading="lazy" width="61" height="28" alt=""><span class="transcript">+∞</span></div>
@@ -308,19 +308,19 @@
 <div class="facsimile" style="width:20.472em" data-crop="35,235,1446,905,1548" data-label-masks="8,20,105,52"><img src="assets/sazba/p035-235-1446.webp" loading="lazy" width="670" height="102" alt=""><span class="transcript">Z fX(x)dx = lim x→+∞FX(x) = 1.  i) −∞</span></div>
 
 <ol class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">ii)</span>Ze spojitosti distribuční funkce spojitého rozdělení a z předchozí věty: P(<em>X</em> = <em>x</em>) =</li>
+<li><span class="item-marker">ii)</span> Ze spojitosti distribuční funkce spojitého rozdělení a z předchozí věty: P(<em>X</em> = <em>x</em>) =</li>
 </ol>
 
 <div class="facsimile" style="width:10.419em" data-crop="35,300,1617,641,1681" data-label-masks=""><img src="assets/sazba/p035-300-1617.webp" loading="lazy" width="341" height="64" alt=""><span class="transcript">F(x) −lim y→x−F(y) = 0.</span></div>
 
 <ol class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">iii)</span>Plyne z vlastností derivace a integrálu (základní věta integrálního počtu).</li>
+<li><span class="item-marker">iii)</span> Plyne z vlastností derivace a integrálu (základní věta integrálního počtu).</li>
 </ol>
 
 <div class="facsimile" style="width:34.283em" data-crop="35,244,1790,1366,1919" data-label-masks=""><img src="assets/sazba/p035-244-1790.webp" loading="lazy" width="1122" height="129" alt=""><span class="transcript">b Z a Z b Z iv) P(a &lt; X ≤b) = F(b) −F(a) = fX(x)dx − fX(x)dx = fX(x)dx. a −∞ −∞</span></div>
 
 <ol class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">v)</span>Z vlastností Lebesgueova integrálu – pokročilé, viz doporučená literatura.</li>
+<li><span class="item-marker">v)</span> Z vlastností Lebesgueova integrálu – pokročilé, viz doporučená literatura.</li>
 </ol>
 
 <div class="facsimile" style="width:1.192em" data-crop="35,1534,1995,1573,2026" data-label-masks=""><img src="assets/sazba/p035-1534-1995.webp" loading="lazy" width="39" height="31" alt="Obrázek, strana 35"><span class="transcript"></span></div>
@@ -328,8 +328,8 @@
 </details>
 
 <ol class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">iii)</span>(První) základní věta integrálního počtu (first fundamental theorem of calculus).</li>
-<li><span class="item-marker" aria-hidden="true">iv)</span>(Druhá) základní věta integrálního počtu, Newtonův vzorec, Newton-Leibnizův vzorec (second fundamental theorem of calculus).</li>
+<li><span class="item-marker">iii)</span> (První) základní věta integrálního počtu (first fundamental theorem of calculus).</li>
+<li><span class="item-marker">iv)</span> (Druhá) základní věta integrálního počtu, Newtonův vzorec, Newton-Leibnizův vzorec (second fundamental theorem of calculus).</li>
 </ol>
 
 <a class="source-page" id="strana-36" href="assets/BI-PST-Textbook.pdf#page=36">Strana 36</a>
@@ -419,15 +419,15 @@
 <p>V případě <em>diskrétní</em> náhodné veličiny <em>X</em> je situace relativně jednoduchá:</p>
 
 <ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">•</span><em>Y</em> =<em> g</em>(<em>X</em>) je vždy náhodná veličina.</li>
-<li><span class="item-marker" aria-hidden="true">•</span>Rozdělení náhodné veličiny <em>Y</em> =<em> g</em>(<em>X</em>) je vždy diskrétní.</li>
+<li><span class="item-marker" aria-hidden="true">•</span> <em>Y</em> =<em> g</em>(<em>X</em>) je vždy náhodná veličina.</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Rozdělení náhodné veličiny <em>Y</em> =<em> g</em>(<em>X</em>) je vždy diskrétní.</li>
 </ul>
 
 <p>Pokud <em>X</em> je <em>spojitá</em> náhodná veličina, nastávají následující komplikace:</p>
 
 <ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">•</span>Může se stát, že <em>Y</em> = <em>g</em>(<em>X</em>) vůbec není náhodná veličina. Proto je třeba předpokládat <em>měřitelnost g</em>.</li>
-<li><span class="item-marker" aria-hidden="true">•</span>Navíc rozdělení náhodné veličiny <em>Y</em> =<em> g</em>(<em>X</em>) může být diskrétní, spojité či smíšené.</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Může se stát, že <em>Y</em> = <em>g</em>(<em>X</em>) vůbec není náhodná veličina. Proto je třeba předpokládat <em>měřitelnost g</em>.</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Navíc rozdělení náhodné veličiny <em>Y</em> =<em> g</em>(<em>X</em>) může být diskrétní, spojité či smíšené.</li>
 </ul>
 
 </div>
@@ -495,7 +495,7 @@
 <p>Možné zjednodušení:</p>
 
 <ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">•</span>Pokud existuje <em>g</em><sup>−</sup><sup>1</sup> a je rostoucí, potom platí</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Pokud existuje <em>g</em><sup>−</sup><sup>1</sup> a je rostoucí, potom platí</li>
 </ul>
 
 <div class="facsimile" style="width:24.750em" data-crop="39,540,2182,1350,2258" data-label-masks=""><img src="assets/sazba/p039-540-2182.webp" loading="lazy" width="810" height="76" alt=""><span class="transcript"> = FX X ≤g−1(y) g−1(y) . FY (y) = P(g(X) ≤y) = P</span></div>
@@ -549,18 +549,18 @@
 <p>Skutečně náhodná čísla lze generovat měřením fyzikálních jevů, např. pomocí oscilátorů nebo tepelných zařízení. Počítačové algoritmy mohou generovat<em> pseudo-náhodná čísla</em>, která se snaží být od skutečně náhodných k nerozeznání. Existuje mnoho způsobů, jak pseudonáhodná čísla generovat. <em>Kongruentní generátor</em> (rychlý a snadný na implementaci):</p>
 
 <ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">•</span>Zvolíme velké celočíselné hodnoty <em>a</em>, <em>b</em> a <em>m</em> (vhodné možnosti viz literatura).</li>
-<li><span class="item-marker" aria-hidden="true">•</span>Vyberme počáteční hodnotu <em>X</em><sub>0</sub> (seed).</li>
-<li><span class="item-marker" aria-hidden="true">•</span>Generujeme posloupnost náhodných čísel jako <em>X</em><sub><em>n</em></sub><sub>+1</sub> = (<em>aX</em><sub><em>n</em></sub><sub> +</sub><em> b</em>) mod <em>m</em>.</li>
-<li><span class="item-marker" aria-hidden="true">•</span>Vydělíme všechny výsledky <em>m</em>.</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Zvolíme velké celočíselné hodnoty <em>a</em>, <em>b</em> a <em>m</em> (vhodné možnosti viz literatura).</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Vyberme počáteční hodnotu <em>X</em><sub>0</sub> (seed).</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Generujeme posloupnost náhodných čísel jako <em>X</em><sub><em>n</em></sub><sub>+1</sub> = (<em>aX</em><sub><em>n</em></sub><sub> +</sub><em> b</em>) mod <em>m</em>.</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Vydělíme všechny výsledky <em>m</em>.</li>
 </ul>
 
 <p><em>Sofistikovanější generátory</em> (používané v R, Matlabu, ...):</p>
 
 <ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">•</span>Mersenne Twister</li>
-<li><span class="item-marker" aria-hidden="true">•</span>Wichmann-Hill</li>
-<li><span class="item-marker" aria-hidden="true">•</span>mnoho dalších.</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Mersenne Twister</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Wichmann-Hill</li>
+<li><span class="item-marker" aria-hidden="true">•</span> mnoho dalších.</li>
 </ul>
 
 <h3 class="topic-heading"><strong>Generování hodů kostkou</strong></h3>
@@ -592,8 +592,8 @@
 <p>mnoho <em>x</em> a že na pořadí sčítanců opět nezáleží.</p>
 
 <ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">•</span>Analogie: Nahradíme sumu <em>x</em> P(<em>X</em> =<em> x</em>) integrálem <em>xf</em>(<em>x</em>) přes všechny možné hodnoty <em>x</em>.</li>
-<li><span class="item-marker" aria-hidden="true">•</span>V obou případech se jedná o vážený průměr možných hodnot náhodné veličiny <em>X</em>.</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Analogie: Nahradíme sumu <em>x</em> P(<em>X</em> =<em> x</em>) integrálem <em>xf</em>(<em>x</em>) přes všechny možné hodnoty <em>x</em>.</li>
+<li><span class="item-marker" aria-hidden="true">•</span> V obou případech se jedná o vážený průměr možných hodnot náhodné veličiny <em>X</em>.</li>
 </ul>
 
 </div>
@@ -603,10 +603,10 @@
 <div class="facsimile" style="width:39.356em" data-crop="42,286,1887,1574,1933" data-label-masks=""><img src="assets/sazba/p042-286-1887.webp" loading="lazy" width="1288" height="46" alt=""><span class="transcript">Střední hodnota E X: (Expected value, Expectation)</span></div>
 
 <ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">•</span>je vážený průměr všech možných hodnot</li>
-<li><span class="item-marker" aria-hidden="true">•</span>je rovnovážný bod pravděpodobností či hustoty (na ose <em>x</em>)</li>
-<li><span class="item-marker" aria-hidden="true">•</span>popisuje“střed” rozdělení</li>
-<li><span class="item-marker" aria-hidden="true">•</span>hodnotu z přístího pokusu očekáváme (expect) poblíž E<em> X</em></li>
+<li><span class="item-marker" aria-hidden="true">•</span> je vážený průměr všech možných hodnot</li>
+<li><span class="item-marker" aria-hidden="true">•</span> je rovnovážný bod pravděpodobností či hustoty (na ose <em>x</em>)</li>
+<li><span class="item-marker" aria-hidden="true">•</span> popisuje“střed” rozdělení</li>
+<li><span class="item-marker" aria-hidden="true">•</span> hodnotu z přístího pokusu očekáváme (expect) poblíž E<em> X</em></li>
 </ul>
 
 <a class="source-page" id="strana-43" href="assets/BI-PST-Textbook.pdf#page=43">Strana 43</a>
@@ -664,8 +664,8 @@
 <p>Střední hodnotu <em>funkce</em> náhodné veličiny můžeme spočíst dvěma způsoby:</p>
 
 <ol class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">1)</span>Určíme rozdělení náhodné veličiny <em>Y</em> =<em> g</em>(<em>X</em>). Pak spočteme E<em> Y</em> pomocí definice a prav&shy;děpodobností P(<em>Y</em> =<em> y</em>) či hustoty <em>f</em><sub><em>Y</em></sub><sub> .</sub></li>
-<li><span class="item-marker" aria-hidden="true">2)</span>Spočteme E<em> g</em>(<em>X</em>) přímo pomocí funkce <em>g</em> a rozdělení veličiny <em>X</em> (čili P(<em>X</em> =<em> x</em>) či <em>f</em><sub><em>X</em></sub>).</li>
+<li><span class="item-marker">1)</span> Určíme rozdělení náhodné veličiny <em>Y</em> =<em> g</em>(<em>X</em>). Pak spočteme E<em> Y</em> pomocí definice a prav&shy;děpodobností P(<em>Y</em> =<em> y</em>) či hustoty <em>f</em><sub><em>Y</em></sub><sub> .</sub></li>
+<li><span class="item-marker">2)</span> Spočteme E<em> g</em>(<em>X</em>) přímo pomocí funkce <em>g</em> a rozdělení veličiny <em>X</em> (čili P(<em>X</em> =<em> x</em>) či <em>f</em><sub><em>X</em></sub>).</li>
 </ol>
 
 <div class="admonition theorem"><p class="admonition-title">Věta 3.29.</p>
@@ -673,7 +673,7 @@
 <p><em>Předpokládejme, že g je funkce a že X a Y</em> =<em> g</em>(<em>X</em>) <em>jsou náhodné veličiny.</em></p>
 
 <ol class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">i)</span><em>Má-li X</em> diskrétní <em>rozdělení, pak</em></li>
+<li><span class="item-marker">i)</span> <em>Má-li X</em> diskrétní <em>rozdělení, pak</em></li>
 </ol>
 
 <div class="facsimile" style="width:30.464em" data-crop="44,250,1499,1247,1736" data-label-masks=""><img src="assets/sazba/p044-250-1499.webp" loading="lazy" width="997" height="237" alt=""><span class="transcript">X E Y = E g(X) = g(xk) P(X = xk). k ∞ Z ii) Má-li X spojité rozdělení, pak E Y = E g(X) = g(x) fX(x)dx. −∞</span></div>
@@ -691,7 +691,7 @@
 <a class="source-page" id="strana-45" href="assets/BI-PST-Textbook.pdf#page=45">Strana 45</a>
 
 <ol class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">ii)</span>Obecný důkaz pro spojitou veličinu <em>X</em> je složitější. Nejprve si ukážeme důkaz pro <em>nezá&shy;pornou</em> funkci <em>g</em>. Obecnou funkci <em>g</em> pak přepíšeme jako rozdíl dvou nezáporných funkcí <em>g</em> =<em> g</em><sup>+</sup> − <em>g</em><sup>−</sup> (kladná a záporná část).</li>
+<li><span class="item-marker">ii)</span> Obecný důkaz pro spojitou veličinu <em>X</em> je složitější. Nejprve si ukážeme důkaz pro <em>nezá&shy;pornou</em> funkci <em>g</em>. Obecnou funkci <em>g</em> pak přepíšeme jako rozdíl dvou nezáporných funkcí <em>g</em> =<em> g</em><sup>+</sup> − <em>g</em><sup>−</sup> (kladná a záporná část).</li>
 </ol>
 
 <div class="facsimile" style="width:1.192em" data-crop="45,1534,461,1573,493" data-label-masks=""><img src="assets/sazba/p045-1534-461.webp" loading="lazy" width="39" height="32" alt="Obrázek, strana 45"><span class="transcript"></span></div>
@@ -725,7 +725,7 @@
 <p><em>Střední hodnota náhodné veličiny X splňuje následující vlastnosti:</em></p>
 
 <ol class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">i)</span><em>Je-li X</em> ≥ 0<em>, pak</em> E(<em>X</em>) ≥ 0<em>.</em></li>
+<li><span class="item-marker">i)</span> <em>Je-li X</em> ≥ 0<em>, pak</em> E(<em>X</em>) ≥ 0<em>.</em></li>
 </ol>
 
 <div class="facsimile" style="width:40.761em" data-crop="45,240,2096,1574,2253" data-label-masks=""><img src="assets/sazba/p045-240-2096.webp" loading="lazy" width="1334" height="157" alt=""><span class="transcript">ii) Je-li a, b ∈R, pak E(aX + b) = a E(X) + b (pokud X má konečnou E X). iii) Konstantní náhodná veličina X = c ∈R má střední hodnotu rovnou příslušné konstantě E(X) = c.</span></div>
@@ -735,7 +735,7 @@
 <p>Poznámky:</p>
 
 <ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">•</span>Později si ukážeme, že střední hodnota se chová jako lineární operátor (či spíše funkci&shy;onál) na prostoru náhodných veličin. Prozatím ještě neznáme náhodné veličiny vzniklé transformací souboru náhodných veličin, tedy neumíme nakládat s veličinou<em> Z</em> =<em> aX</em> + <em>bY</em></li>
+<li><span class="item-marker" aria-hidden="true">•</span> Později si ukážeme, že střední hodnota se chová jako lineární operátor (či spíše funkci&shy;onál) na prostoru náhodných veličin. Prozatím ještě neznáme náhodné veličiny vzniklé transformací souboru náhodných veličin, tedy neumíme nakládat s veličinou<em> Z</em> =<em> aX</em> + <em>bY</em></li>
 </ul>
 
 <p>Pro diskrétní, spojité či smíšené náhodné veličiny<em> X</em> a <em>Y</em> s konečnými středními hodno&shy;tami platí i</p>
@@ -743,7 +743,7 @@
 <div class="facsimile" style="width:19.892em" data-crop="46,620,682,1271,738" data-label-masks=""><img src="assets/sazba/p046-620-682.webp" loading="lazy" width="651" height="56" alt=""><span class="transcript">E(aX + bY ) = a E X + b E Y, ∀a, b ∈R.</span></div>
 
 <ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">•</span>Důkaz si ukážeme později (pro smíšené n.v. viz doporučená literatura).</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Důkaz si ukážeme později (pro smíšené n.v. viz doporučená literatura).</li>
 </ul>
 
 <p><em>Tyto vlastnosti je dobré znát pro zjednodušení výpočtů.</em></p>
@@ -755,7 +755,7 @@
 <div class="facsimile" style="width:40.914em" data-crop="46,235,943,1574,1142" data-label-masks="7,8,105,41"><img src="assets/sazba/p046-235-943.webp" loading="lazy" width="1339" height="199" alt=""><span class="transcript">X  i) Pro X ≥0 diskrétní platí xk P(X = xk) ≥0, ∀k. Proto E(X) = xk P(X = all xk ∞ Z xk) ≥0 Pro X ≥0 spojitou platí fX(x) = 0 pro x &lt; 0. Proto E(X) = 0 xfX(x) dx ≥0</span></div>
 
 <ol class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">ii)</span>Pro <em>X</em> diskrétní náhodnou veličinu platí</li>
+<li><span class="item-marker">ii)</span> Pro <em>X</em> diskrétní náhodnou veličinu platí</li>
 </ol>
 
 <div class="facsimile" style="width:23.925em" data-crop="46,545,1243,1328,1467" data-label-masks=""><img src="assets/sazba/p046-545-1243.webp" loading="lazy" width="783" height="224" alt=""><span class="transcript">X E(aX + b) = (axk + b) P(X = xk) all xk X X xk P(X = xk) + b = a P(X = xk) all xk all xk = a E(X) + b.</span></div>
@@ -763,7 +763,7 @@
 <p>Pro <em>X</em> spojitou náhodnou veličinu se důkaz provede obdobně.</p>
 
 <ol class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">iii)</span>Vezměme <em>a</em> = 0 v <em>ii)</em>.</li>
+<li><span class="item-marker">iii)</span> Vezměme <em>a</em> = 0 v <em>ii)</em>.</li>
 </ol>
 
 <div class="facsimile" style="width:1.192em" data-crop="46,1534,1627,1573,1658" data-label-masks=""><img src="assets/sazba/p046-1534-1627.webp" loading="lazy" width="39" height="31" alt="Obrázek, strana 46"><span class="transcript"></span></div>
@@ -825,7 +825,7 @@
 <div class="facsimile" style="width:30.128em" data-crop="47,558,2039,1544,2098" data-label-masks=""><img src="assets/sazba/p047-558-2039.webp" loading="lazy" width="986" height="59" alt=""><span class="transcript">= E(aX −a E X)2 = E a2(X −E X)2 = a2 E(X −E X)2 = a2 var X.</span></div>
 
 <ol class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">ii)</span>var<em> a</em> = E(<em>a</em> − E<em> a</em>)<sup>2</sup> = E(<em>a</em> − <em>a</em>)<sup>2</sup> = E 0 = 0<em>.</em></li>
+<li><span class="item-marker">ii)</span> var<em> a</em> = E(<em>a</em> − E<em> a</em>)<sup>2</sup> = E(<em>a</em> − <em>a</em>)<sup>2</sup> = E 0 = 0<em>.</em></li>
 </ol>
 
 <div class="facsimile" style="width:1.192em" data-crop="47,1534,2209,1573,2241" data-label-masks=""><img src="assets/sazba/p047-1534-2209.webp" loading="lazy" width="39" height="32" alt="Obrázek, strana 47"><span class="transcript"></span></div>
@@ -919,8 +919,8 @@
 <h4 class="topic-heading"><strong>Střední hodnota, rozptyl, směrodatná odchylka</strong></h4>
 
 <ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">•</span>Momenty dané náhodné veličiny<em> X</em> nemusí existovat nebo můžou být nekonečné (pokud příslušná suma nebo integrál nekonverguje).</li>
-<li><span class="item-marker" aria-hidden="true">•</span><em>µ</em><sub>1</sub> = E<em> X</em> je <em>střední hodnota</em> veličiny <em>X</em> (často značená jako <em>µ</em> nebo <em>µ</em><sub><em>X</em></sub>).</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Momenty dané náhodné veličiny<em> X</em> nemusí existovat nebo můžou být nekonečné (pokud příslušná suma nebo integrál nekonverguje).</li>
+<li><span class="item-marker" aria-hidden="true">•</span> <em>µ</em><sub>1</sub> = E<em> X</em> je <em>střední hodnota</em> veličiny <em>X</em> (často značená jako <em>µ</em> nebo <em>µ</em><sub><em>X</em></sub>).</li>
 </ul>
 
 <div class="facsimile" style="width:39.692em" data-crop="50,275,576,1574,797" data-label-masks=""><img src="assets/sazba/p050-275-576.webp" loading="lazy" width="1299" height="221" alt=""><span class="transcript">• σ2 = E(X −E X)2 nazýváme rozptyl (variance) veličiny X a značíme var(X), var X, σ2 nebo σ2 X. • σ = q var(X) nazýváme směrodatnou odchylkou (standardní odchylka) veličiny X (též σX).</span></div>
@@ -968,7 +968,7 @@
 <div class="facsimile" style="width:8.097em" data-crop="51,275,1706,540,1824" data-label-masks=""><img src="assets/sazba/p051-275-1706.webp" loading="lazy" width="265" height="118" alt=""><span class="transcript">• E X = M′(0) • E X2 = M′′(0)</span></div>
 
 <ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">•</span>var<em> X</em> =<em> M</em><sup>′′</sup>(0) − (<em>M</em><sup>′</sup>(0))<sup>2</sup>.</li>
+<li><span class="item-marker" aria-hidden="true">•</span> var<em> X</em> =<em> M</em><sup>′′</sup>(0) − (<em>M</em><sup>′</sup>(0))<sup>2</sup>.</li>
 </ul>
 
 </div>
@@ -1014,15 +1014,15 @@
 <div class="facsimile" style="width:40.914em" data-crop="52,235,1557,1574,1846" data-label-masks=""><img src="assets/sazba/p052-235-1557.webp" loading="lazy" width="1339" height="289" alt=""><span class="transcript">qα = inf{x: FX(x) ≥α}. Kvantil qα, uvažovaný jako funkce α, nazýváme kvantilovou funkcí a značíme F −1 X (α). (1−α)- kvantil nazýváme α-kritickou hodnotou: cα = q1−α. • Pro spojitou ostře rostoucí FX je kvantilová funkce F −1 X (α) klasickou inverzí distribuční funkce FX.</span></div>
 
 <ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">•</span>U některých důležitých rozdělení používáme speciální značení. Např. kvantily Gaussova rozdělení značíme <em>u</em><sub><em>α</em></sub> a kritické hodnoty <em>z</em><sub><em>α</em></sub>.</li>
+<li><span class="item-marker" aria-hidden="true">•</span> U některých důležitých rozdělení používáme speciální značení. Např. kvantily Gaussova rozdělení značíme <em>u</em><sub><em>α</em></sub> a kritické hodnoty <em>z</em><sub><em>α</em></sub>.</li>
 </ul>
 
 <p>Některé kvantily mají <em>speciální názvy:</em></p>
 
 <ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">•</span><em>q</em><sub>0</sub><sub><em>.</em></sub><sub>25</sub> – <em>dolní, či první kvartil</em></li>
-<li><span class="item-marker" aria-hidden="true">•</span><em>q</em><sub>0</sub><sub><em>.</em></sub><sub>5</sub> – <em>medián, či druhý kvartil</em></li>
-<li><span class="item-marker" aria-hidden="true">•</span><em>q</em><sub>0</sub><sub><em>.</em></sub><sub>75</sub> – <em>horní, či třetí kvartil</em></li>
+<li><span class="item-marker" aria-hidden="true">•</span> <em>q</em><sub>0</sub><sub><em>.</em></sub><sub>25</sub> – <em>dolní, či první kvartil</em></li>
+<li><span class="item-marker" aria-hidden="true">•</span> <em>q</em><sub>0</sub><sub><em>.</em></sub><sub>5</sub> – <em>medián, či druhý kvartil</em></li>
+<li><span class="item-marker" aria-hidden="true">•</span> <em>q</em><sub>0</sub><sub><em>.</em></sub><sub>75</sub> – <em>horní, či třetí kvartil</em></li>
 </ul>
 
 </div>
@@ -1098,9 +1098,9 @@
 <p>Kvantily rozdělují populaci (tedy možné hodnoty náhodné veličiny) do skupin podle ur&shy;čených pravděpodobností. Důležité dělící body se nazývají:</p>
 
 <ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">•</span><em>q</em><sub>0</sub><sub><em>.</em></sub><sub>5</sub> – <em>medián</em></li>
-<li><span class="item-marker" aria-hidden="true">•</span><em>q</em><sub>0</sub><sub><em>.</em></sub><sub>25</sub> – <em>dolní kvartil</em></li>
-<li><span class="item-marker" aria-hidden="true">•</span><em>q</em><sub>0</sub><sub><em>.</em></sub><sub>75</sub> – <em>horní kvartil.</em></li>
+<li><span class="item-marker" aria-hidden="true">•</span> <em>q</em><sub>0</sub><sub><em>.</em></sub><sub>5</sub> – <em>medián</em></li>
+<li><span class="item-marker" aria-hidden="true">•</span> <em>q</em><sub>0</sub><sub><em>.</em></sub><sub>25</sub> – <em>dolní kvartil</em></li>
+<li><span class="item-marker" aria-hidden="true">•</span> <em>q</em><sub>0</sub><sub><em>.</em></sub><sub>75</sub> – <em>horní kvartil.</em></li>
 </ul>
 
 <a class="source-page" id="strana-55" href="assets/BI-PST-Textbook.pdf#page=55">Strana 55</a>
@@ -1186,8 +1186,8 @@
 <p>Experimenty s opakovaným házením mince jsou základním nástrojem pro porozumění sekvencím náhodných veličin.</p>
 
 <ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">•</span>Stejně jako Bernoulli obvykle volíme <em>X</em>(hlava) = 1 a <em>X</em>(orel) = 0.</li>
-<li><span class="item-marker" aria-hidden="true">•</span>V tomto případě výsledek“hlava” označujeme jako“úspěch”: <em>p</em> = P(hlava).</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Stejně jako Bernoulli obvykle volíme <em>X</em>(hlava) = 1 a <em>X</em>(orel) = 0.</li>
+<li><span class="item-marker" aria-hidden="true">•</span> V tomto případě výsledek“hlava” označujeme jako“úspěch”: <em>p</em> = P(hlava).</li>
 </ul>
 
 </div>
@@ -1217,8 +1217,8 @@
 <p>Při opakovaném házení mincí nás často zajímá, kolikrát z <em>n</em> hodů nám padne“hlava”:</p>
 
 <ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">•</span>Uvažujme <em>n nezávislých</em> pokusů končících <em>dvěma</em> možnými <em>výsledky</em>.</li>
-<li><span class="item-marker" aria-hidden="true">•</span>Opět předpokládejme, že každý z pokusů je úspěšný s pravděpodobností <em>p</em>.</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Uvažujme <em>n nezávislých</em> pokusů končících <em>dvěma</em> možnými <em>výsledky</em>.</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Opět předpokládejme, že každý z pokusů je úspěšný s pravděpodobností <em>p</em>.</li>
 </ul>
 
 <div class="facsimile" style="width:40.914em" data-crop="58,235,636,1574,1071" data-label-masks=""><img src="assets/sazba/p058-235-636.webp" loading="lazy" width="1339" height="435" alt=""><span class="transcript">• Pravděpodobnost, že právě k z n pokusů skončí úspěšně, je n pk(1 −p)n−k. k – Pravděpodobnost každého jednotlivého výsledku s k úspěchy (hlavami) a n −k neúspěchy (orly) je pk(1 −p)n−k. n  – Počet takových výsledků odpovídá možným umístěním k úspěchů do n pozic: k (pozice k hlav v posloupnosi n hodů).  různými způsoby (vlastně vybíráme k-tici míst, kde nastane úspěch, v posloupnosti délky n), které mají stejnou prav- děpodobnost pk (k úspěchů) krát (1 −p)n−k (a zbytek (n −k) neúspěchů). n Z kombinatoriky víme, že k úspěchů v n pokusech může nastat k</span></div>
@@ -1362,9 +1362,9 @@
 <p>Dalším zajímavým jevem je první výskyt úspěchu při opakovaných pokusech:</p>
 
 <ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">•</span>Uvažujme <em>posloupnost nezávislých</em> pokusů končících <em>dvěma</em> možnými <em>výsledky</em>.</li>
-<li><span class="item-marker" aria-hidden="true">•</span>Opět předpokládejme, že každý z pokusů je úspěšný s pravděpodobností <em>p</em>.</li>
-<li><span class="item-marker" aria-hidden="true">•</span>Pravděpodobnost, že <em>první úspěšný</em> pokus je <em>k-tý</em> v pořadí, je (1 − <em>p</em>)<sup><em>k</em></sup><sup>−</sup><sup>1</sup><em>p.</em></li>
+<li><span class="item-marker" aria-hidden="true">•</span> Uvažujme <em>posloupnost nezávislých</em> pokusů končících <em>dvěma</em> možnými <em>výsledky</em>.</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Opět předpokládejme, že každý z pokusů je úspěšný s pravděpodobností <em>p</em>.</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Pravděpodobnost, že <em>první úspěšný</em> pokus je <em>k-tý</em> v pořadí, je (1 − <em>p</em>)<sup><em>k</em></sup><sup>−</sup><sup>1</sup><em>p.</em></li>
 </ul>
 
 <div class="admonition definition"><p class="admonition-title">Definice 3.64.</p>
@@ -1426,25 +1426,25 @@
 <p><em>Počet</em> náhodných událostí během <em>určité doby</em> se často modeluje pomocí tzv. Poissonova roz&shy;dělení. Běžné příklady:</p>
 
 <ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">•</span><em>X</em> =“počet <em>α</em>-částic emitovaných poloniem během 8 minut” (Rutherford, Geiger).</li>
-<li><span class="item-marker" aria-hidden="true">•</span><em>X</em> =“počet požadavků, které přijdou na server během 15 sekund”.</li>
-<li><span class="item-marker" aria-hidden="true">•</span><em>X</em> =“počet zákazníků v obchodě během polední pauzy”.</li>
-<li><span class="item-marker" aria-hidden="true">•</span>Konečná populace: <em>n jedinců</em> se <em>nezávisle</em> rozhodne, zda jít do obchodu.<ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">–</span>Pak <em>X</em> je <em>binomická</em> náhodná veličina: <em>X</em> ∼ Binom(<em>n, p</em>).</li>
+<li><span class="item-marker" aria-hidden="true">•</span> <em>X</em> =“počet <em>α</em>-částic emitovaných poloniem během 8 minut” (Rutherford, Geiger).</li>
+<li><span class="item-marker" aria-hidden="true">•</span> <em>X</em> =“počet požadavků, které přijdou na server během 15 sekund”.</li>
+<li><span class="item-marker" aria-hidden="true">•</span> <em>X</em> =“počet zákazníků v obchodě během polední pauzy”.</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Konečná populace: <em>n jedinců</em> se <em>nezávisle</em> rozhodne, zda jít do obchodu.<ul class="reading-list" role="list">
+<li><span class="item-marker" aria-hidden="true">–</span> Pak <em>X</em> je <em>binomická</em> náhodná veličina: <em>X</em> ∼ Binom(<em>n, p</em>).</li>
 </ul></li>
-<li><span class="item-marker" aria-hidden="true">•</span>Nekonečná populace: zajímá nás rozdělení <em>X</em> ∼ Binom(<em>n, p</em>) <em>v limitě n</em> → ∞.<ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">–</span>Užitečná aproximace pro veliké populace (molekuly plynu, uživatelé internetu, atp.).</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Nekonečná populace: zajímá nás rozdělení <em>X</em> ∼ Binom(<em>n, p</em>) <em>v limitě n</em> → ∞.<ul class="reading-list" role="list">
+<li><span class="item-marker" aria-hidden="true">–</span> Užitečná aproximace pro veliké populace (molekuly plynu, uživatelé internetu, atp.).</li>
 </ul></li>
 </ul>
 
 <div class="admonition example"><p class="admonition-title">Příklad 3.67 <span class="statement-name">(– počet zákazníků v obchodě během polední pauzy)<strong>.</strong></span></p>
 
 <ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">•</span><em>n</em> je počet obyvatel ve městě</li>
-<li><span class="item-marker" aria-hidden="true">•</span>počet obchodů je úměrný počtu lidí: <em>n</em><sub><em>o</em></sub> =<em> ρn</em>, kde <em>ρ</em> je hustota obchodů</li>
-<li><span class="item-marker" aria-hidden="true">•</span>pravděpodobnost, že člověk půjde do <em>nějakého</em> obchodu: <em>z</em></li>
-<li><span class="item-marker" aria-hidden="true">•</span>pravděpodobnost, že člověk půjde do <em>konkrétního</em> obchodu: <em>p</em> =<em> z/n</em><sub><em>o</em></sub> =<em> z/</em>(<em>ρn</em>)</li>
-<li><span class="item-marker" aria-hidden="true">•</span>počet lidí, kteří půjdou do tohoto obchodu: <em>X</em> ∼ Binom(<em>n, p</em>)</li>
+<li><span class="item-marker" aria-hidden="true">•</span> <em>n</em> je počet obyvatel ve městě</li>
+<li><span class="item-marker" aria-hidden="true">•</span> počet obchodů je úměrný počtu lidí: <em>n</em><sub><em>o</em></sub> =<em> ρn</em>, kde <em>ρ</em> je hustota obchodů</li>
+<li><span class="item-marker" aria-hidden="true">•</span> pravděpodobnost, že člověk půjde do <em>nějakého</em> obchodu: <em>z</em></li>
+<li><span class="item-marker" aria-hidden="true">•</span> pravděpodobnost, že člověk půjde do <em>konkrétního</em> obchodu: <em>p</em> =<em> z/n</em><sub><em>o</em></sub> =<em> z/</em>(<em>ρn</em>)</li>
+<li><span class="item-marker" aria-hidden="true">•</span> počet lidí, kteří půjdou do tohoto obchodu: <em>X</em> ∼ Binom(<em>n, p</em>)</li>
 </ul>
 
 <div class="facsimile" style="width:34.864em" data-crop="64,275,1723,1416,1769" data-label-masks=""><img src="assets/sazba/p064-275-1723.webp" loading="lazy" width="1141" height="46" alt=""><span class="transcript">• očekávaný počet je E X = np = nz/(ρn) = z/ρ = λ . . . konstantní.</span></div>
@@ -1522,25 +1522,25 @@
 ### 3.7.8 Shrnutí důležitých diskrétních rozdělení {#subsubsection-3-7-8}
 
 <ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">•</span><em>Bernoulliho</em> (Alternativní) rozdělení s parametrem <em>p</em>, 0 ≤ <em>p</em> ≤ 1, <em>X</em> ∼ Be(<em>p</em>): (jiná běžná značení <em>X</em> ∼ Bernoulli(<em>p</em>), <em>X</em> ∼ Alt(<em>p</em>)) (Jeden hod nevyvážnou mincí s pravděpodobností hlavy <em>p</em>.)</li>
+<li><span class="item-marker" aria-hidden="true">•</span> <em>Bernoulliho</em> (Alternativní) rozdělení s parametrem <em>p</em>, 0 ≤ <em>p</em> ≤ 1, <em>X</em> ∼ Be(<em>p</em>): (jiná běžná značení <em>X</em> ∼ Bernoulli(<em>p</em>), <em>X</em> ∼ Alt(<em>p</em>)) (Jeden hod nevyvážnou mincí s pravděpodobností hlavy <em>p</em>.)</li>
 </ul>
 
 <div class="facsimile" style="width:26.369em" data-crop="67,514,554,1377,601" data-label-masks=""><img src="assets/sazba/p067-514-554.webp" loading="lazy" width="863" height="47" alt=""><span class="transcript">P(1) = p, P(0) = q = 1 −p, E X = p, var X = p(1 −p).</span></div>
 
 <ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">•</span><em>Binomické</em> rozdělení s parametrem <em>p</em>, 0 ≤ <em>p</em> ≤ 1, <em>X</em> ∼ Binom(<em>n, p</em>), Bin(<em>n, p</em>): (Počet hlav v <em>n</em> hodech nevyvážnou mincí.)</li>
+<li><span class="item-marker" aria-hidden="true">•</span> <em>Binomické</em> rozdělení s parametrem <em>p</em>, 0 ≤ <em>p</em> ≤ 1, <em>X</em> ∼ Binom(<em>n, p</em>), Bin(<em>n, p</em>): (Počet hlav v <em>n</em> hodech nevyvážnou mincí.)</li>
 </ul>
 
 <div class="facsimile" style="width:28.142em" data-crop="67,485,753,1406,850" data-label-masks=""><img src="assets/sazba/p067-485-753.webp" loading="lazy" width="921" height="97" alt=""><span class="transcript">! n k pk(1 −p)n−k, E X = np, var X = np(1 −p). P(X = k) =</span></div>
 
 <ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">•</span><em>Geometrické</em> rozdělení s parametrem <em>p</em>, 0<em> &lt; p &lt;</em> 1, <em>X</em> ∼ Geom(<em>p</em>): (Počet hodů nevyvážnou mincí, než padne první hlava.)</li>
+<li><span class="item-marker" aria-hidden="true">•</span> <em>Geometrické</em> rozdělení s parametrem <em>p</em>, 0<em> &lt; p &lt;</em> 1, <em>X</em> ∼ Geom(<em>p</em>): (Počet hodů nevyvážnou mincí, než padne první hlava.)</li>
 </ul>
 
 <div class="facsimile" style="width:29.364em" data-crop="67,465,999,1426,1090" data-label-masks=""><img src="assets/sazba/p067-465-999.webp" loading="lazy" width="961" height="91" alt=""><span class="transcript">p, var X = 1 −p P(X = k) = (1 −p)k−1p, k = 1, 2, . . . , E X = 1 p2 .</span></div>
 
 <ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">•</span><em>Poissonovo</em> rozdělení s parametrem <em>λ &gt;</em> 0, <em>X</em> ∼ Poisson(<em>λ</em>): (V jistém smyslu limita binomického pro <em>n</em> → ∞.)</li>
+<li><span class="item-marker" aria-hidden="true">•</span> <em>Poissonovo</em> rozdělení s parametrem <em>λ &gt;</em> 0, <em>X</em> ∼ Poisson(<em>λ</em>): (V jistém smyslu limita binomického pro <em>n</em> → ∞.)</li>
 </ul>
 
 <div class="facsimile" style="width:24.842em" data-crop="67,539,1234,1352,1330" data-label-masks=""><img src="assets/sazba/p067-539-1234.webp" loading="lazy" width="813" height="96" alt=""><span class="transcript">P(X = k) = λk k! e−λ, k = 0, 1, 2, . . . , E X = var X = λ.</span></div>
@@ -1634,7 +1634,7 @@
 <p>Normální rozdělení se používá pro modelování veličin pozorovatelných v přírodě, jako je výška nebo váha. Zároveň jej lze použít pro aproximaci chování součtů či průměrů náhodných veličin</p>
 
 <ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">–</span>více později.</li>
+<li><span class="item-marker" aria-hidden="true">–</span> více později.</li>
 </ul>
 
 <div class="admonition definition"><p class="admonition-title">Definice 3.77.</p>
@@ -1644,13 +1644,13 @@
 <p>Značení: <em>X</em> ∼ N(<em>µ, σ</em><sup>2</sup>).</p>
 
 <ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">•</span>Pozor: některé knihy a programy používají <em>X</em> ∼ N(<em>µ, σ</em>).</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Pozor: některé knihy a programy používají <em>X</em> ∼ N(<em>µ, σ</em>).</li>
 </ul>
 
 <div class="facsimile" style="width:20.289em" data-crop="70,275,878,939,955" data-label-masks=""><img src="assets/sazba/p070-275-878.webp" loading="lazy" width="664" height="77" alt=""><span class="transcript">• Symbolem σ v dalším textu myslíme √ σ2.</span></div>
 
 <ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">•</span>N(0<em>,</em> 1) nazýváme <em>standardní normální</em> rozdělení.</li>
+<li><span class="item-marker" aria-hidden="true">•</span> N(0<em>,</em> 1) nazýváme <em>standardní normální</em> rozdělení.</li>
 </ul>
 
 <p>Distribuční funkce:</p>
@@ -1704,7 +1704,7 @@
 <p>Pokusme se ji co nejjednodušeji <em>převést na</em> veličinu <em>Z</em> s parametry E<em> Z</em> = 0 a var<em> Z</em> = 1 (<em>standardizace</em>):</p>
 
 <ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">•</span>Odečteme střední hodnotu <em>µ</em>. Potom</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Odečteme střední hodnotu <em>µ</em>. Potom</li>
 </ul>
 
 <div class="facsimile" style="width:36.911em" data-crop="72,275,656,1483,900" data-label-masks=""><img src="assets/sazba/p072-275-656.webp" loading="lazy" width="1208" height="244" alt=""><span class="transcript">E(X −µ) = E X −µ = 0 a var(X −µ) = var X = σ2. • Přeškálujeme hodnotou σ = √ var X σ2 = σ2 = E(X −µ) = var(X −µ) X −µ X −µ   σ2 = 1. E σ = 0 a var σ σ</span></div>
@@ -1754,13 +1754,13 @@
 ### 3.8.6 Shrnutí důležitých spojitých rozdělení {#subsubsection-3-8-6}
 
 <ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">•</span><em>Rovnoměrné</em> rozdělení na intervalu [<em>a, b</em>], <em>X</em> ∼ Unif(<em>a, b</em>):</li>
+<li><span class="item-marker" aria-hidden="true">•</span> <em>Rovnoměrné</em> rozdělení na intervalu [<em>a, b</em>], <em>X</em> ∼ Unif(<em>a, b</em>):</li>
 </ul>
 
 <div class="facsimile" style="width:26.369em" data-crop="74,514,465,1377,560" data-label-masks=""><img src="assets/sazba/p074-514-465.webp" loading="lazy" width="863" height="95" alt=""><span class="transcript">2 , var X = (b −a)2 fX(x) = 1 b −a, x ∈[a, b] E X = a + b 12 .</span></div>
 
 <ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">•</span><em>Exponenciální</em> rozdělení s parametrem <em>λ &gt;</em> 0, <em>X</em> ∼ Exp(<em>λ</em>):</li>
+<li><span class="item-marker" aria-hidden="true">•</span> <em>Exponenciální</em> rozdělení s parametrem <em>λ &gt;</em> 0, <em>X</em> ∼ Exp(<em>λ</em>):</li>
 </ul>
 
 <div class="facsimile" style="width:34.681em" data-crop="74,275,656,1410,943" data-label-masks=""><img src="assets/sazba/p074-275-656.webp" loading="lazy" width="1135" height="287" alt=""><span class="transcript">fX(x) = λe−λx, x ∈[0, ∞) E X = 1 λ, var X = 1 λ2 . • Normální (Gaussovo) rozdělení s parametry µ ∈R a σ2 &gt; 0, X ∼N(µ, σ2): 2πσ2 e−(x−µ)2 fX(x) = 1 √ 2σ2 , x ∈(−∞, ∞) E X = µ, var X = σ2.</span></div>

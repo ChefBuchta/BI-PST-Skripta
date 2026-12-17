@@ -13,8 +13,8 @@
 <p>Poznámky:</p>
 
 <ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">•</span>Bodový odhad je příkladem tzv. <em>statistiky</em>, což je libovolná funkce náhodného výběru, která nezávisí na parametru <em>θ</em>.</li>
-<li><span class="item-marker" aria-hidden="true">•</span>Obecně můžeme sestrojit také bodový odhad nějaké funkce parametru <em>g</em>(<em>θ</em>).</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Bodový odhad je příkladem tzv. <em>statistiky</em>, což je libovolná funkce náhodného výběru, která nezávisí na parametru <em>θ</em>.</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Obecně můžeme sestrojit také bodový odhad nějaké funkce parametru <em>g</em>(<em>θ</em>).</li>
 </ul>
 
 <div class="facsimile" style="width:36.147em" data-crop="115,275,911,1458,1001" data-label-masks=""><img src="assets/sazba/p115-275-911.webp" loading="lazy" width="1183" height="90" alt=""><span class="transcript">• Typickým příkladem je g(λ) = 1 λ = E X pro X mající exponenciální rozdělení.</span></div>
@@ -24,31 +24,31 @@
 ### 7.1.1 Nejužívanější bodové odhady {#subsubsection-7-1-1}
 
 <ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">•</span><em>Výběrový průměr</em> – bodový odhad střední hodnoty E<em> X</em>:</li>
+<li><span class="item-marker" aria-hidden="true">•</span> <em>Výběrový průměr</em> – bodový odhad střední hodnoty E<em> X</em>:</li>
 </ul>
 
 <div class="facsimile" style="width:7.058em" data-crop="115,830,1147,1061,1258" data-label-masks=""><img src="assets/sazba/p115-830-1147.webp" loading="lazy" width="231" height="111" alt=""><span class="transcript">n X ¯Xn = 1 Xi. n i=1</span></div>
 
 <ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">•</span><em>Výběrový rozptyl</em> – bodový odhad rozptylu var<em> X</em>:</li>
+<li><span class="item-marker" aria-hidden="true">•</span> <em>Výběrový rozptyl</em> – bodový odhad rozptylu var<em> X</em>:</li>
 </ul>
 
 <div class="facsimile" style="width:35.872em" data-crop="115,275,1343,1449,1620" data-label-masks=""><img src="assets/sazba/p115-275-1343.webp" loading="lazy" width="1174" height="277" alt=""><span class="transcript">n X X = 1 n −1 (Xi −¯Xn)2. s2 n = s2 i=1 • Výběrová směrodatná odchylka – bodový odhad směrodatné odchylky √ var X: q s2n. sn =</span></div>
 
 <ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">•</span><em>k-tý výběrový moment</em> – bodový odhad <em>k</em>-tého momentu <em>µ</em><sub><em>k</em></sub> = E<em> X</em><sup><em>k</em></sup>:</li>
+<li><span class="item-marker" aria-hidden="true">•</span> <em>k-tý výběrový moment</em> – bodový odhad <em>k</em>-tého momentu <em>µ</em><sub><em>k</em></sub> = E<em> X</em><sup><em>k</em></sup>:</li>
 </ul>
 
 <div class="facsimile" style="width:7.303em" data-crop="115,826,1716,1065,1828" data-label-masks=""><img src="assets/sazba/p115-826-1716.webp" loading="lazy" width="239" height="112" alt=""><span class="transcript">n X mk = 1 Xk i . n i=1</span></div>
 
 <ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">•</span><em>Výběrová kovariance</em> – bodový odhad kovariance:</li>
+<li><span class="item-marker" aria-hidden="true">•</span> <em>Výběrová kovariance</em> – bodový odhad kovariance:</li>
 </ul>
 
 <div class="facsimile" style="width:16.592em" data-crop="115,674,1913,1217,2024" data-label-masks=""><img src="assets/sazba/p115-674-1913.webp" loading="lazy" width="543" height="111" alt=""><span class="transcript">n X sX,Y = 1 n −1 (Xi −¯Xn)(Yi −¯Yn). i=1</span></div>
 
 <ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">•</span><em>Výběrový korelační koeficient</em> – bodový odhad korelačního koeficientu:</li>
+<li><span class="item-marker" aria-hidden="true">•</span> <em>Výběrový korelační koeficient</em> – bodový odhad korelačního koeficientu:</li>
 </ul>
 
 <div class="facsimile" style="width:8.647em" data-crop="115,804,2103,1087,2196" data-label-masks=""><img src="assets/sazba/p115-804-2103.webp" loading="lazy" width="283" height="93" alt=""><span class="transcript">rX,Y = r = sX,Y , sXsY</span></div>
@@ -106,7 +106,7 @@
 <div class="facsimile" style="width:31.625em" data-crop="116,275,1748,1310,1887" data-label-masks=""><img src="assets/sazba/p116-275-1748.webp" loading="lazy" width="1035" height="139" alt=""><span class="transcript">• Nestrannost: n X n X n X E ¯Xn = E 1 Xi = 1 Xi = 1 E Xi = µ. n E n n i=1 i=1 i=1</span></div>
 
 <ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">•</span><em>Konzistence</em>: ze slabého zákona velkých čísel</li>
+<li><span class="item-marker" aria-hidden="true">•</span> <em>Konzistence</em>: ze slabého zákona velkých čísel</li>
 </ul>
 
 <div class="facsimile" style="width:28.600em" data-crop="116,275,1986,1211,2177" data-label-masks=""><img src="assets/sazba/p116-275-1986.webp" loading="lazy" width="936" height="191" alt=""><span class="transcript">P −→µ pro n → ∞. ¯Xn • To samé plyne z předchozí věty a faktu, že var ¯Xn = σ2 n →0.</span></div>
@@ -164,14 +164,14 @@
 <div class="facsimile" style="width:23.986em" data-crop="119,275,596,1060,656" data-label-masks=""><img src="assets/sazba/p119-275-596.webp" loading="lazy" width="785" height="60" alt=""><span class="transcript">• Napočítáme teoretické momenty E Xk i , k = 1, ..., d.</span></div>
 
 <ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">•</span>Vyjádříme parametry jako funkce momentů.</li>
-<li><span class="item-marker" aria-hidden="true">•</span>Odhadneme teoretické momenty pomocí výběrových momentů:</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Vyjádříme parametry jako funkce momentů.</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Odhadneme teoretické momenty pomocí výběrových momentů:</li>
 </ul>
 
 <div class="facsimile" style="width:10.847em" data-crop="119,768,822,1123,934" data-label-masks=""><img src="assets/sazba/p119-768-822.webp" loading="lazy" width="355" height="112" alt=""><span class="transcript">n X i = mk = 1 [ E Xk Xk i . n i=1</span></div>
 
 <ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">•</span>Dosadíme odhadnuté momenty do vztahů mezi parametry a teoretickými momenty. Odhady parametrů sestavíme řešením příslušné soustavy rovnic.</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Dosadíme odhadnuté momenty do vztahů mezi parametry a teoretickými momenty. Odhady parametrů sestavíme řešením příslušné soustavy rovnic.</li>
 </ul>
 
 <div class="facsimile" style="width:40.944em" data-crop="119,235,1091,1575,1218" data-label-masks=""><img src="assets/sazba/p119-235-1091.webp" loading="lazy" width="1340" height="127" alt=""><span class="transcript">Metoda dává rozumné odhady, protože ze zákona velkých čísel konvergují empirické mo- menty ke skutečným, mk →E Xk i pro n →+∞. Odhady jsou tak vždy konzistentní. Po- známka: Pro pokrytí všech parametrů je někdy potřeba vyjádřit i momenty vyšších řádů.</span></div>
@@ -181,19 +181,19 @@
 <p>Uvažujme <em>X</em><sub>1</sub><em>, . . . , X</em><sub><em>n</em></sub> náhodný výběr z rozdělení <em>F</em><sub>(</sub><sub><em>µ,σ</em></sub>2<sub>)</sub>, kde E<em> X</em><sub><em>i</em></sub> =<em> µ</em> a var<em> X</em><sub><em>i</em></sub> =<em> σ</em><sup>2</sup>.</p>
 
 <ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">•</span>První dva momenty jsou:</li>
+<li><span class="item-marker" aria-hidden="true">•</span> První dva momenty jsou:</li>
 </ul>
 
 <div class="facsimile" style="width:36.636em" data-crop="119,275,1489,1474,1729" data-label-masks=""><img src="assets/sazba/p119-275-1489.webp" loading="lazy" width="1199" height="240" alt=""><span class="transcript">i = var Xi + (E Xi)2 = σ2 + µ2. E Xi = µ, E X2 • Parametry lze vyjádřit jako funkce momentů: µ = E Xi, σ2 = E X2 i −(E Xi)2. • Odhadneme E Xi pomocí m1 a E X2 i pomocí m2.</span></div>
 
 <ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">•</span><em>Získáme odhad rozptylu</em></li>
+<li><span class="item-marker" aria-hidden="true">•</span> <em>Získáme odhad rozptylu</em></li>
 </ul>
 
 <div class="facsimile" style="width:10.786em" data-crop="119,769,1824,1122,1986" data-label-masks=""><img src="assets/sazba/p119-769-1824.webp" loading="lazy" width="353" height="162" alt=""><span class="transcript">ˆσ2 n = m2 −m2 1 n X = 1 i −( ¯Xn)2. X2 n i=1</span></div>
 
 <ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">•</span>Po úpravě</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Po úpravě</li>
 </ul>
 
 <div class="facsimile" style="width:17.692em" data-crop="119,656,2065,1235,2176" data-label-masks=""><img src="assets/sazba/p119-656-2065.webp" loading="lazy" width="579" height="111" alt=""><span class="transcript">n X ! = n −1 n = 1 i −n( ¯Xn)2 ˆσ2 X2 n s2 n. n i=1</span></div>
@@ -241,15 +241,15 @@
 <p>Poznámky:</p>
 
 <ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">•</span>Jako maximálně věrohodný odhad funkce parametru <em>g</em>(<em>θ</em>) lze vzít <em>g</em>(<sup>ˆ</sup><em>θ</em><sub><em>n</em></sub>).</li>
-<li><span class="item-marker" aria-hidden="true">•</span>Často je výhodné maximalizovat logaritmickou věrohodnostní funkci ln<em> L</em>(<em>θ</em>;<strong> x</strong>), protože se součin změní na součet.</li>
-<li><span class="item-marker" aria-hidden="true">•</span>V případě<em> k</em>-rozměrného parametru<em> θ</em> = (<em>θ</em><sub>1</sub><em>, . . . , θ</em><sub><em>k</em></sub>) tak obvykle řešíme soustavu rovnic</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Jako maximálně věrohodný odhad funkce parametru <em>g</em>(<em>θ</em>) lze vzít <em>g</em>(<sup>ˆ</sup><em>θ</em><sub><em>n</em></sub>).</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Často je výhodné maximalizovat logaritmickou věrohodnostní funkci ln<em> L</em>(<em>θ</em>;<strong> x</strong>), protože se součin změní na součet.</li>
+<li><span class="item-marker" aria-hidden="true">•</span> V případě<em> k</em>-rozměrného parametru<em> θ</em> = (<em>θ</em><sub>1</sub><em>, . . . , θ</em><sub><em>k</em></sub>) tak obvykle řešíme soustavu rovnic</li>
 </ul>
 
 <div class="facsimile" style="width:18.944em" data-crop="120,637,2008,1257,2101" data-label-masks=""><img src="assets/sazba/p120-637-2008.webp" loading="lazy" width="620" height="93" alt=""><span class="transcript">∂ln L(θ1, . . . , θk; x) = 0 pro j = 1, . . . , k. ∂θj</span></div>
 
 <ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">•</span>Jsou-li splněny tzv. podmínky regularity (viz literatura), odhady získané metodou ma&shy;ximální věrohodnosti jsou konzistentní, asymptoticky nestranné a mají asymptoticky normální rozdělení.</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Jsou-li splněny tzv. podmínky regularity (viz literatura), odhady získané metodou ma&shy;ximální věrohodnosti jsou konzistentní, asymptoticky nestranné a mají asymptoticky normální rozdělení.</li>
 </ul>
 
 </div>

@@ -21,13 +21,13 @@
 <div class="facsimile" style="width:24.903em" data-crop="123,275,1279,1090,1375" data-label-masks=""><img src="assets/sazba/p123-275-1279.webp" loading="lazy" width="815" height="96" alt=""><span class="transcript">• To znamená, že  = α. θ /∈(L, U) P</span></div>
 
 <ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">•</span>Pro <em>oboustranný</em> (<em>symetrický</em>) interval spolehlivosti volíme <em>L</em> a <em>U</em> tak, aby platilo</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Pro <em>oboustranný</em> (<em>symetrický</em>) interval spolehlivosti volíme <em>L</em> a <em>U</em> tak, aby platilo</li>
 </ul>
 
 <div class="facsimile" style="width:15.858em" data-crop="123,686,1488,1205,1578" data-label-masks=""><img src="assets/sazba/p123-686-1488.webp" loading="lazy" width="519" height="90" alt=""><span class="transcript">2 a P(U &lt; θ) = α P(θ &lt; L) = α 2 .</span></div>
 
 <ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">•</span>Nejčastěji se používají hodnoty <em>α</em> = 0<em>.</em>05 nebo <em>α</em> = 0<em>.</em>01, tj. hledáme 95% nebo 99% interval spolehlivosti.</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Nejčastěji se používají hodnoty <em>α</em> = 0<em>.</em>05 nebo <em>α</em> = 0<em>.</em>01, tj. hledáme 95% nebo 99% interval spolehlivosti.</li>
 </ul>
 
 ### 8.1.1 Jednostranné intervaly spolehlivosti {#subsubsection-8-1-1}
@@ -49,18 +49,18 @@
 <p>Existuje více možností, jak sestavit konfidenční intervaly, v závislosti na sledovaném roz&shy;dělení a významu parametrů. Budeme používat následující obecný postup:</p>
 
 <ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">•</span>Najděme statistiku <em>H</em>(<em>θ</em>), která:<ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">–</span>závisí na odhadovaném parametru <em>θ</em>,</li>
-<li><span class="item-marker" aria-hidden="true">–</span>závisí na náhodném výběru <em>X</em><sub>1</sub><em>, ..., X</em><sub><em>n</em></sub>,</li>
-<li><span class="item-marker" aria-hidden="true">–</span>má známé rozdělení.</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Najděme statistiku <em>H</em>(<em>θ</em>), která:<ul class="reading-list" role="list">
+<li><span class="item-marker" aria-hidden="true">–</span> závisí na odhadovaném parametru <em>θ</em>,</li>
+<li><span class="item-marker" aria-hidden="true">–</span> závisí na náhodném výběru <em>X</em><sub>1</sub><em>, ..., X</em><sub><em>n</em></sub>,</li>
+<li><span class="item-marker" aria-hidden="true">–</span> má známé rozdělení.</li>
 </ul></li>
-<li><span class="item-marker" aria-hidden="true">•</span>Nalezneme takové meze <em>h</em><sub><em>L</em></sub> a <em>h</em><sub><em>U</em></sub>, pro které</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Nalezneme takové meze <em>h</em><sub><em>L</em></sub> a <em>h</em><sub><em>U</em></sub>, pro které</li>
 </ul>
 
 <div class="facsimile" style="width:13.383em" data-crop="124,726,914,1164,990" data-label-masks=""><img src="assets/sazba/p124-726-914.webp" loading="lazy" width="438" height="76" alt=""><span class="transcript"> = 1 −α. hL &lt; H(θ) &lt; hU P</span></div>
 
 <ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">•</span>Úpravou nerovností osamostatníme <em>θ</em> a získáme</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Úpravou nerovností osamostatníme <em>θ</em> a získáme</li>
 </ul>
 
 <div class="facsimile" style="width:10.786em" data-crop="124,769,1105,1122,1176" data-label-masks=""><img src="assets/sazba/p124-769-1105.webp" loading="lazy" width="353" height="71" alt=""><span class="transcript"> = 1 −α. L &lt; θ &lt; U P</span></div>
@@ -168,8 +168,8 @@
 <p>kde <em>z</em><sub><em>α/</em></sub><sub>2</sub> je kritická hodnota N(0<em>,</em> 1). Jednostranné intervaly analogicky.</p>
 
 <ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">•</span><em>Přibližná</em> spolehlivost intervalu je pak 1 − <em>α</em>.</li>
-<li><span class="item-marker" aria-hidden="true">•</span>Dostatečný rozsah výběru obvykle znamená <em>n</em> = 30 či <em>n</em> = 50. V případě rozdělení výrazně odlišných od normálního (více vrcholů hustoty, šikmost) musí často být<em> n</em> ještě vyšší.</li>
+<li><span class="item-marker" aria-hidden="true">•</span> <em>Přibližná</em> spolehlivost intervalu je pak 1 − <em>α</em>.</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Dostatečný rozsah výběru obvykle znamená <em>n</em> = 30 či <em>n</em> = 50. V případě rozdělení výrazně odlišných od normálního (více vrcholů hustoty, šikmost) musí často být<em> n</em> ještě vyšší.</li>
 </ul>
 
 <h4 class="topic-heading"><strong>Odhad střední hodnoty pro jiné než normální rozdělení</strong></h4>
@@ -309,20 +309,20 @@
 <p>kde <em>t</em><sub><em>α/</em></sub><sub>2</sub><sub><em>,n</em></sub><sub>−</sub><sub>1</sub> je kritická hodnota <em>Studentova t-rozdělení s n-1 stupni volnosti</em>. Jednostranné intervaly analogicky.</p>
 
 <ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">•</span><em>Přibližná</em> spolehlivost intervalu je pak 1 − <em>α</em>.</li>
-<li><span class="item-marker" aria-hidden="true">•</span>Dostatečný rozsah výběru obvykle znamená <em>n</em> = 30 či <em>n</em> = 50. V případě rozdělení výrazně odlišných od normálního (více vrcholů hustoty, šikmost) musí často být<em> n</em> ještě vyšší.</li>
+<li><span class="item-marker" aria-hidden="true">•</span> <em>Přibližná</em> spolehlivost intervalu je pak 1 − <em>α</em>.</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Dostatečný rozsah výběru obvykle znamená <em>n</em> = 30 či <em>n</em> = 50. V případě rozdělení výrazně odlišných od normálního (více vrcholů hustoty, šikmost) musí často být<em> n</em> ještě vyšší.</li>
 </ul>
 
 <div class="facsimile" style="width:25.025em" data-crop="130,495,1113,1314,2179" data-label-masks=""><img src="assets/sazba/p130-495-1113.webp" loading="lazy" width="819" height="1066" alt=""><span class="transcript">¯ Xn−µ sn/√n ∼tn−1 T = Oboustrann´y 1 −α α/2 α/2 0 tα/2,n−1 −tα/2,n−1 Jednostrann´y 1 −α α 0 tα,n−1 −∞ 1 −α α/2 α/2 zα/2 −zα/2 0 tα/2,n−1 −tα/2,n−1</span></div>
 
 <ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">•</span>Intervaly spolehlivosti <em>µ</em> pro neznámé <em>σ</em><sup>2</sup> jsou širší než pro známé <em>σ</em><sup>2</sup>.</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Intervaly spolehlivosti <em>µ</em> pro neznámé <em>σ</em><sup>2</sup> jsou širší než pro známé <em>σ</em><sup>2</sup>.</li>
 </ul>
 
 <a class="source-page" id="strana-131" href="assets/BI-PST-Textbook.pdf#page=131">Strana 131</a>
 
 <ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">•</span>V limitě <em>n</em> → +∞ obě rozdělení (a tedy i kritické hodnoty) splývají.</li>
+<li><span class="item-marker" aria-hidden="true">•</span> V limitě <em>n</em> → +∞ obě rozdělení (a tedy i kritické hodnoty) splývají.</li>
 </ul>
 
 <div class="admonition example"><p class="admonition-title">Příklad 8.10 <span class="statement-name">(– hmotnost kaprů)<strong>.</strong></span></p>
@@ -357,7 +357,7 @@
 
 <div class="facsimile" style="width:7.547em" data-crop="131,781,2089,1028,2136" data-label-masks=""><img src="assets/sazba/p131-781-2089.webp" loading="lazy" width="247" height="47" alt=""><span class="transcript">(−∞, 4.646) kg.</span></div>
 
-<p>Pokud by nám například prodejce tvrdil, že střední váha kaprů je 4<em>.</em>8 kg, můžeme s 90% jisto&shy;tou říct, že nemá pravdu. Takové úvahy jsou základem<em> testování hypotéz</em>, viz příští přednášku.</p>
+<p>Pokud by nám například prodejce tvrdil, že střední váha kaprů je 4<em>.</em>8 kg, můžeme s 90% jisto&shy;tou říct, že nemá pravdu. Takové úvahy jsou základem<em> testování hypotéz</em>, viz příští přednášku.</p>
 
 </div>
 
@@ -401,6 +401,6 @@
 
 <div class="facsimile" style="width:34.589em" data-crop="133,235,937,1367,1236" data-label-masks=""><img src="assets/sazba/p133-235-937.webp" loading="lazy" width="1132" height="299" alt=""><span class="transcript">! (n −1)s2 10 = 0.0342 kg2 s2 n χ2 , +∞ α,n−1 α = 10% = 0.1 9 · 0.0342  14.684 , +∞ 0.1,9 = 14.684 Horní jednostranný 90% konfidenční interval pro σ2 je tedy χ2 (0.0210, +∞) kg2.</span></div>
 
-<p>Pokud by nám například prodejce tvrdil, že rozptyl váhy kaprů je 0<em>.</em>01 kg<sup>2</sup>, tedy že směro&shy;datná odchylka je 100 gramů, můžeme s 90% jistotou říct, že nemá pravdu.</p>
+<p>Pokud by nám například prodejce tvrdil, že rozptyl váhy kaprů je 0<em>.</em>01 kg<sup>2</sup>, tedy že směro&shy;datná odchylka je 100 gramů, můžeme s 90% jistotou říct, že nemá pravdu.</p>
 
 </div>

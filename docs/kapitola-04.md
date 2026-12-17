@@ -39,7 +39,7 @@
 <p><em>Distribuční funkce F</em><sub><em>X,Y</em></sub> <em>náhodných veličin X a Y má následující vlastnosti:</em></p>
 
 <ol class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">i)</span><em>Když x</em><sub>1</sub> <em>&lt; x</em><sub>2</sub> <em>a y</em><sub>1</sub> <em>&lt; y</em><sub>2</sub> <em>tak F</em><sub><em>X,Y</em></sub><sub> (</sub><em>x</em><sub>1</sub><em>, y</em><sub>1</sub>) ≤ <em>F</em><sub><em>X,Y</em></sub><sub> (</sub><em>x</em><sub>2</sub><em>, y</em><sub>2</sub>)</li>
+<li><span class="item-marker">i)</span> <em>Když x</em><sub>1</sub> <em>&lt; x</em><sub>2</sub> <em>a y</em><sub>1</sub> <em>&lt; y</em><sub>2</sub> <em>tak F</em><sub><em>X,Y</em></sub><sub> (</sub><em>x</em><sub>1</sub><em>, y</em><sub>1</sub>) ≤ <em>F</em><sub><em>X,Y</em></sub><sub> (</sub><em>x</em><sub>2</sub><em>, y</em><sub>2</sub>)</li>
 </ol>
 
 <div class="facsimile" style="width:19.678em" data-crop="75,240,1925,884,2196" data-label-masks=""><img src="assets/sazba/p075-240-1925.webp" loading="lazy" width="644" height="271" alt=""><span class="transcript">ii) ∀y ∈R, lim x→−∞FX,Y (x, y) = 0 a ∀x ∈R, lim y→−∞FX,Y (x, y) = 0 iii) ∀y ∈R, lim x→∞FX,Y (x, y) = FY (y) a ∀x ∈R, lim y→∞FX,Y (x, y) = FX(x).</span></div>
@@ -299,13 +299,13 @@
 <a class="source-page" id="strana-82" href="assets/BI-PST-Textbook.pdf#page=82">Strana 82</a>
 
 <ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">•</span>V bodech (<em>x, y</em>), kde derivace existuje, platí</li>
+<li><span class="item-marker" aria-hidden="true">•</span> V bodech (<em>x, y</em>), kde derivace existuje, platí</li>
 </ul>
 
 <div class="facsimile" style="width:12.192em" data-crop="82,746,407,1145,502" data-label-masks=""><img src="assets/sazba/p082-746-407.webp" loading="lazy" width="399" height="95" alt=""><span class="transcript">fX,Y (x, y) = ∂2FX,Y ∂x∂y (x, y).</span></div>
 
 <ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">•</span><em>Sdružená distribuční funkce</em> je <em>spojitá</em>.</li>
+<li><span class="item-marker" aria-hidden="true">•</span> <em>Sdružená distribuční funkce</em> je <em>spojitá</em>.</li>
 </ul>
 
 <div class="facsimile" style="width:35.292em" data-crop="82,275,612,1430,924" data-label-masks=""><img src="assets/sazba/p082-275-612.webp" loading="lazy" width="1155" height="312" alt=""><span class="transcript">• Normalizační podmínka ∞ Z ∞ Z fX,Y (x, y)dxdy = 1. −∞ −∞ • Pro všechna x, y ∈R a všechny A, B ∈ B (Borelovské podmnožiny R): P(X = x ∩Y ∈B) = P(X ∈A ∩Y = y) = P(X = x ∩Y = y) = 0.</span></div>
@@ -429,7 +429,7 @@
 <p>Připomeneme: Jedná se o značení a ne o podmíněnou pravděpodobnost, protože P(<em>Y</em> =</p>
 
 <ol class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">y)</span>= 0.</li>
+<li><span class="item-marker">y)</span> = 0.</li>
 </ol>
 
 <p>Pomocí podmíněné distribuční funkce definujeme i podmíněnou hustotu:</p>
@@ -471,13 +471,13 @@
 <div class="facsimile" style="width:12.803em" data-crop="86,695,490,1114,539" data-label-masks=""><img src="assets/sazba/p086-695-490.webp" loading="lazy" width="419" height="49" alt=""><span class="transcript">Y = h(X1, . . . , Xn) = h(X).</span></div>
 
 <ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">•</span>Když mají veličiny<em> X</em><sub>1</sub><em>, . . . , X</em><sub><em>n</em></sub><sub><em> sdružené diskrétní</em></sub> rozdělení s pravděpodobnostmi hodnot P(<strong><em>X</em></strong> =<strong><em> x</em></strong>), pak pro distribuční funkci <em>Y</em> platí vztah</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Když mají veličiny<em> X</em><sub>1</sub><em>, . . . , X</em><sub><em>n</em></sub><sub><em> sdružené diskrétní</em></sub> rozdělení s pravděpodobnostmi hodnot P(<strong><em>X</em></strong> =<strong><em> x</em></strong>), pak pro distribuční funkci <em>Y</em> platí vztah</li>
 </ul>
 
 <div class="facsimile" style="width:33.031em" data-crop="86,405,692,1486,785" data-label-masks=""><img src="assets/sazba/p086-405-692.webp" loading="lazy" width="1081" height="93" alt=""><span class="transcript">X X P(X1 = x1 ∩. . . ∩Xn = xn) = FY (y) = P(Y ≤y) = P(X = x). {x∈Rn: h(x)≤y} h(x1,...,xn)≤y</span></div>
 
 <ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">•</span>Když veličiny <em>X</em><sub>1</sub><em>, . . . , X</em><sub><em>n</em></sub> mají <em>sdružené spojité</em> rozdělení s hustotou <em>f</em><sub><strong><em>X</em></strong></sub>(<strong><em>x</em></strong>), pak</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Když veličiny <em>X</em><sub>1</sub><em>, . . . , X</em><sub><em>n</em></sub> mají <em>sdružené spojité</em> rozdělení s hustotou <em>f</em><sub><strong><em>X</em></strong></sub>(<strong><em>x</em></strong>), pak</li>
 </ul>
 
 <div class="facsimile" style="width:22.947em" data-crop="86,570,903,1321,1018" data-label-masks=""><img src="assets/sazba/p086-570-903.webp" loading="lazy" width="751" height="115" alt=""><span class="transcript">Z · · · Z FY (y) = P(Y ≤y) = fX(x) dx1· · · dxn. {x∈Rn: h(x)≤y}</span></div>
@@ -493,7 +493,7 @@
 <p>Uvažujme pro jednoduchost součet dvou náhodných veličin:</p>
 
 <ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">•</span>Když náhodné veličiny <em>X</em> a <em>Y</em> jsou <em>diskrétní</em> a <em>nezávislé</em>, pak pro <em>Z</em> =<em> X</em> +<em> Y</em> platí</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Když náhodné veličiny <em>X</em> a <em>Y</em> jsou <em>diskrétní</em> a <em>nezávislé</em>, pak pro <em>Z</em> =<em> X</em> +<em> Y</em> platí</li>
 </ul>
 
 <div class="facsimile" style="width:28.569em" data-crop="86,478,1519,1413,1602" data-label-masks=""><img src="assets/sazba/p086-478-1519.webp" loading="lazy" width="935" height="83" alt=""><span class="transcript">X P(X = x) · P(Y = z −x) (diskrétní konvoluce). P(Z = z) = x</span></div>
@@ -501,7 +501,7 @@
 <p>Poznámka: P(<em>X</em> =<em> x</em>) · P(<em>Y</em> =<em> z</em> − <em>x</em>)<em> &gt;</em> 0 jen pro konečně či spočetně mnoho <em>x</em>.</p>
 
 <ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">•</span>Když jsou náhodné veličiny <em>X</em> a <em>Y spojité</em> a <em>nezávislé</em>, pak pro <em>Z</em> =<em> X</em> +<em> Y</em> platí</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Když jsou náhodné veličiny <em>X</em> a <em>Y spojité</em> a <em>nezávislé</em>, pak pro <em>Z</em> =<em> X</em> +<em> Y</em> platí</li>
 </ul>
 
 <div class="facsimile" style="width:24.353em" data-crop="86,547,1772,1344,1900" data-label-masks=""><img src="assets/sazba/p086-547-1772.webp" loading="lazy" width="797" height="128" alt=""><span class="transcript">∞ Z fX(x)fY (z −x) dx (konvoluce fX a fY ). fZ(z) = −∞</span></div>
@@ -601,7 +601,7 @@
 <p>Střední hodnotu E<em> h</em>(<em>X, Y</em> ) reálné funkce <em>h</em> náhodných veličin <em>X</em> a <em>Y</em> můžeme podobně jako u funkce jedné náhodné veličiny spočíst bez určování rozdělení veličiny <em>h</em>(<em>X, Y</em> ).</p>
 
 <ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">•</span>Pro diskrétní náhodné veličiny <em>X</em> a <em>Y</em> platí</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Pro diskrétní náhodné veličiny <em>X</em> a <em>Y</em> platí</li>
 </ul>
 
 <div class="facsimile" style="width:20.503em" data-crop="89,610,816,1281,901" data-label-masks=""><img src="assets/sazba/p089-610-816.webp" loading="lazy" width="671" height="85" alt=""><span class="transcript">X h(xi, yj) P(X = xi ∩Y = yj), E h(X, Y ) = i,j</span></div>
@@ -609,7 +609,7 @@
 <p>pokud řada absolutně konverguje.</p>
 
 <ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">•</span>Pro spojité náhodné veličiny <em>X</em> a <em>Y</em> platí</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Pro spojité náhodné veličiny <em>X</em> a <em>Y</em> platí</li>
 </ul>
 
 <div class="facsimile" style="width:19.464em" data-crop="89,627,1039,1264,1168" data-label-masks=""><img src="assets/sazba/p089-627-1039.webp" loading="lazy" width="637" height="129" alt=""><span class="transcript">∞ Z ∞ Z E h(X, Y ) = h(x, y) fX,Y (x, y) dx dy, −∞ −∞</span></div>
@@ -627,7 +627,7 @@
 <p>Důsledek:</p>
 
 <ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">•</span>E(<em>aX</em> +<em> b</em>) =<em> a</em> E<em> X</em> +<em> b</em>, což jsme dokázali samostatně již dříve.</li>
+<li><span class="item-marker" aria-hidden="true">•</span> E(<em>aX</em> +<em> b</em>) =<em> a</em> E<em> X</em> +<em> b</em>, což jsme dokázali samostatně již dříve.</li>
 </ul>
 
 <p><em>Tato vlastnost často výrazně zjednodušuje výpočty.</em></p>
@@ -675,9 +675,9 @@
 <p><em>Kovariance a korelační koeficient mají následující vlastnosti:</em></p>
 
 <ol class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">i)</span>cov(<em>X, Y</em> ) = E[<em>XY</em> ] − E<em> X</em> E<em> Y .</em></li>
-<li><span class="item-marker" aria-hidden="true">ii)</span><em>X a Y jsou nekorelované, právě když</em> E[<em>XY</em> ] = E<em> X</em> E<em> Y .</em></li>
-<li><span class="item-marker" aria-hidden="true">iii)</span>−1 ≤ <em>ρ</em>(<em>X, Y</em> ) ≤ 1<em>.</em></li>
+<li><span class="item-marker">i)</span> cov(<em>X, Y</em> ) = E[<em>XY</em> ] − E<em> X</em> E<em> Y .</em></li>
+<li><span class="item-marker">ii)</span> <em>X a Y jsou nekorelované, právě když</em> E[<em>XY</em> ] = E<em> X</em> E<em> Y .</em></li>
+<li><span class="item-marker">iii)</span> −1 ≤ <em>ρ</em>(<em>X, Y</em> ) ≤ 1<em>.</em></li>
 </ol>
 
 <div class="facsimile" style="width:33.428em" data-crop="90,245,2062,1339,2189" data-label-masks=""><img src="assets/sazba/p090-245-2062.webp" loading="lazy" width="1094" height="127" alt=""><span class="transcript">iv) ρ(aX + b, cY + d) = ρ(X, Y ) pro všechny a, c &gt; 0 a b, d ∈R. v) ρ(X, Y ) = ±1, právě když existují a, b ∈R, a &gt; 0 tak, že Y = ±aX + b.</span></div>
@@ -689,15 +689,15 @@
 <a class="source-page" id="strana-91" href="assets/BI-PST-Textbook.pdf#page=91">Strana 91</a>
 
 <ol class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">i)</span>cov(<em>X, Y</em> ) = E ((<em>X</em> − E<em> X</em>)(<em>Y</em> − E<em> Y</em> )) = E (<em>XY</em> − <em>X</em> E<em> Y</em> − <em>Y</em> E<em> X</em> + E<em> X</em> E<em> Y</em> )</li>
+<li><span class="item-marker">i)</span> cov(<em>X, Y</em> ) = E ((<em>X</em> − E<em> X</em>)(<em>Y</em> − E<em> Y</em> )) = E (<em>XY</em> − <em>X</em> E<em> Y</em> − <em>Y</em> E<em> X</em> + E<em> X</em> E<em> Y</em> )</li>
 </ol>
 
 <div class="facsimile" style="width:21.175em" data-crop="91,450,386,1143,532" data-label-masks=""><img src="assets/sazba/p091-450-386.webp" loading="lazy" width="693" height="146" alt=""><span class="transcript">= E XY −E(X E Y ) −E(Y E X) + E(E X E Y ) = E XY −E X E Y −E Y E X + E X E Y = E XY −E X E Y</span></div>
 
 <ol class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">ii)</span>Důsledek předchozího bodu. Pokud jsou <em>X</em> a <em>Y</em> nekorelované, je cov(<em>X, Y</em> ) = 0. To znamená podle předchozího bodu, že E<em> XY</em> − E<em> X</em> E<em> Y</em> = 0, po úpravě pak E<em> XY</em> = E<em> X</em> E<em> Y</em> . Opačně, je-li E<em> XY</em> = E<em> X</em> E<em> Y</em> , pak E<em> XY</em> − E<em> X</em> E<em> Y</em> = cov(<em>X, Y</em> ) = 0, tedy jsou nekorelované.</li>
-<li><span class="item-marker" aria-hidden="true">iii)</span>Ze Schwarzovy nerovnosti, viz literatura.</li>
-<li><span class="item-marker" aria-hidden="true">iv)</span>Přímý výpočet z definice. Nejprve si spočteme cov(<em>aX</em>+<em>b, cY</em> +<em>d</em>), var(<em>aX</em>+<em>b</em>) a var(<em>cY</em> +</li>
+<li><span class="item-marker">ii)</span> Důsledek předchozího bodu. Pokud jsou <em>X</em> a <em>Y</em> nekorelované, je cov(<em>X, Y</em> ) = 0. To znamená podle předchozího bodu, že E<em> XY</em> − E<em> X</em> E<em> Y</em> = 0, po úpravě pak E<em> XY</em> = E<em> X</em> E<em> Y</em> . Opačně, je-li E<em> XY</em> = E<em> X</em> E<em> Y</em> , pak E<em> XY</em> − E<em> X</em> E<em> Y</em> = cov(<em>X, Y</em> ) = 0, tedy jsou nekorelované.</li>
+<li><span class="item-marker">iii)</span> Ze Schwarzovy nerovnosti, viz literatura.</li>
+<li><span class="item-marker">iv)</span> Přímý výpočet z definice. Nejprve si spočteme cov(<em>aX</em>+<em>b, cY</em> +<em>d</em>), var(<em>aX</em>+<em>b</em>) a var(<em>cY</em> +</li>
 </ol>
 
 <div class="facsimile" style="width:1.375em" data-crop="91,300,854,345,900" data-label-masks=""><img src="assets/sazba/p091-300-854.webp" loading="lazy" width="45" height="46" alt=""><span class="transcript">d)</span></div>
@@ -711,7 +711,7 @@
 <div class="facsimile" style="width:38.561em" data-crop="91,306,1220,1568,1313" data-label-masks=""><img src="assets/sazba/p091-306-1220.webp" loading="lazy" width="1262" height="93" alt=""><span class="transcript">var(cY + d) = ac cov(X, Y ) p ρ(aX + b, cY + d) = cov(aX + b, cY + d) p c2 var(Y ) = ρ(X, Y ). a2 var(X) p p var(aX + b)</span></div>
 
 <ol class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">v)</span>Z důkazu Schwarzovy nerovnosti, viz literatura.</li>
+<li><span class="item-marker">v)</span> Z důkazu Schwarzovy nerovnosti, viz literatura.</li>
 </ol>
 
 <div class="facsimile" style="width:1.192em" data-crop="91,1534,1431,1573,1463" data-label-masks=""><img src="assets/sazba/p091-1534-1431.webp" loading="lazy" width="39" height="32" alt="Obrázek, strana 91"><span class="transcript"></span></div>
@@ -751,14 +751,14 @@
 <p><em>Rozptyl splňuje následující vlastnosti:</em></p>
 
 <ol class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">i)</span>cov(<em>X, X</em>) = var<em> X.</em></li>
-<li><span class="item-marker" aria-hidden="true">ii)</span><em>Pro X a Y s konečnými druhými momenty platí</em></li>
+<li><span class="item-marker">i)</span> cov(<em>X, X</em>) = var<em> X.</em></li>
+<li><span class="item-marker">ii)</span> <em>Pro X a Y s konečnými druhými momenty platí</em></li>
 </ol>
 
 <div class="facsimile" style="width:19.372em" data-crop="92,620,656,1254,702" data-label-masks=""><img src="assets/sazba/p092-620-656.webp" loading="lazy" width="634" height="46" alt=""><span class="transcript">var(X ± Y ) = var X + var Y ± 2 cov(X, Y ).</span></div>
 
 <ol class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">iii)</span><em>Pro nekorelované (a tedy i pro nezávislé) náhodné veličiny platí</em></li>
+<li><span class="item-marker">iii)</span> <em>Pro nekorelované (a tedy i pro nezávislé) náhodné veličiny platí</em></li>
 </ol>
 
 <div class="facsimile" style="width:32.878em" data-crop="92,245,784,1321,959" data-label-masks=""><img src="assets/sazba/p092-245-784.webp" loading="lazy" width="1076" height="175" alt=""><span class="transcript">var(X ± Y ) = var X + var Y. iv) Pro a, b ∈R platí var(aX + bY ) = a2 var X + b2 var Y + 2ab cov(X, Y ).</span></div>
@@ -770,8 +770,8 @@
 <details class="proof"><summary>Důkaz.</summary>
 
 <ol class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">i)</span>cov(<em>X, X</em>) = E[<em>X</em> ·<em> X</em>] − E<em> X</em> · E<em> X</em> = E[<em>X</em><sup>2</sup>] − (E<em> X</em>)<sup>2</sup> = var<em> X.</em></li>
-<li><span class="item-marker" aria-hidden="true">ii)</span>Pro obecné <em>X</em> a <em>Y</em> :</li>
+<li><span class="item-marker">i)</span> cov(<em>X, X</em>) = E[<em>X</em> ·<em> X</em>] − E<em> X</em> · E<em> X</em> = E[<em>X</em><sup>2</sup>] − (E<em> X</em>)<sup>2</sup> = var<em> X.</em></li>
+<li><span class="item-marker">ii)</span> Pro obecné <em>X</em> a <em>Y</em> :</li>
 </ol>
 
 <p>var(<em>X</em> ±<em> Y</em> ) = E(<em>X</em> ±<em> Y</em> )<sup>2</sup> − (E(<em>X</em> ±<em> Y</em> ))<sup>2</sup> = E(<em>X</em><sup>2</sup> ± 2<em>XY</em> +<em> Y</em> <sup>2</sup>) − (E<em> X</em> ± E<em> Y</em> )<sup>2</sup></p>
@@ -779,8 +779,8 @@
 <div class="facsimile" style="width:32.053em" data-crop="92,500,1270,1549,1379" data-label-masks=""><img src="assets/sazba/p092-500-1270.webp" loading="lazy" width="1049" height="109" alt=""><span class="transcript">= E X2 ± 2 E XY + E Y 2 −(E X)2 ∓2 E X E Y −(E Y )2 = var X + var Y ± (2 E XY −2 E X E Y ) = var X + var Y ± 2 cov(X, Y ).</span></div>
 
 <ol class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">iii)</span>Nekorelované (nebo nezávislé) náhodné veličiny mají v předchozím výsledku kovarianci rovnou nule.</li>
-<li><span class="item-marker" aria-hidden="true">iv)</span>Obdobně jako ii).</li>
+<li><span class="item-marker">iii)</span> Nekorelované (nebo nezávislé) náhodné veličiny mají v předchozím výsledku kovarianci rovnou nule.</li>
+<li><span class="item-marker">iv)</span> Obdobně jako ii).</li>
 </ol>
 
 <div class="facsimile" style="width:1.192em" data-crop="92,1534,1570,1573,1602" data-label-masks=""><img src="assets/sazba/p092-1534-1570.webp" loading="lazy" width="39" height="32" alt="Obrázek, strana 92"><span class="transcript"></span></div>

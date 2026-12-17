@@ -11,11 +11,11 @@
 <div class="admonition example"><p class="admonition-title">Příklady 10.1.</p>
 
 <ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">•</span>Výška otce a výška syna.</li>
-<li><span class="item-marker" aria-hidden="true">•</span>Tělesná výška a váha.</li>
-<li><span class="item-marker" aria-hidden="true">•</span>Průměrná teplota v regionu a zeměpisná šířka.</li>
-<li><span class="item-marker" aria-hidden="true">•</span>Příjem a délka studia.</li>
-<li><span class="item-marker" aria-hidden="true">•</span>Počet čápů a počet novorozenců ve městě (viz literatura).</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Výška otce a výška syna.</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Tělesná výška a váha.</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Průměrná teplota v regionu a zeměpisná šířka.</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Příjem a délka studia.</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Počet čápů a počet novorozenců ve městě (viz literatura).</li>
 </ul>
 
 <p>Nejprve budeme souvislost veličin modelovat pomocí <em>korelace</em>.</p>
@@ -47,9 +47,9 @@
 <div class="facsimile" style="width:8.067em" data-crop="146,260,1916,524,1967" data-label-masks=""><img src="assets/sazba/p146-260-1916.webp" loading="lazy" width="264" height="51" alt=""><span class="transcript">i) ρX,Y ∈[−1, 1].</span></div>
 
 <ol class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">ii)</span><em>Když jsou X a Y nezávislé, pak ρ</em><sub><em>X,Y</em></sub> = 0 <em>(veličiny jsou nekorelované).</em></li>
-<li><span class="item-marker" aria-hidden="true">iii)</span><em>Když Y</em> =<em> a</em> +<em> bX pro b &gt;</em> 0<em>, pak ρ</em><sub><em>X,Y</em></sub> = 1<em>.</em></li>
-<li><span class="item-marker" aria-hidden="true">iv)</span><em>Když Y</em> =<em> a</em> +<em> bX pro b &lt;</em> 0<em>, pak ρ</em><sub><em>X,Y</em></sub> = −1<em>.</em></li>
+<li><span class="item-marker">ii)</span> <em>Když jsou X a Y nezávislé, pak ρ</em><sub><em>X,Y</em></sub> = 0 <em>(veličiny jsou nekorelované).</em></li>
+<li><span class="item-marker">iii)</span> <em>Když Y</em> =<em> a</em> +<em> bX pro b &gt;</em> 0<em>, pak ρ</em><sub><em>X,Y</em></sub> = 1<em>.</em></li>
+<li><span class="item-marker">iv)</span> <em>Když Y</em> =<em> a</em> +<em> bX pro b &lt;</em> 0<em>, pak ρ</em><sub><em>X,Y</em></sub> = −1<em>.</em></li>
 </ol>
 
 </div>
@@ -183,10 +183,10 @@
 <div class="admonition example"><p class="admonition-title">Příklady 10.5.</p>
 
 <ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">•</span>Počet aut na mostě v různou denní dobu.</li>
-<li><span class="item-marker" aria-hidden="true">•</span>Rychlost větru v závislosti na nadmořské výšce.</li>
-<li><span class="item-marker" aria-hidden="true">•</span>Výška člověka v závislosti na věku.</li>
-<li><span class="item-marker" aria-hidden="true">•</span>Váha člověka v závislosti na jeho výšce.</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Počet aut na mostě v různou denní dobu.</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Rychlost větru v závislosti na nadmořské výšce.</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Výška člověka v závislosti na věku.</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Váha člověka v závislosti na jeho výšce.</li>
 </ul>
 
 <a class="source-page" id="strana-151" href="assets/BI-PST-Textbook.pdf#page=151">Strana 151</a>
@@ -200,9 +200,9 @@
 <p>Předpokládáme, že:</p>
 
 <ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">•</span><em>x</em><sub><em>i</em></sub> jsou dané hodnoty – ne všechny stejné,</li>
-<li><span class="item-marker" aria-hidden="true">•</span><em>ε</em><sub><em>i</em></sub> jsou i.i.d. náhodné veličiny s nulovou střední hodnotou (experimentální chyby), často N(0<em>, σ</em><sup>2</sup>),</li>
-<li><span class="item-marker" aria-hidden="true">•</span><em>α</em> a <em>β</em> jsou neznámé parametry.</li>
+<li><span class="item-marker" aria-hidden="true">•</span> <em>x</em><sub><em>i</em></sub> jsou dané hodnoty – ne všechny stejné,</li>
+<li><span class="item-marker" aria-hidden="true">•</span> <em>ε</em><sub><em>i</em></sub> jsou i.i.d. náhodné veličiny s nulovou střední hodnotou (experimentální chyby), často N(0<em>, σ</em><sup>2</sup>),</li>
+<li><span class="item-marker" aria-hidden="true">•</span> <em>α</em> a <em>β</em> jsou neznámé parametry.</li>
 </ul>
 
 <p>Z toho plyne:</p>
@@ -349,7 +349,7 @@
 
 <div class="admonition example"><p class="admonition-title">Příklad 10.9 <span class="statement-name">(– závislost výšky synů na výšce otců, pokračování)<strong>.</strong></span></p>
 
-<p><em>Chceme odhadnout střední výšku syna, jehož otec je 175 centimetrů vysoký.</em> Pro dané <em>x</em> = 175 cm chceme predikovat <sup>ˆ</sup><em>Y</em> :</p>
+<p><em>Chceme odhadnout střední výšku syna, jehož otec je 175 centimetrů vysoký.</em> Pro dané <em>x</em> = 175 cm chceme predikovat <sup>ˆ</sup><em>Y</em> :</p>
 
 <div class="facsimile" style="width:10.114em" data-crop="155,739,1208,1070,1361" data-label-masks=""><img src="assets/sazba/p155-739-1208.webp" loading="lazy" width="331" height="153" alt=""><span class="transcript">ˆY = a + b · x .= 41.98 + 0.79 · 175 .= 180.2 cm.</span></div>
 

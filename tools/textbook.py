@@ -281,7 +281,8 @@ def paragraph(lines: list[Line], links: list[dict], skip: dict) -> str:
     tokens = re.split(r"(<[^>]+>)", value)
     for i in range(0, len(tokens), 2):
         prose = tokens[i].replace("„ ", "„").replace(" “", "“")
-        tokens[i] = re.sub(r"\b([ksvzouiKaSVZOUAIa]) (?=[^\W\d_]|$)", r"\1 ", prose)
+        prose = re.sub(r"\b([ksvzouia]) (?=[^\W\d_]|$)", r"\1 ", prose, flags=re.IGNORECASE)
+        tokens[i] = re.sub(r"(?<=\d) (?=(?:b|Kč|km|cm|mm|kg|MB)\b|%)", " ", prose)
     return "".join(tokens)
 
 
@@ -331,7 +332,8 @@ def render_list(items: list[ListItem]) -> str:
                 parts.append(f"</{current}>")
             parts.append(f'<{tag} class="reading-list" role="list">')
             current = tag
-        parts.append(f'<li><span class="item-marker" aria-hidden="true">{item.marker}</span>'
+        hidden = ' aria-hidden="true"' if tag == "ul" else ""
+        parts.append(f'<li><span class="item-marker"{hidden}>{item.marker}</span> '
                      f'{item.body}{render_list(item.children)}</li>')
     if current:
         parts.append(f"</{current}>")

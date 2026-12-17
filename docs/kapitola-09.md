@@ -23,14 +23,14 @@
 <p>Mechanismus, jak na základě napozorovaných dat ověřovat platnost takových tvrzení, nazýváme <em>testování hypotéz</em>. Používáme dva <em>základní pojmy</em>:</p>
 
 <ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">•</span><em>Nulová hypotéza H</em><sub>0</sub> označuje tvrzení, které chceme potvrdit nebo zamítnout.</li>
-<li><span class="item-marker" aria-hidden="true">•</span><em>Alternativní hypotéza H</em><sub><em>A</em></sub> je opačné tvrzení, které stavíme proti <em>H</em><sub>0</sub>.</li>
+<li><span class="item-marker" aria-hidden="true">•</span> <em>Nulová hypotéza H</em><sub>0</sub> označuje tvrzení, které chceme potvrdit nebo zamítnout.</li>
+<li><span class="item-marker" aria-hidden="true">•</span> <em>Alternativní hypotéza H</em><sub><em>A</em></sub> je opačné tvrzení, které stavíme proti <em>H</em><sub>0</sub>.</li>
 </ul>
 
 <p><em>Typy hypotéz</em>:</p>
 
 <ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">•</span><em>Neparametrické</em> – výběr z obecného rozdělení. Tvrzení se týkají různých vlastností roz&shy;dělení (např. mediánu), případně tvaru celého rozdělení (testy dobré shody).</li>
+<li><span class="item-marker" aria-hidden="true">•</span> <em>Neparametrické</em> – výběr z obecného rozdělení. Tvrzení se týkají různých vlastností roz&shy;dělení (např. mediánu), případně tvaru celého rozdělení (testy dobré shody).</li>
 </ul>
 
 <div class="facsimile" style="width:39.692em" data-crop="134,275,1767,1574,1860" data-label-masks=""><img src="assets/sazba/p134-275-1767.webp" loading="lazy" width="1299" height="93" alt=""><span class="transcript">• Parametrické – náhodný výběr z rozdělení s parametrem θ ∈Rd. Tvrzení se týkají hodnoty θ.</span></div>
@@ -42,8 +42,8 @@
 <p>Při rozhodování se můžeme dopustit jedné ze dvou <em>chyb</em>:</p>
 
 <ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">•</span>Zamítneme <em>H</em><sub>0</sub>, ačkoli platí – <em>chyba prvního druhu</em>.</li>
-<li><span class="item-marker" aria-hidden="true">•</span>Nezamítneme <em>H</em><sub>0</sub>, ačkoli neplatí (platí <em>H</em><sub><em>A</em></sub>) – <em>chyba druhého druhu</em>.</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Zamítneme <em>H</em><sub>0</sub>, ačkoli platí – <em>chyba prvního druhu</em>.</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Nezamítneme <em>H</em><sub>0</sub>, ačkoli neplatí (platí <em>H</em><sub><em>A</em></sub>) – <em>chyba druhého druhu</em>.</li>
 </ul>
 
 <a class="source-page" id="strana-135" href="assets/BI-PST-Textbook.pdf#page=135">Strana 135</a>
@@ -51,10 +51,10 @@
 <p>Většinou lze mít pod kontrolou pouze pravděpodobnost jedné z těchto chyb.</p>
 
 <ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">•</span>Chceme, aby pravděpodobnost <em>chyby prvního druhu</em> byla <em>nejvýš rovna</em> zvolené hodnotě <em>α</em>, kterou nazýváme <em>hladinou významnosti testu</em>.</li>
-<li><span class="item-marker" aria-hidden="true">•</span>Běžně volíme <em>α</em> = 5% nebo <em>α</em> = 1%.</li>
-<li><span class="item-marker" aria-hidden="true">•</span>Chyba druhého druhu pak může být vysoká či nízká, v závislosti na rozsahu zkoumaného výběru a dalších faktorech.</li>
-<li><span class="item-marker" aria-hidden="true">•</span>Hodnota 1 − P(chyba druhého druhu) se nazývá <em>síla testu</em>.</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Chceme, aby pravděpodobnost <em>chyby prvního druhu</em> byla <em>nejvýš rovna</em> zvolené hodnotě <em>α</em>, kterou nazýváme <em>hladinou významnosti testu</em>.</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Běžně volíme <em>α</em> = 5% nebo <em>α</em> = 1%.</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Chyba druhého druhu pak může být vysoká či nízká, v závislosti na rozsahu zkoumaného výběru a dalších faktorech.</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Hodnota 1 − P(chyba druhého druhu) se nazývá <em>síla testu</em>.</li>
 </ul>
 
 <h3 class="topic-heading"><strong>Testování hypotéz – možné výsledky</strong></h3>
@@ -62,8 +62,8 @@
 <p>Možné výsledky testování:</p>
 
 <ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">•</span><em>Zamítáme</em> hypotézu <em>H</em><sub>0</sub> (přijímáme <em>H</em><sub><em>A</em></sub>) – s možnou malou pravděpodobností chyby <em>α</em>.</li>
-<li><span class="item-marker" aria-hidden="true">•</span><em>Nezamítáme H</em><sub>0</sub>.</li>
+<li><span class="item-marker" aria-hidden="true">•</span> <em>Zamítáme</em> hypotézu <em>H</em><sub>0</sub> (přijímáme <em>H</em><sub><em>A</em></sub>) – s možnou malou pravděpodobností chyby <em>α</em>.</li>
+<li><span class="item-marker" aria-hidden="true">•</span> <em>Nezamítáme H</em><sub>0</sub>.</li>
 </ul>
 
 <p>Postavení obou hypotéz je tak asymetrické. <em>Za nulovou hypotézu volíme tu, jejíž neoprávněné zamítnutí (tedy chyba prvního druhu) by bylo závažnější.</em></p>
@@ -75,8 +75,8 @@
 <p>Celkově tedy říkáme, že <em>“testujeme hypotézu H</em><sub>0</sub> <em>proti alternativě H</em><sub><em>A</em></sub> <em>na hladině význam&shy;nosti α”</em>.</p>
 
 <ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">•</span>Jestliže zamítáme hypotézu <em>H</em><sub>0</sub>, můžeme tedy s velkou spolehlivostí tvrdit, že platí alternativa <em>H</em><sub><em>A</em></sub>. Říkáme, že tvrzení <em>H</em><sub><em>A</em></sub> je <em>“statisticky významné”</em>.</li>
-<li><span class="item-marker" aria-hidden="true">•</span>Pokud <em>H</em><sub>0</sub> nezamítáme, nazýváme tvrzení <em>H</em><sub><em>A</em></sub> <em>“statisticky nevýznamné”</em>.</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Jestliže zamítáme hypotézu <em>H</em><sub>0</sub>, můžeme tedy s velkou spolehlivostí tvrdit, že platí alternativa <em>H</em><sub><em>A</em></sub>. Říkáme, že tvrzení <em>H</em><sub><em>A</em></sub> je <em>“statisticky významné”</em>.</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Pokud <em>H</em><sub>0</sub> nezamítáme, nazýváme tvrzení <em>H</em><sub><em>A</em></sub> <em>“statisticky nevýznamné”</em>.</li>
 </ul>
 
 ## 9.2 Parametrické testy {#subsection-9-2}
@@ -90,8 +90,8 @@
 <p>Rozhodneme se následovně:</p>
 
 <ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">•</span><em>Zamítneme</em> hypotézu <em>H</em><sub>0</sub>, jestliže <em>θ</em><sub>0</sub> <em>/</em>∈ (<em>L, U</em>).</li>
-<li><span class="item-marker" aria-hidden="true">•</span><em>Nezamítneme H</em><sub>0</sub>, jestliže <em>θ</em><sub>0</sub> ∈ (<em>L, U</em>).</li>
+<li><span class="item-marker" aria-hidden="true">•</span> <em>Zamítneme</em> hypotézu <em>H</em><sub>0</sub>, jestliže <em>θ</em><sub>0</sub> <em>/</em>∈ (<em>L, U</em>).</li>
+<li><span class="item-marker" aria-hidden="true">•</span> <em>Nezamítneme H</em><sub>0</sub>, jestliže <em>θ</em><sub>0</sub> ∈ (<em>L, U</em>).</li>
 </ul>
 
 <a class="source-page" id="strana-136" href="assets/BI-PST-Textbook.pdf#page=136">Strana 136</a>
@@ -123,16 +123,16 @@
 <p>Pokud bude <em>θ</em><sub>0</sub> mimo tento interval, platí s velkou pravděpodobností <em>H</em><sub><em>A</em></sub>. Test volíme násle&shy;dovně:</p>
 
 <ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">•</span><em>Zamítneme</em> hypotézu <em>H</em><sub>0</sub>, jestliže <em>θ</em><sub>0</sub> <em>/</em>∈ (<em>L,</em> +∞), tj. <em>θ</em><sub>0</sub> <em>&lt; L</em>.</li>
-<li><span class="item-marker" aria-hidden="true">•</span><em>Nezamítneme H</em><sub>0</sub>, jestliže <em>θ</em><sub>0</sub> ∈ (<em>L,</em> +∞), tj. <em>θ</em><sub>0</sub> ≥ <em>L</em>.</li>
+<li><span class="item-marker" aria-hidden="true">•</span> <em>Zamítneme</em> hypotézu <em>H</em><sub>0</sub>, jestliže <em>θ</em><sub>0</sub> <em>/</em>∈ (<em>L,</em> +∞), tj. <em>θ</em><sub>0</sub> <em>&lt; L</em>.</li>
+<li><span class="item-marker" aria-hidden="true">•</span> <em>Nezamítneme H</em><sub>0</sub>, jestliže <em>θ</em><sub>0</sub> ∈ (<em>L,</em> +∞), tj. <em>θ</em><sub>0</sub> ≥ <em>L</em>.</li>
 </ul>
 
 <p>Poznámky:</p>
 
 <ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">•</span><em>Hladina významnosti</em> je opět <em>α</em>.</li>
-<li><span class="item-marker" aria-hidden="true">•</span>Analogicky postupujeme v případě opačné alternativy <em>H</em><sub><em>A</em></sub> :<em> θ &lt; θ</em><sub>0</sub>.</li>
-<li><span class="item-marker" aria-hidden="true">•</span>Někdy se uvádí nulová hypotéza ve složeném tvaru jako:</li>
+<li><span class="item-marker" aria-hidden="true">•</span> <em>Hladina významnosti</em> je opět <em>α</em>.</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Analogicky postupujeme v případě opačné alternativy <em>H</em><sub><em>A</em></sub> :<em> θ &lt; θ</em><sub>0</sub>.</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Někdy se uvádí nulová hypotéza ve složeném tvaru jako:</li>
 </ul>
 
 <div class="facsimile" style="width:16.714em" data-crop="136,672,2084,1219,2136" data-label-masks=""><img src="assets/sazba/p136-672-2084.webp" loading="lazy" width="547" height="52" alt=""><span class="transcript">H0 : θ ≤θ0 proti HA : θ &gt; θ0.</span></div>
@@ -160,10 +160,10 @@
 <p>Průběh testu:</p>
 
 <ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">•</span>Zvolíme hladinu významnosti <em>α</em>.</li>
-<li><span class="item-marker" aria-hidden="true">•</span>Napozorujeme realizace náhodného výběru.</li>
-<li><span class="item-marker" aria-hidden="true">•</span>Zkonstruujeme konfidenční interval o spolehlivosti 1 − <em>α</em>, odpovídající alternativní hy&shy;potéze <em>H</em><sub><em>A</em></sub>.</li>
-<li><span class="item-marker" aria-hidden="true">•</span>Zamítneme <em>H</em><sub>0</sub>, pokud testovaná hodnota <em>θ</em><sub>0</sub> neleží v tomto intervalu spolehlivosti.</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Zvolíme hladinu významnosti <em>α</em>.</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Napozorujeme realizace náhodného výběru.</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Zkonstruujeme konfidenční interval o spolehlivosti 1 − <em>α</em>, odpovídající alternativní hy&shy;potéze <em>H</em><sub><em>A</em></sub>.</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Zamítneme <em>H</em><sub>0</sub>, pokud testovaná hodnota <em>θ</em><sub>0</sub> neleží v tomto intervalu spolehlivosti.</li>
 </ul>
 
 ## 9.3 Testy o parametrech normálního rozdělení {#subsection-9-3}
@@ -178,22 +178,22 @@
 
 <div class="admonition example"><p class="admonition-title">Příklad 9.1 <span class="statement-name">(– váha kaprů)<strong>.</strong></span></p>
 
-<p><em>Na základě dat o vylovených kaprech z minula chceme na hladině významnosti 5% otestovat, jestli je střední váha kaprů 4.7 kg, nebo jestli je významně nižší.</em> Váhy kaprů považujeme za nezávislé s normálním rozdělením N(<em>µ, σ</em><sup>2</sup>). Zvážením deseti kaprů jsme spočítali výběrový průměr a výběrový rozptyl jako</p>
+<p><em>Na základě dat o vylovených kaprech z minula chceme na hladině významnosti 5% otestovat, jestli je střední váha kaprů 4.7 kg, nebo jestli je významně nižší.</em> Váhy kaprů považujeme za nezávislé s normálním rozdělením N(<em>µ, σ</em><sup>2</sup>). Zvážením deseti kaprů jsme spočítali výběrový průměr a výběrový rozptyl jako</p>
 
 <div class="facsimile" style="width:16.958em" data-crop="138,627,1288,1182,1346" data-label-masks=""><img src="assets/sazba/p138-627-1288.webp" loading="lazy" width="555" height="58" alt=""><span class="transcript">¯Xn = 4.565 kg a s2 n = 0.0342 kg2.</span></div>
 
 <p>Chceme testovat <em>H</em><sub>0</sub> :<em> µ</em> = 4<em>.</em>7 proti <em>H</em><sub><em>A</em></sub> :<em> µ &lt;</em> 4<em>.</em>7</p>
 
 <ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">•</span>Testujeme proti jednostranné alternativě typu“menší než” na hladině <em>α</em> = 5%, takže potřebu&shy;jeme dolní 95% interval spolehlivosti.</li>
-<li><span class="item-marker" aria-hidden="true">•</span>Testujeme hypotézu o střední hodnotě s neznámým rozptylem, tedy použijeme interval založený na Studentově t-rozdělení.</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Testujeme proti jednostranné alternativě typu“menší než” na hladině <em>α</em> = 5%, takže potřebu&shy;jeme dolní 95% interval spolehlivosti.</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Testujeme hypotézu o střední hodnotě s neznámým rozptylem, tedy použijeme interval založený na Studentově t-rozdělení.</li>
 </ul>
 
 <p>Příslušný interval spolehlivosti pak je:</p>
 
 <div class="facsimile" style="width:34.803em" data-crop="138,335,1655,1474,1767" data-label-masks=""><img src="assets/sazba/p138-335-1655.webp" loading="lazy" width="1139" height="112" alt=""><span class="transcript">√     0.0342 √ sn √n −∞, ¯Xn + tα,n−1 −∞, 4.565 + 1.833 = (−∞, 4.672). (L, U) = = 10</span></div>
 
-<p>Testovaná hodnota<em> µ</em><sub>0</sub> = 4<em>.</em>7 v intervalu neleží, tedy na hladině významnosti 5% nulovou hypotézu zamítneme ve prospěch alternativy, že je skutečná střední váha kaprů významně nižší než 4.7 kg.</p>
+<p>Testovaná hodnota<em> µ</em><sub>0</sub> = 4<em>.</em>7 v intervalu neleží, tedy na hladině významnosti 5% nulovou hypotézu zamítneme ve prospěch alternativy, že je skutečná střední váha kaprů významně nižší než 4.7 kg.</p>
 
 </div>
 
@@ -237,7 +237,7 @@
 
 <div class="facsimile" style="width:22.153em" data-crop="139,542,1552,1267,1793" data-label-masks=""><img src="assets/sazba/p139-542-1552.webp" loading="lazy" width="725" height="241" alt=""><span class="transcript">sn √n , ¯Xn + tα/2,n−1 sn √n   ¯Xn −tα/2,n−1 (L, U) = 1 5 −2.093 √ 5 + 2.093 √   ! 0.168 √ 0.168 √ 20 , 1 = 20 = (0.008, 0.392) .</span></div>
 
-<p>Testovaná hodnota<em> p</em><sub>0</sub> = 0<em>.</em>5 v intervalu neleží, takže můžeme hypotézu vyváženosti na hladině významnosti 5 % zamítnout ve prospěch alternativy, že je pravděpodobnost, že padne hlava, významně odlišná od 0<em>.</em>5.</p>
+<p>Testovaná hodnota<em> p</em><sub>0</sub> = 0<em>.</em>5 v intervalu neleží, takže můžeme hypotézu vyváženosti na hladině významnosti 5 % zamítnout ve prospěch alternativy, že je pravděpodobnost, že padne hlava, významně odlišná od 0<em>.</em>5.</p>
 
 </div>
 
@@ -274,11 +274,11 @@
 <p>Přístup založený na konstrukci<em> testové statistiky T</em> a příslušném<em> kritickém oboru testu W</em><sub><em>α</em></sub> lze shrnout následovně: Průběh testu:</p>
 
 <ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">•</span>Zvolíme hladinu významnosti <em>α</em>.</li>
-<li><span class="item-marker" aria-hidden="true">•</span>Napozorujeme realizace náhodného výběru.</li>
-<li><span class="item-marker" aria-hidden="true">•</span>Spočteme testovou statistiku <em>T</em>.</li>
-<li><span class="item-marker" aria-hidden="true">•</span>Nalezneme příslušný kritický obor <em>W</em><sub><em>α</em></sub>, založený na odlehlých částech rozdělení testové statistiky <em>T</em>.</li>
-<li><span class="item-marker" aria-hidden="true">•</span>Zamítneme <em>H</em><sub>0</sub>, pokud <em>T</em> ∈ <em>W</em><sub><em>α</em></sub></li>
+<li><span class="item-marker" aria-hidden="true">•</span> Zvolíme hladinu významnosti <em>α</em>.</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Napozorujeme realizace náhodného výběru.</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Spočteme testovou statistiku <em>T</em>.</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Nalezneme příslušný kritický obor <em>W</em><sub><em>α</em></sub>, založený na odlehlých částech rozdělení testové statistiky <em>T</em>.</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Zamítneme <em>H</em><sub>0</sub>, pokud <em>T</em> ∈ <em>W</em><sub><em>α</em></sub></li>
 </ul>
 
 <div class="facsimile" style="width:26.797em" data-crop="140,235,2200,1112,2253" data-label-masks=""><img src="assets/sazba/p140-235-2200.webp" loading="lazy" width="877" height="53" alt=""><span class="transcript">✓Kritický obor se dá často převést na interval spolehlivosti.</span></div>
@@ -290,13 +290,13 @@
 <p>Nechť <em>X</em><sub>1</sub><em>, . . . , X</em><sub><em>n</em></sub> je náhodný výběr z N(<em>µ, σ</em><sup>2</sup>). Testy o střední hodnotě na hladině významnosti <em>α</em>:</p>
 
 <ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">•</span>Testová statisika a kritické obory při <em>známém</em> rozptylu <em>σ</em><sup>2</sup>:</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Testová statisika a kritické obory při <em>známém</em> rozptylu <em>σ</em><sup>2</sup>:</li>
 </ul>
 
 <div class="facsimile" style="width:27.042em" data-crop="141,503,608,1388,788" data-label-masks=""><img src="assets/sazba/p141-503-608.webp" loading="lazy" width="885" height="180" alt=""><span class="transcript">H0 HA testová statistika T kritický obor Wα µ = µ0 µ̸ = µ0 |T| &gt; zα/2 µ ≤µ0 µ &gt; µ0 T &gt; zα µ ≥µ0 µ &lt; µ0 T &lt; −zα ¯Xn −µ0 √n T = σ</span></div>
 
 <ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">•</span>Testová statisika a kritické obory při <em>neznámém</em> rozptylu <em>σ</em><sup>2</sup>:</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Testová statisika a kritické obory při <em>neznámém</em> rozptylu <em>σ</em><sup>2</sup>:</li>
 </ul>
 
 <div class="facsimile" style="width:27.042em" data-crop="141,503,950,1388,1131" data-label-masks=""><img src="assets/sazba/p141-503-950.webp" loading="lazy" width="885" height="181" alt=""><span class="transcript">H0 HA testová statistika T kritický obor Wα µ = µ0 µ̸ = µ0 |T| &gt; tα/2,n−1 µ ≤µ0 µ &gt; µ0 T &gt; tα,n−1 µ ≥µ0 µ &lt; µ0 T &lt; −tα,n−1 ¯Xn −µ0 √n T = sn</span></div>
@@ -315,7 +315,7 @@
 
 <div class="facsimile" style="width:13.597em" data-crop="141,682,1995,1127,2040" data-label-masks=""><img src="assets/sazba/p141-682-1995.webp" loading="lazy" width="445" height="45" alt=""><span class="transcript">T = −2.308 &lt; −1.833 = −t0.05,9,</span></div>
 
-<p>takže na hladině významnosti 5% nulovou hypotézu zamítneme ve prospěch alternativy, že je skutečná střední váha kaprů významně nižší než 4.7 kg. Na hladině <em>α</em> = 1% bychom ale už nulovou hypotézu nezamítli, protože</p>
+<p>takže na hladině významnosti 5% nulovou hypotézu zamítneme ve prospěch alternativy, že je skutečná střední váha kaprů významně nižší než 4.7 kg. Na hladině <em>α</em> = 1% bychom ale už nulovou hypotézu nezamítli, protože</p>
 
 <div class="facsimile" style="width:13.597em" data-crop="141,682,2209,1127,2254" data-label-masks=""><img src="assets/sazba/p141-682-2209.webp" loading="lazy" width="445" height="45" alt=""><span class="transcript">T = −2.308 &gt; −2.821 = −t0.01,9.</span></div>
 
@@ -328,10 +328,10 @@
 <p>V literatuře a mnoha statistických programech se vyskytuje pojem <em>p-hodnota</em>. Nulovou hypotézu nelze na základě naměřených dat zamítnout na každé hladině význam&shy;nosti <em>α</em>. <em>Minimální hladina významnosti</em>, na které lze hypotézu <em>H</em><sub>0</sub> při dané realizaci náhod&shy;ného výběru zamítnout, se nazývá <em>p-hodnota</em>. p-hodnota tak záleží na realizaci náhodného výběru. Význam p-hodnoty:</p>
 
 <ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">•</span>Mnoho statistických programů dává jako výstup testování hypotéz pouze p-hodnotu.</li>
-<li><span class="item-marker" aria-hidden="true">•</span>Je-li p-hodnota menší než naše požadovaná hladina významnosti <em>α</em>, zamítáme <em>H</em><sub>0</sub>.</li>
-<li><span class="item-marker" aria-hidden="true">•</span>Velikost p-hodnoty nám říká, jak silné je zamítnutí <em>H</em><sub>0</sub>, nebo jak slabé je nezamítnutí.</li>
-<li><span class="item-marker" aria-hidden="true">•</span>Čím je p-hodnota menší, tím významnější je zamítnutí <em>H</em><sub>0</sub>.</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Mnoho statistických programů dává jako výstup testování hypotéz pouze p-hodnotu.</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Je-li p-hodnota menší než naše požadovaná hladina významnosti <em>α</em>, zamítáme <em>H</em><sub>0</sub>.</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Velikost p-hodnoty nám říká, jak silné je zamítnutí <em>H</em><sub>0</sub>, nebo jak slabé je nezamítnutí.</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Čím je p-hodnota menší, tím významnější je zamítnutí <em>H</em><sub>0</sub>.</li>
 </ul>
 
 ## 9.6 Dvouvýběrové a párové problémy {#subsection-9-6}
@@ -381,7 +381,7 @@
 <div class="facsimile" style="width:41.097em" data-crop="143,235,1683,1580,2195" data-label-masks=""><img src="assets/sazba/p143-235-1683.webp" loading="lazy" width="1345" height="512" alt=""><span class="transcript">Dvouvýběrové testy – normální rozdělení Nechť X1, . . . , Xn1 je náhodný výběr z N(µ1, σ2 1) a Y1, . . . , Yn2 je náhodný výběr z N(µ2, σ2 2). Testy o shodě středních hodnot pro σ2 1 = σ2 2: H0 HA testová statistika T kritický obor Wα µ1 = µ2 µ1̸ = µ2 |T| &gt; tα/2,n1+n2−2 µ1 ≤µ2 µ1 &gt; µ2 T &gt; tα,n1+n2−2 µ1 ≥µ2 µ1 &lt; µ2 T &lt; −tα,n1+n2−2 r n1n2 ¯Xn1 −¯Yn2 T = s12 n1 + n2 s (n1 −1)s2 X + (n2 −1)s2 Y n1 + n2 −2 • Kde s12 = • s2 X a s2 Y jsou výběrové rozptyly X1, ..., Xn1 a Y1, ..., Yn2,</span></div>
 
 <ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">•</span><em>t</em><sub><em>α,n</em></sub><sub>1</sub><sub>+</sub><sub><em>n</em></sub><sub>2</sub><sub>−</sub><sub>2</sub> je kritická hodnota Studentova <em>t</em>-rozdělení s <em>n</em><sub>1</sub><sub> +</sub><em> n</em><sub>2</sub><sub> −</sub> 2 stupni volnosti.</li>
+<li><span class="item-marker" aria-hidden="true">•</span> <em>t</em><sub><em>α,n</em></sub><sub>1</sub><sub>+</sub><sub><em>n</em></sub><sub>2</sub><sub>−</sub><sub>2</sub> je kritická hodnota Studentova <em>t</em>-rozdělení s <em>n</em><sub>1</sub><sub> +</sub><em> n</em><sub>2</sub><sub> −</sub> 2 stupni volnosti.</li>
 </ul>
 
 <a class="source-page" id="strana-144" href="assets/BI-PST-Textbook.pdf#page=144">Strana 144</a>
@@ -431,8 +431,8 @@
 <div class="facsimile" style="width:41.097em" data-crop="145,235,557,1580,937" data-label-masks=""><img src="assets/sazba/p145-235-557.webp" loading="lazy" width="1345" height="380" alt=""><span class="transcript">Dvouvýběrové testy – normální rozdělení 1) a Y1, . . . , Yn2 je náhodný výběr z N(µ2, σ2 2). Testy o shodě rozptylů – F-test: Nechť X1, . . . , Xn1 je náhodný výběr z N(µ1, σ2 H0 HA testová statistika kritický obor Wα σ2 1 = σ2 2 σ2 1̸ = σ2 2 T = s2 T &lt; F1−α/2,n1−1,n2−1 ∨T &gt; Fα/2,n1−1,n2−1 σ2 1 ≤σ2 2 σ2 1 &gt; σ2 2 T &gt; Fα,n1−1,n2−1 σ2 X s2 1 ≥σ2 2 σ2 1 &lt; σ2 2 T &lt; F1−α,n1−1,n2−1 Y • Kde s2 X je výběrový rozptyl prvního náhodného výběru a s2 Y druhého výběru.</span></div>
 
 <ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">•</span><em>F</em><sub><em>α,n</em></sub><sub>1</sub><sub>−</sub><sub>1</sub><sub><em>,n</em></sub><sub>2</sub><sub>−</sub><sub>1</sub> je kritická hodnota <em>Fisherova-Snedecorova F-rozdělení</em> s <em>n</em><sub>1</sub> − 1 a <em>n</em><sub>2</sub> − 1 stupni volnosti.</li>
-<li><span class="item-marker" aria-hidden="true">•</span>Důležitá poznámka: F-test je obzvlášť citlivý na splnění předpokladu normality<em> X</em> a <em>Y</em> . Pokud si nejsme jisti, že data pochází z normálního rozdělení, je potřeba použít jiný test nebo použít variantu t-testu pro různé rozptyly.</li>
+<li><span class="item-marker" aria-hidden="true">•</span> <em>F</em><sub><em>α,n</em></sub><sub>1</sub><sub>−</sub><sub>1</sub><sub><em>,n</em></sub><sub>2</sub><sub>−</sub><sub>1</sub> je kritická hodnota <em>Fisherova-Snedecorova F-rozdělení</em> s <em>n</em><sub>1</sub> − 1 a <em>n</em><sub>2</sub> − 1 stupni volnosti.</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Důležitá poznámka: F-test je obzvlášť citlivý na splnění předpokladu normality<em> X</em> a <em>Y</em> . Pokud si nejsme jisti, že data pochází z normálního rozdělení, je potřeba použít jiný test nebo použít variantu t-testu pro různé rozptyly.</li>
 </ul>
 
 <h3 class="topic-heading"><strong>Test shody rozptylů – příklad</strong></h3>

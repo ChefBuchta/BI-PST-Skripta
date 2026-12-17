@@ -114,7 +114,7 @@
   margin-block: .6em .9em;
   padding-inline-start: 1.85em;
 }
-.md-typeset .reading-list > li {
+article.md-typeset :is(ul, ol).reading-list > li {
   position: relative;
   margin: .32em 0;
   padding: 0;
@@ -142,6 +142,7 @@
   border-top: 1px solid var(--md-default-fg-color--lightest);
 }
 .md-typeset p > .source-page:only-child { margin: 0; }
+.md-typeset > p:first-of-type:has(> .source-page:only-child) { margin-top: 0; }
 .md-typeset .admonition-title:has(.statement-name) { text-wrap: pretty; }
 .md-typeset .admonition > .reading-list:last-child { margin-bottom: 1em; }
 @media (min-width: 76.25em) {

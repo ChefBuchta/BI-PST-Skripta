@@ -19,25 +19,25 @@
 <p><em>Teorie pravděpodobnosti</em> se snaží kvantifikovat náhodu matematicky.</p>
 
 <ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">•</span>Výsledkům pokusu přiřazujeme jejich <em>pravděpodobnost</em>, udávající ideální podíl pří&shy;padů, kdy daný výsledek nastane.</li>
-<li><span class="item-marker" aria-hidden="true">•</span>Na základě jednoduchých modelů dokážeme řešit složité problémy.</li>
-<li><span class="item-marker" aria-hidden="true">•</span>Např. pokud máme k dispozici vyváženou minci, můžeme spočítat, jaká je šance, že nám z 1000 hodů padne 100 orlů.</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Výsledkům pokusu přiřazujeme jejich <em>pravděpodobnost</em>, udávající ideální podíl pří&shy;padů, kdy daný výsledek nastane.</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Na základě jednoduchých modelů dokážeme řešit složité problémy.</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Např. pokud máme k dispozici vyváženou minci, můžeme spočítat, jaká je šance, že nám z 1000 hodů padne 100 orlů.</li>
 </ul>
 
 <p><em>Matematická statistika</em> odhaduje náhodnost pomocí experimentálních dat.</p>
 
 <ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">•</span>Na základě výsledků opakovaného pokusu navrhujeme a ověřujeme pravděpodob&shy;nostní modely.</li>
-<li><span class="item-marker" aria-hidden="true">•</span>Např. z 1000 hodů mincí můžeme zkusit odhadnout, jak často padá hlava nebo orel.</li>
-<li><span class="item-marker" aria-hidden="true">•</span>Pokud nám padne orel jen 100 krát, znamená to, že mince není vyvážená?</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Na základě výsledků opakovaného pokusu navrhujeme a ověřujeme pravděpodob&shy;nostní modely.</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Např. z 1000 hodů mincí můžeme zkusit odhadnout, jak často padá hlava nebo orel.</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Pokud nám padne orel jen 100 krát, znamená to, že mince není vyvážená?</li>
 </ul>
 
 ### 1.1.1 Klasická definice pravděpodobnosti {#subsubsection-1-1-1}
 
 <ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">•</span>Konečný počet <em>n vzájemně různých</em> výsledků nějakého pokusu (např. hod kostkou).</li>
-<li><span class="item-marker" aria-hidden="true">•</span>Předpokládáme, že všechny výsledky jsou <em>stejně pravděpodobné</em>.</li>
-<li><span class="item-marker" aria-hidden="true">•</span>Jestliže právě <em>m</em> z těchto výsledků odpovídá realizaci jevu <em>A</em> (např. padlo sudé číslo), potom definujeme <em>pravděpodobnost jevu A</em> jako</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Konečný počet <em>n vzájemně různých</em> výsledků nějakého pokusu (např. hod kostkou).</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Předpokládáme, že všechny výsledky jsou <em>stejně pravděpodobné</em>.</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Jestliže právě <em>m</em> z těchto výsledků odpovídá realizaci jevu <em>A</em> (např. padlo sudé číslo), potom definujeme <em>pravděpodobnost jevu A</em> jako</li>
 </ul>
 
 <div class="facsimile" style="width:20.319em" data-crop="6,613,2172,1278,2263" data-label-masks=""><img src="assets/sazba/p006-613-2172.webp" loading="lazy" width="665" height="91" alt=""><span class="transcript">P(A) = m n = počet příznivých výsledků počet všech možných výsledků.</span></div>
@@ -47,9 +47,9 @@
 <p>Nedokonalost této definice:</p>
 
 <ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">•</span>Myšlenkový experiment. Často hod mincí či kostkou, výběr kuličky z krabičky, atp.</li>
-<li><span class="item-marker" aria-hidden="true">•</span>Co když je kostka nevyvážená?</li>
-<li><span class="item-marker" aria-hidden="true">•</span>Co když máme nekonečně nebo dokonce nespočetně mnoho možností?</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Myšlenkový experiment. Často hod mincí či kostkou, výběr kuličky z krabičky, atp.</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Co když je kostka nevyvážená?</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Co když máme nekonečně nebo dokonce nespočetně mnoho možností?</li>
 </ul>
 
 <div class="admonition example"><p class="admonition-title">Příklad 1.1 <span class="statement-name">(– Hod dvěma vyváženými mincemi)<strong>.</strong></span></p>
@@ -75,8 +75,8 @@
 <p>Pokud</p>
 
 <ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">•</span>výsledky nastávají v nějakém geometrickém objektu či množině Ω <em>konečné „velikosti“</em> (délky, plochy, objemu)</li>
-<li><span class="item-marker" aria-hidden="true">•</span>a každý výsledek (např. bod) je<em> stejně pravděpodobný</em> (anebo každá oblast stejné „velikosti“ je stejně pravděpodobná),</li>
+<li><span class="item-marker" aria-hidden="true">•</span> výsledky nastávají v nějakém geometrickém objektu či množině Ω <em>konečné „velikosti“</em> (délky, plochy, objemu)</li>
+<li><span class="item-marker" aria-hidden="true">•</span> a každý výsledek (např. bod) je<em> stejně pravděpodobný</em> (anebo každá oblast stejné „velikosti“ je stejně pravděpodobná),</li>
 </ul>
 
 <p>pak <em>pravděpodobnost jevu A</em> definujeme jako „relativní velikost“ množiny <em>A</em></p>
@@ -88,8 +88,8 @@
 <p>Nedokonalost této definice:</p>
 
 <ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">•</span>Jak zavést nerovnoměrnost?</li>
-<li><span class="item-marker" aria-hidden="true">•</span>Co s nekonečně velkými objekty?</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Jak zavést nerovnoměrnost?</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Co s nekonečně velkými objekty?</li>
 </ul>
 
 <div class="admonition example"><p class="admonition-title">Příklad 1.3 <span class="statement-name">(– Romeo a Julie)<strong>.</strong></span></p>
@@ -147,10 +147,10 @@
 <div class="facsimile" style="width:20.136em" data-crop="9,235,1669,894,1712" data-label-masks="7,3,149,36 149,3,161,36 161,3,220,36"><img src="assets/sazba/p009-235-1669.webp" loading="lazy" width="659" height="43" alt=""><span class="transcript">• Hod mincí: Ω = {H, O}</span></div>
 
 <ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">•</span>Hod kostkou: Ω = {1<em>,</em> 2<em>,</em> 3<em>,</em> 4<em>,</em> 5<em>,</em> 6}</li>
-<li><span class="item-marker" aria-hidden="true">•</span>Hod dvěma mincemi: Ω = {H<em>,</em> O} × {H<em>,</em> O} ≡ {(H<em>,</em> H)<em>,</em> (H<em>,</em> O)<em>,</em> (O<em>,</em> H)<em>,</em> (O<em>,</em> O)}</li>
-<li><span class="item-marker" aria-hidden="true">•</span>Výška rakety nad povrchem země: Ω = [0<em>,</em> ∞)</li>
-<li><span class="item-marker" aria-hidden="true">•</span>Náhodný text emailu v kódování UTF-32 (constant length) o maximální velikosti 1MB. Maximální počet znaků ve zprávě je</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Hod kostkou: Ω = {1<em>,</em> 2<em>,</em> 3<em>,</em> 4<em>,</em> 5<em>,</em> 6}</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Hod dvěma mincemi: Ω = {H<em>,</em> O} × {H<em>,</em> O} ≡ {(H<em>,</em> H)<em>,</em> (H<em>,</em> O)<em>,</em> (O<em>,</em> H)<em>,</em> (O<em>,</em> O)}</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Výška rakety nad povrchem země: Ω = [0<em>,</em> ∞)</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Náhodný text emailu v kódování UTF-32 (constant length) o maximální velikosti 1MB. Maximální počet znaků ve zprávě je</li>
 </ul>
 
 <div class="facsimile" style="width:29.333em" data-crop="9,317,2030,1277,2208" data-label-masks=""><img src="assets/sazba/p009-317-2030.webp" loading="lazy" width="960" height="178" alt=""><span class="transcript">1 MB 32 bits = 220 bytes 4 bytes = 218 = 262144. Tudíž: Ω = {(x1, x2, . . . , x218)|xi ∈N, 0 ≤xi &lt; 232, pro všechna i}</span></div>
@@ -164,7 +164,7 @@
 <div class="facsimile" style="width:28.539em" data-crop="10,235,334,1169,383" data-label-masks="8,9,149,42 149,9,161,42 161,9,220,42"><img src="assets/sazba/p010-235-334.webp" loading="lazy" width="934" height="49" alt=""><span class="transcript">• Série n hodů kostkou: Ω = {1, 2, 3, 4, 5, 6}n</span></div>
 
 <ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">•</span>Série <em>n</em> hodů kostkou, při které nás zajímá jen to kolikrát padne která strana:</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Série <em>n</em> hodů kostkou, při které nás zajímá jen to kolikrát padne která strana:</li>
 </ul>
 
 <div class="facsimile" style="width:39.692em" data-crop="10,275,434,1574,646" data-label-masks=""><img src="assets/sazba/p010-275-434.webp" loading="lazy" width="1299" height="212" alt=""><span class="transcript">6 X ) ( (k1, k2, k3, k4, k5, k6) ∈Z6 ki = n + : Ω = i=1 • Hod šipkou do terče T ⊂R2: Ω = T ∪{∗}, kde {∗} je jednobodová množina reprezentující výsledek „ šipka netrefila terč “</span></div>
@@ -172,7 +172,7 @@
 <p>Pokud je terč rozdělen na 5 pásem a jde nám jen o to do kterého pásma se šipka zabodla, je Ω = {1<em>,</em> 2<em>,</em> 3<em>,</em> 4<em>,</em> 5<em>,</em> ∗}</p>
 
 <ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">•</span>Házení mincí dokud nepadne první orel: spočetný prostor Ω = {<em>ω</em><sub>1</sub><em>, ω</em><sub>2</sub><em>, ω</em><sub>3</sub><em>, . . .</em> },</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Házení mincí dokud nepadne první orel: spočetný prostor Ω = {<em>ω</em><sub>1</sub><em>, ω</em><sub>2</sub><em>, ω</em><sub>3</sub><em>, . . .</em> },</li>
 </ul>
 
 <p><em>ω</em><sub><em>i</em></sub>: výsledek kdy prvních <em>i</em> − 1 hodů padla hlava a <em>i</em>-tý hod je orel</p>
@@ -186,8 +186,8 @@
 <p>Pro dva hody kostkou:</p>
 
 <ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">•</span>souřadnicový popis</li>
-<li><span class="item-marker" aria-hidden="true">•</span>stromový diagram.</li>
+<li><span class="item-marker" aria-hidden="true">•</span> souřadnicový popis</li>
+<li><span class="item-marker" aria-hidden="true">•</span> stromový diagram.</li>
 </ul>
 
 <p>Každá posloupnost výsledků jednotlivých hodů odpovídá jednomu listu a je jednoznačně určena cestou od kořene stromu k tomuto listu (na obr. jsou explicitně označeny jen 3 listy).</p>
@@ -263,7 +263,7 @@
 <div class="facsimile" style="width:36.086em" data-crop="12,235,404,1416,531" data-label-masks="8,7,140,40 140,7,152,40 152,7,230,40"><img src="assets/sazba/p012-235-404.webp" loading="lazy" width="1181" height="127" alt=""><span class="transcript">Pravděpodobnostní míra na (Ω, F) je funkce P : F →R splňující: i) nezápornost: pro každé A ∈ F platí P(A) ≥0</span></div>
 
 <ol class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">ii)</span><em>normalizace:</em> P(Ω) = 1,</li>
+<li><span class="item-marker">ii)</span> <em>normalizace:</em> P(Ω) = 1,</li>
 </ol>
 
 <div class="facsimile" style="width:40.669em" data-crop="12,243,646,1574,698" data-label-masks=""><img src="assets/sazba/p012-243-646.webp" loading="lazy" width="1331" height="52" alt=""><span class="transcript">iii) σ−aditivita: když jsou A1, A2, . . . ∈ F vzájemně disjunktní jevy (Ai ∩Aj = ∅pro ∀i, j :</span></div>
@@ -325,14 +325,14 @@
 <div class="facsimile" style="width:5.500em" data-crop="13,260,1160,440,1206" data-label-masks=""><img src="assets/sazba/p013-260-1160.webp" loading="lazy" width="180" height="46" alt=""><span class="transcript">i) P(∅) = 0</span></div>
 
 <ol class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">ii)</span><em>jestliže A a B jsou vzájemně disjunktní, pak</em> P(<em>A</em> ∪ <em>B</em>) = P(<em>A</em>) + P(<em>B</em>)</li>
-<li><span class="item-marker" aria-hidden="true">iii)</span>P(<em>A</em><sup><em>c</em></sup>) = 1 − P(<em>A</em>)</li>
+<li><span class="item-marker">ii)</span> <em>jestliže A a B jsou vzájemně disjunktní, pak</em> P(<em>A</em> ∪ <em>B</em>) = P(<em>A</em>) + P(<em>B</em>)</li>
+<li><span class="item-marker">iii)</span> P(<em>A</em><sup><em>c</em></sup>) = 1 − P(<em>A</em>)</li>
 </ol>
 
 <div class="facsimile" style="width:18.669em" data-crop="13,245,1383,856,1430" data-label-masks=""><img src="assets/sazba/p013-245-1383.webp" loading="lazy" width="611" height="47" alt=""><span class="transcript">iv) P(A ∪B) = P(A) + P(B) −P(A ∩B)</span></div>
 
 <ol class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">v)</span><em>pokud A</em> ⊂ <em>B, tak</em> P(<em>A</em>) ≤ P(<em>B</em>) <em>-</em> monotonie</li>
+<li><span class="item-marker">v)</span> <em>pokud A</em> ⊂ <em>B, tak</em> P(<em>A</em>) ≤ P(<em>B</em>) <em>-</em> monotonie</li>
 </ol>
 
 <p>Důsledky:</p>
@@ -374,7 +374,7 @@
 <div class="facsimile" style="width:40.394em" data-crop="15,252,411,1574,635" data-label-masks=""><img src="assets/sazba/p015-252-411.webp" loading="lazy" width="1322" height="224" alt=""><span class="transcript">ii) Vytvoříme posloupnost disjunktních jevů: A1 = A, A2 = B a Ai = ∅pro i &gt; 2. Z bodu i) a iii) vlastnosti definice pravděpodobnosti dostáváme  ∞ [ ∞ X ! P(A ∪B) = P Ai P(Ai) = P(A) + P(B). = i=1 i=1</span></div>
 
 <ol class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">iii)</span>1 = P(Ω) = P(<em>A</em> ∪ <em>A</em><sup><em>c</em></sup>) = P(<em>A</em>) + P(<em>A</em><sup><em>c</em></sup>)</li>
+<li><span class="item-marker">iii)</span> 1 = P(Ω) = P(<em>A</em> ∪ <em>A</em><sup><em>c</em></sup>) = P(<em>A</em>) + P(<em>A</em><sup><em>c</em></sup>)</li>
 </ol>
 
 <div class="facsimile" style="width:1.192em" data-crop="15,1534,722,1573,753" data-label-masks=""><img src="assets/sazba/p015-1534-722.webp" loading="lazy" width="39" height="31" alt="Obrázek, strana 15"><span class="transcript"></span></div>
@@ -386,13 +386,13 @@
 <div class="facsimile" style="width:10.297em" data-crop="15,235,804,572,846" data-label-masks="8,3,105,35"><img src="assets/sazba/p015-235-804.webp" loading="lazy" width="337" height="42" alt=""><span class="transcript">(pokračování)</span></div>
 
 <ol class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">iv)</span>Množinu <em>A</em> ∪ <em>B</em> můžeme napsat jako disjunktní sjednocení <em>A</em> ∪ (<em>B</em> \<em> A</em>).</li>
+<li><span class="item-marker">iv)</span> Množinu <em>A</em> ∪ <em>B</em> můžeme napsat jako disjunktní sjednocení <em>A</em> ∪ (<em>B</em> \<em> A</em>).</li>
 </ol>
 
 <div class="facsimile" style="width:23.192em" data-crop="15,317,915,1076,1173" data-label-masks=""><img src="assets/sazba/p015-317-915.webp" loading="lazy" width="759" height="258" alt=""><span class="transcript">Z bodu ii) plyne P(A ∪B) = P(A) + P(B \ A). Protože, P(B) = P(B \ A) + P(A ∩B), dostáváme finálně: A B P(A ∪B) = P(A) + P(B) −P(A ∩B).</span></div>
 
 <ol class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">v)</span>Pokud <em>A</em> ⊂ <em>B</em>, tak <em>A</em> ∩ <em>B</em> =<em> A</em>.</li>
+<li><span class="item-marker">v)</span> Pokud <em>A</em> ⊂ <em>B</em>, tak <em>A</em> ∩ <em>B</em> =<em> A</em>.</li>
 </ol>
 
 <div class="facsimile" style="width:32.144em" data-crop="15,521,1280,1573,1322" data-label-masks=""><img src="assets/sazba/p015-521-1280.webp" loading="lazy" width="1052" height="42" alt=""><span class="transcript">P(B) = P(B \ A) + P(A ∩B) = P(B \ A) + P(A) ≥P(A).</span></div>
@@ -420,7 +420,7 @@
 <a class="source-page" id="strana-16" href="assets/BI-PST-Textbook.pdf#page=16">Strana 16</a>
 
 <ol class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">ii)</span>Dokážeme tvrzení pro tři jevy <em>A</em>, <em>B</em>, <em>C</em>: Množinu <em>A</em> ∪ <em>B</em> ∪ <em>C</em> můžeme napsat jako dis&shy;junktní sjednocení <em>A</em> ∪ ((<em>B</em> ∪ <em>C</em>) \<em> A</em>). Z bodu <em>ii)</em> předchozí věty plyne P(<em>A</em> ∪ <em>B</em> ∪ <em>C</em>) = P(<em>A</em>) + P((<em>B</em> ∪ <em>C</em>) \<em> A</em>). Protože P(<em>B</em> ∪ <em>C</em>) = P((<em>B</em> ∪ <em>C</em>) \<em> A</em>) + P(<em>A</em> ∩ (<em>B</em> ∪ <em>C</em>)), dostáváme: P(<em>A</em> ∪ <em>B</em> ∪ <em>C</em>) = P(<em>A</em>) + P(<em>B</em> ∪ <em>C</em>) − P((<em>A</em> ∩ <em>B</em>) ∪ (<em>A</em> ∩ <em>C</em>)). a znovu aplikujeme bod <em>ii)</em> předchozí věty na: P(<em>B</em> ∪ <em>C</em>) a P((<em>A</em> ∩ <em>B</em>) ∪ (<em>A</em> ∩ <em>C</em>)) P(<em>B</em> ∪ <em>C</em>) = P(<em>B</em>) + P(<em>C</em>) − P(<em>B</em> ∩ <em>C</em>) P((<em>A</em> ∩ <em>B</em>) ∪ (<em>A</em> ∩ <em>C</em>)) = P(<em>A</em> ∩ <em>B</em>) + P(<em>A</em> ∩ <em>C</em>) − P(<em>A</em> ∩ <em>B</em> ∩ <em>A</em> ∩ <em>C</em>)</li>
+<li><span class="item-marker">ii)</span> Dokážeme tvrzení pro tři jevy <em>A</em>, <em>B</em>, <em>C</em>: Množinu <em>A</em> ∪ <em>B</em> ∪ <em>C</em> můžeme napsat jako dis&shy;junktní sjednocení <em>A</em> ∪ ((<em>B</em> ∪ <em>C</em>) \<em> A</em>). Z bodu <em>ii)</em> předchozí věty plyne P(<em>A</em> ∪ <em>B</em> ∪ <em>C</em>) = P(<em>A</em>) + P((<em>B</em> ∪ <em>C</em>) \<em> A</em>). Protože P(<em>B</em> ∪ <em>C</em>) = P((<em>B</em> ∪ <em>C</em>) \<em> A</em>) + P(<em>A</em> ∩ (<em>B</em> ∪ <em>C</em>)), dostáváme: P(<em>A</em> ∪ <em>B</em> ∪ <em>C</em>) = P(<em>A</em>) + P(<em>B</em> ∪ <em>C</em>) − P((<em>A</em> ∩ <em>B</em>) ∪ (<em>A</em> ∩ <em>C</em>)). a znovu aplikujeme bod <em>ii)</em> předchozí věty na: P(<em>B</em> ∪ <em>C</em>) a P((<em>A</em> ∩ <em>B</em>) ∪ (<em>A</em> ∩ <em>C</em>)) P(<em>B</em> ∪ <em>C</em>) = P(<em>B</em>) + P(<em>C</em>) − P(<em>B</em> ∩ <em>C</em>) P((<em>A</em> ∩ <em>B</em>) ∪ (<em>A</em> ∩ <em>C</em>)) = P(<em>A</em> ∩ <em>B</em>) + P(<em>A</em> ∩ <em>C</em>) − P(<em>A</em> ∩ <em>B</em> ∩ <em>A</em> ∩ <em>C</em>)</li>
 </ol>
 
 <div class="facsimile" style="width:5.744em" data-crop="16,299,745,487,920" data-label-masks=""><img src="assets/sazba/p016-299-745.webp" loading="lazy" width="188" height="175" alt=""><span class="transcript">A B C</span></div>
@@ -462,13 +462,13 @@
 <h4 class="topic-heading"><strong>Úloha o rozdělení sázky – Chevalier de Méré, 1654</strong></h4>
 
 <ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">•</span>Dva hráči, A a B, hrají opakovaně spravedlivou hru (kde oba mají stejnou šanci na výhru), dokud jeden hráč nedosáhne 6 vítězství.</li>
-<li><span class="item-marker" aria-hidden="true">•</span>Oba hráči vsadili stejnou částku, vítěz bere vše.</li>
-<li><span class="item-marker" aria-hidden="true">•</span>Série her je předčasně přerušena, přičemž zatím:<ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">–</span>A vyhrál 5x,</li>
-<li><span class="item-marker" aria-hidden="true">–</span>B vyhrál 3x.</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Dva hráči, A a B, hrají opakovaně spravedlivou hru (kde oba mají stejnou šanci na výhru), dokud jeden hráč nedosáhne 6 vítězství.</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Oba hráči vsadili stejnou částku, vítěz bere vše.</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Série her je předčasně přerušena, přičemž zatím:<ul class="reading-list" role="list">
+<li><span class="item-marker" aria-hidden="true">–</span> A vyhrál 5x,</li>
+<li><span class="item-marker" aria-hidden="true">–</span> B vyhrál 3x.</li>
 </ul></li>
-<li><span class="item-marker" aria-hidden="true">•</span>Jak by si měli rozdělit vloženou sázku?</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Jak by si měli rozdělit vloženou sázku?</li>
 </ul>
 
 <h4 class="topic-heading"><strong>Úloha o rozdělení sázky – řešení</strong></h4>
@@ -476,17 +476,17 @@
 <p>Blaise Pascal a Pierre de Fermat:</p>
 
 <ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">•</span>Pokud by se ve hře pokračovalo, jak by hráč B mohl vyhrát 6x?<ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">–</span>Hráči A stačí vyhrát pouze jednou.</li>
-<li><span class="item-marker" aria-hidden="true">–</span>Takže hráč B musí vyhrát všechny 3 následující hry</li>
-<li><span class="item-marker" aria-hidden="true">–</span>V následujících třech hrách je osm stejně pravděpodobných výsledků:</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Pokud by se ve hře pokračovalo, jak by hráč B mohl vyhrát 6x?<ul class="reading-list" role="list">
+<li><span class="item-marker" aria-hidden="true">–</span> Hráči A stačí vyhrát pouze jednou.</li>
+<li><span class="item-marker" aria-hidden="true">–</span> Takže hráč B musí vyhrát všechny 3 následující hry</li>
+<li><span class="item-marker" aria-hidden="true">–</span> V následujících třech hrách je osm stejně pravděpodobných výsledků:</li>
 </ul></li>
 </ul>
 
 <div class="facsimile" style="width:34.069em" data-crop="17,354,1399,1469,1525" data-label-masks=""><img src="assets/sazba/p017-354-1399.webp" loading="lazy" width="1115" height="126" alt=""><span class="transcript">{(AAA), (AAB), (ABA), (ABB), (BAA), (BAB), (BBA), (BBB)}. – P(B vyhraje 1. a 2. a 3. příští hru) = P(BBB) = 1/8</span></div>
 
 <ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">•</span>Pro výhru hráče A pak máme:</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Pro výhru hráče A pak máme:</li>
 </ul>
 
 <div class="facsimile" style="width:27.286em" data-crop="17,499,1620,1392,1864" data-label-masks=""><img src="assets/sazba/p017-499-1620.webp" loading="lazy" width="893" height="244" alt=""><span class="transcript">P(A vyhraje 1. nebo 2. nebo 3. příští hru) = P(A vyhraje 1. hru) + P(A prohraje 1. a vyhraje 2. hru) + P(A prohraje 1. a 2. a vyhraje 3. hru) = P(A • •) + P(BA•) + P(BBA) = 4/8 + 2/8 + 1/8 = 7/8.</span></div>

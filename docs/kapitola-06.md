@@ -9,20 +9,20 @@
 <p>Doposud jsme pracovali s <em>pravděpodobnostními</em> problémy se <em>známými parametry</em>. Napří&shy;klad pokud máme urnu s <em>r</em> červenými a <em>b</em> modrými kuličkami, můžeme:</p>
 
 <ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">•</span>najít pravděpodobnost, že vytáhneme modrou kuličku,</li>
-<li><span class="item-marker" aria-hidden="true">•</span>najít pravděpodobnost, že mezi třemi tahy s vracením či bez vracení bude určitý počet modrých kuliček,</li>
-<li><span class="item-marker" aria-hidden="true">•</span>najít střední hodnotu počtu modrých kuliček v deseti tazích s vracením,</li>
-<li><span class="item-marker" aria-hidden="true">•</span>zkoumat chování posloupnosti 1000 tahů,</li>
-<li><span class="item-marker" aria-hidden="true">•</span>apod.</li>
+<li><span class="item-marker" aria-hidden="true">•</span> najít pravděpodobnost, že vytáhneme modrou kuličku,</li>
+<li><span class="item-marker" aria-hidden="true">•</span> najít pravděpodobnost, že mezi třemi tahy s vracením či bez vracení bude určitý počet modrých kuliček,</li>
+<li><span class="item-marker" aria-hidden="true">•</span> najít střední hodnotu počtu modrých kuliček v deseti tazích s vracením,</li>
+<li><span class="item-marker" aria-hidden="true">•</span> zkoumat chování posloupnosti 1000 tahů,</li>
+<li><span class="item-marker" aria-hidden="true">•</span> apod.</li>
 </ul>
 
 <p>Dále budeme řešit<em> statistické</em> problémy. Např. když máme urnu s<em> neznámým</em> počtem červených a modrých kuliček, můžeme na základě náhodného výběru:</p>
 
 <ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">•</span>odhadnout podíl červených a modrých,</li>
-<li><span class="item-marker" aria-hidden="true">•</span>testovat, zda je v urně 50% modrých kuliček nebo více,</li>
-<li><span class="item-marker" aria-hidden="true">•</span>testovat, zda je ve dvou různých urnách stejný poměr červených a modrých nebo ne,</li>
-<li><span class="item-marker" aria-hidden="true">•</span>apod.</li>
+<li><span class="item-marker" aria-hidden="true">•</span> odhadnout podíl červených a modrých,</li>
+<li><span class="item-marker" aria-hidden="true">•</span> testovat, zda je v urně 50% modrých kuliček nebo více,</li>
+<li><span class="item-marker" aria-hidden="true">•</span> testovat, zda je ve dvou různých urnách stejný poměr červených a modrých nebo ne,</li>
+<li><span class="item-marker" aria-hidden="true">•</span> apod.</li>
 </ul>
 
 <p>V <em>teorii pravděpodobnosti</em> vytváříme matematické modely procesů (experimentů, testů apod.) jejichž výsledek je náhodný. Tyto <em>modely</em> pak <em>využíváme k predikci</em> možných <em>výsledků</em>, tj. určujeme pravděpodobnosti jevů, rozdělení a střední hodnoty náhodných veličin apod.</p>
@@ -40,9 +40,9 @@
 <div class="admonition example"><p class="admonition-title">Příklady 6.2.</p>
 
 <ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">•</span>Měření určité fyzikální veličiny při <em>n</em> nezávislých opakováních experimentu.</li>
-<li><span class="item-marker" aria-hidden="true">•</span>Délka běhu algoritmu při <em>n</em> opakovaných spuštěních.</li>
-<li><span class="item-marker" aria-hidden="true">•</span>Měření výšky <em>n</em> náhodně vybraných lidí.</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Měření určité fyzikální veličiny při <em>n</em> nezávislých opakováních experimentu.</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Délka běhu algoritmu při <em>n</em> opakovaných spuštěních.</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Měření výšky <em>n</em> náhodně vybraných lidí.</li>
 </ul>
 
 </div>
@@ -62,14 +62,14 @@
 <p><em>Typické kroky</em> při statistickém zkoumání:</p>
 
 <ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">•</span><em>Odhad tvaru rozdělení</em> – zúžení úvah na třídu rozdělení<em> F</em><sub><em>θ</em></sub> určenou neznámým parame&shy;trem <em>θ</em>. Vychází z apriorní znalosti, intuice nebo zkušenosti.</li>
-<li><span class="item-marker" aria-hidden="true">•</span><em>Odhad parametrů rozdělení</em><ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">–</span><em>Bodový odhad</em> – určení“nejpravděpodobnější” hodnoty <em>θ</em>.</li>
-<li><span class="item-marker" aria-hidden="true">–</span><em>Intervalový odhad</em> – určení intervalu, ve kterém <em>θ</em> leží s danou vysokou pravděpo&shy;dobností.</li>
+<li><span class="item-marker" aria-hidden="true">•</span> <em>Odhad tvaru rozdělení</em> – zúžení úvah na třídu rozdělení<em> F</em><sub><em>θ</em></sub> určenou neznámým parame&shy;trem <em>θ</em>. Vychází z apriorní znalosti, intuice nebo zkušenosti.</li>
+<li><span class="item-marker" aria-hidden="true">•</span> <em>Odhad parametrů rozdělení</em><ul class="reading-list" role="list">
+<li><span class="item-marker" aria-hidden="true">–</span> <em>Bodový odhad</em> – určení“nejpravděpodobnější” hodnoty <em>θ</em>.</li>
+<li><span class="item-marker" aria-hidden="true">–</span> <em>Intervalový odhad</em> – určení intervalu, ve kterém <em>θ</em> leží s danou vysokou pravděpo&shy;dobností.</li>
 </ul></li>
-<li><span class="item-marker" aria-hidden="true">•</span><em>Ověření správnosti modelu – testování hypotéz</em><ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">–</span><em>Testy dobré shody</em> – ověřujeme hypotézy o tvaru pravděpodobnostního rozdělení. Např. jestli má zkoumaná veličina normální rozdělení.</li>
-<li><span class="item-marker" aria-hidden="true">–</span><em>Parametrické testy</em> – vytvoříme hypotézu o parametru<em> θ</em> (např.<em> θ</em> = 0) a na základě dat se snažíme rozhodnout, zda je nebo není možné tuto hypotézu zamítnout.</li>
+<li><span class="item-marker" aria-hidden="true">•</span> <em>Ověření správnosti modelu – testování hypotéz</em><ul class="reading-list" role="list">
+<li><span class="item-marker" aria-hidden="true">–</span> <em>Testy dobré shody</em> – ověřujeme hypotézy o tvaru pravděpodobnostního rozdělení. Např. jestli má zkoumaná veličina normální rozdělení.</li>
+<li><span class="item-marker" aria-hidden="true">–</span> <em>Parametrické testy</em> – vytvoříme hypotézu o parametru<em> θ</em> (např.<em> θ</em> = 0) a na základě dat se snažíme rozhodnout, zda je nebo není možné tuto hypotézu zamítnout.</li>
 </ul></li>
 </ul>
 
@@ -80,22 +80,22 @@
 <p><em>Rozdělení</em> zkoumané náhodné veličiny většinou <em>nemůže být</em> zcela <em>libovolné</em>. Na základě předchozí zkušenosti, intuice nebo povahy problému často</p>
 
 <ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">•</span>tušíme, zda je sledovaná veličina diskrétní nebo spojitá,</li>
-<li><span class="item-marker" aria-hidden="true">•</span>známe přibližný tvar jejího rozdělení (např. exponenciální, normální,...),</li>
-<li><span class="item-marker" aria-hidden="true">•</span>případně i další určující vlastnosti (rozpětí hodnot dat, nulová střední hodnota,...).</li>
+<li><span class="item-marker" aria-hidden="true">•</span> tušíme, zda je sledovaná veličina diskrétní nebo spojitá,</li>
+<li><span class="item-marker" aria-hidden="true">•</span> známe přibližný tvar jejího rozdělení (např. exponenciální, normální,...),</li>
+<li><span class="item-marker" aria-hidden="true">•</span> případně i další určující vlastnosti (rozpětí hodnot dat, nulová střední hodnota,...).</li>
 </ul>
 
 <p>Tyto informace nás vedou k <em>volbě</em> určitého <em>modelu</em>, tedy k</p>
 
 <ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">•</span>volbě parametrické třídy rozdělení {<em>F</em><sub><em>θ</em></sub>(<em>x</em>)|<em>θ</em> ∈ Θ}, kde Θ je množina všech možných hodnot parametru <em>θ</em></li>
-<li><span class="item-marker" aria-hidden="true">•</span>a <em>předpokladu</em>, že náš náhodný výběr pochází z rozdělení, které je v této rodině.</li>
+<li><span class="item-marker" aria-hidden="true">•</span> volbě parametrické třídy rozdělení {<em>F</em><sub><em>θ</em></sub>(<em>x</em>)|<em>θ</em> ∈ Θ}, kde Θ je množina všech možných hodnot parametru <em>θ</em></li>
+<li><span class="item-marker" aria-hidden="true">•</span> a <em>předpokladu</em>, že náš náhodný výběr pochází z rozdělení, které je v této rodině.</li>
 </ul>
 
 <div class="admonition example"><p class="admonition-title">Příklady možných modelů</p>
 
 <ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">•</span><em>Bernoulliho rozdělení</em> – házení neznámou mincí</li>
+<li><span class="item-marker" aria-hidden="true">•</span> <em>Bernoulliho rozdělení</em> – házení neznámou mincí</li>
 </ul>
 
 <div class="facsimile" style="width:7.914em" data-crop="110,816,2131,1075,2177" data-label-masks=""><img src="assets/sazba/p110-816-2131.webp" loading="lazy" width="259" height="46" alt=""><span class="transcript">{Be(p)|p ∈[0, 1]}</span></div>
@@ -105,7 +105,7 @@
 <a class="source-page" id="strana-111" href="assets/BI-PST-Textbook.pdf#page=111">Strana 111</a>
 
 <ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">•</span><em>Exponenciální rozdělení</em> – časy mezi dvěma příchozími požadavky na databázový server</li>
+<li><span class="item-marker" aria-hidden="true">•</span> <em>Exponenciální rozdělení</em> – časy mezi dvěma příchozími požadavky na databázový server</li>
 </ul>
 
 <div class="facsimile" style="width:10.175em" data-crop="111,779,397,1112,443" data-label-masks=""><img src="assets/sazba/p111-779-397.webp" loading="lazy" width="333" height="46" alt=""><span class="transcript">{Exp(λ)|λ ∈(0, +∞)}</span></div>
@@ -113,7 +113,7 @@
 <p>Parametr <em>θ</em> =<em> λ</em> a Θ = (0<em>,</em> +∞).</p>
 
 <ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">•</span><em>Normální rozdělení</em> – výsledky IQ testu v dané populaci</li>
+<li><span class="item-marker" aria-hidden="true">•</span> <em>Normální rozdělení</em> – výsledky IQ testu v dané populaci</li>
 </ul>
 
 <div class="facsimile" style="width:18.181em" data-crop="111,648,567,1243,627" data-label-masks=""><img src="assets/sazba/p111-648-567.webp" loading="lazy" width="595" height="60" alt=""><span class="transcript">{N(µ, σ2)|µ ∈(−∞, +∞), σ2 ∈(0, +∞)}</span></div>
@@ -129,9 +129,9 @@
 <div class="facsimile" style="width:25.331em" data-crop="111,433,833,1262,1149" data-label-masks=""><img src="assets/sazba/p111-433-833.webp" loading="lazy" width="829" height="316" alt=""><span class="transcript">4 1 · 10 0.4 3 1 · 10 2 1 · 10 0.2 1 1 · 10 xmin xmax xmin xmax 2 2.5 3 3.5 4 4.5 5 5.5 6 0</span></div>
 
 <ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">•</span>Určíme rozsah dat.</li>
-<li><span class="item-marker" aria-hidden="true">•</span>Zvolíme počet“přihrádek” <em>k</em> a jejich velikost <em>h</em> (zde <em>k</em> = 4 a <em>h</em> = 1).</li>
-<li><span class="item-marker" aria-hidden="true">•</span>Nad každou přihrádkou nakreslíme sloupeček velikosti</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Určíme rozsah dat.</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Zvolíme počet“přihrádek” <em>k</em> a jejich velikost <em>h</em> (zde <em>k</em> = 4 a <em>h</em> = 1).</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Nad každou přihrádkou nakreslíme sloupeček velikosti</li>
 </ul>
 
 <div class="facsimile" style="width:17.692em" data-crop="111,657,1388,1236,1478" data-label-masks=""><img src="assets/sazba/p111-657-1388.webp" loading="lazy" width="579" height="90" alt=""><span class="transcript">ozn. = mi h · n. počet pozorování v přihrádce h · počet všech pozorování</span></div>

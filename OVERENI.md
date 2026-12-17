@@ -16,4 +16,12 @@ Skript `tools/verify.py` čte text výsledného HTML včetně rozbalovacích blo
 
 Web používá průběžný text. Opakovaná tisková záhlaví a zápatí nahrazují odkazy na stránky PDF. V obsahu jsou místo tečkovaných vodítek klikatelné řádky. Vyhledávací index zahrnuje titulní stranu, organizaci předmětu a každou kapitolu.
 
+## Sazba textu
+
+V kapitolách a organizaci předmětu má 329 položek seznamů předsazenou odrážku nebo původní číslování. Pod „Cvičení“ jsou ve vnořeném seznamu čtyři podmínky, pod „Zkouška“ šest. Poslední podmínka se při zalomení zobrazuje celá v jedné položce.
+
+Převod rozlišuje 172 mezititulků a přesouvá 95 názvů ze začátku odstavce do barevného záhlaví příslušného bloku. U příkladu 1.1 je tak název o hodu dvěma mincemi v záhlaví a otázka začíná samostatným odstavcem. Znění nadále pokrývá řádková kontrola proti PDF.
+
+V Chromu se při šířkách 390 a 1280 px všech 12 stránek vešlo do okna bez vodorovného posouvání celé stránky. Kontrola ověřila také viditelnost mezititulků a odrážek, přiřazení podmínek ke cvičení a zkoušce a otevírání důkazů v kapitolách.
+
 Příkaz `mkdocs build --strict` prošel. V prohlížeči bylo ověřeno výchozí sbalení, otevření a opětovné zavření důkazu a barvy záhlaví definice, příkladu a věty. Postup k opakování kontroly je v [README](README.md).

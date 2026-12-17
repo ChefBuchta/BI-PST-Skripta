@@ -89,19 +89,19 @@
 <p>Podmíněná pravděpodobnost splňuje též všechny další vlastnosti pravděpodobnosti:</p>
 
 <ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">•</span>jestliže <em>A</em><sub>1</sub> a <em>A</em><sub>2</sub> jsou vzájemně disjunktní, pak P(<em>A</em><sub>1</sub><sub> ∪</sub> <em>A</em><sub>2</sub>|<em>B</em>) = P(<em>A</em><sub>1</sub>|<em>B</em>) + P(<em>A</em><sub>2</sub>|<em>B</em>)</li>
+<li><span class="item-marker" aria-hidden="true">•</span> jestliže <em>A</em><sub>1</sub> a <em>A</em><sub>2</sub> jsou vzájemně disjunktní, pak P(<em>A</em><sub>1</sub><sub> ∪</sub> <em>A</em><sub>2</sub>|<em>B</em>) = P(<em>A</em><sub>1</sub>|<em>B</em>) + P(<em>A</em><sub>2</sub>|<em>B</em>)</li>
 </ul>
 
 <div class="facsimile" style="width:25.056em" data-crop="20,275,1156,1095,1270" data-label-masks=""><img src="assets/sazba/p020-275-1156.webp" loading="lazy" width="820" height="114" alt=""><span class="transcript">• P(A1 ∪A2|B) = P(A1|B) + P(A2|B) −P(A1 ∩A2|B) • P(Ac|B) = 1 −P(A|B)</span></div>
 
 <ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">•</span>atd.</li>
+<li><span class="item-marker" aria-hidden="true">•</span> atd.</li>
 </ul>
 
 <p>Poznámky:</p>
 
 <ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">•</span>pravděpodobnost P(<em>A</em>|<em>B</em>) „žije“ na <em>B</em>: když <em>A</em> ∩ <em>B</em> = ∅, pak P(<em>A</em>|<em>B</em>) = 0</li>
+<li><span class="item-marker" aria-hidden="true">•</span> pravděpodobnost P(<em>A</em>|<em>B</em>) „žije“ na <em>B</em>: když <em>A</em> ∩ <em>B</em> = ∅, pak P(<em>A</em>|<em>B</em>) = 0</li>
 </ul>
 
 <div class="facsimile" style="width:25.178em" data-crop="20,275,1491,1099,1582" data-label-masks=""><img src="assets/sazba/p020-275-1491.webp" loading="lazy" width="824" height="91" alt=""><span class="transcript">• P(A ∩B|B) = P(A ∩B ∩B) P(B) = P(A ∩B) P(B) = P(A|B).</span></div>
@@ -129,9 +129,9 @@
 <p>Ve výprodeji jsme výhodně koupili krabici diod, namí&shy;chaných ze dvou značek. Podstatná část diod je vadná. Víme, že</p>
 
 <ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">•</span>40% diod je z ČR, 60% je dovezených,</li>
-<li><span class="item-marker" aria-hidden="true">•</span>10% domácích diod je vadných,</li>
-<li><span class="item-marker" aria-hidden="true">•</span>20% dovezených diod je vadných.</li>
+<li><span class="item-marker" aria-hidden="true">•</span> 40% diod je z ČR, 60% je dovezených,</li>
+<li><span class="item-marker" aria-hidden="true">•</span> 10% domácích diod je vadných,</li>
+<li><span class="item-marker" aria-hidden="true">•</span> 20% dovezených diod je vadných.</li>
 </ul>
 
 <p><em>Určete pravděpodobnost, že náhodně vybraná dioda bude vadná.</em> Údaje o chybovosti představují <em>podmíněné pravděpodobnosti</em>:</p>
@@ -193,9 +193,9 @@
 <p>Z analýzy našeho účtu elektronické pošty jsme zjistili, že</p>
 
 <ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">•</span>30% dosud přijatých zpráv byl spam (nevyžádaná pošta).</li>
-<li><span class="item-marker" aria-hidden="true">•</span>V 70% spamových zpráv se vyskytuje slovo „kopie“.</li>
-<li><span class="item-marker" aria-hidden="true">•</span>Z legitimních zpráv je slovo „kopie“ obsaženo pouze v 10%.</li>
+<li><span class="item-marker" aria-hidden="true">•</span> 30% dosud přijatých zpráv byl spam (nevyžádaná pošta).</li>
+<li><span class="item-marker" aria-hidden="true">•</span> V 70% spamových zpráv se vyskytuje slovo „kopie“.</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Z legitimních zpráv je slovo „kopie“ obsaženo pouze v 10%.</li>
 </ul>
 
 <div class="facsimile" style="width:40.914em" data-crop="22,235,1875,1574,2266" data-label-masks=""><img src="assets/sazba/p022-235-1875.webp" loading="lazy" width="1339" height="391" alt=""><span class="transcript">Určete pravděpodobnost, že zpráva obsahující slovo „ kopie “ je spam – P(S|K). S množina spamových zpráv, Sc = Ω\ S množina legitimních zpráv. K množina zpráv obsahujících slovo „ kopie “, Kc neobsahujících slovo „ kopie “. P(S) = 0.3, P(Sc) = 0.7, P(K|S) = 0.7, P(K|Sc) = 0.1 P(S|K) = P(K|S) P(S) P(K|S) P(S) + P(K|Sc) P(Sc) = = 0.7 · 0.3 0.7 · 0.3 + 0.1 · 0.7 = 21 28 = 0.75.</span></div>
@@ -265,13 +265,13 @@
 <p><em>Co byste odpověděli vy?</em> Jaká je teď pravděpodobnost, že auto je za dveřmi #1 a jaká, že je za dveřmi #3? <em>Správná odpověď je, ano, změňte svou volbu!</em> Pravděpodobnosti jsou 1<em>/</em>3 (původní volba) a 2<em>/</em>3 (změněná volba). Důležité: vše platí za předpokladu, že moderátor je rozhodnut otevřít dveře s kozlem. Řešení pomocí doplňku složitého jevu:</p>
 
 <ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">•</span>Hra, kdy si necháme původně vybrané dveře:</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Hra, kdy si necháme původně vybrané dveře:</li>
 </ul>
 
 <div class="facsimile" style="width:25.881em" data-crop="24,521,1920,1368,2010" data-label-masks=""><img src="assets/sazba/p024-521-1920.webp" loading="lazy" width="847" height="90" alt=""><span class="transcript">P(výhra) = P(auto je za p ‌uvodně vybranými dveřmi) = 1 3</span></div>
 
 <ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">•</span>Hra, kdy změníme původní volbu:</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Hra, kdy změníme původní volbu:</li>
 </ul>
 
 <div class="facsimile" style="width:27.561em" data-crop="24,493,2101,1395,2269" data-label-masks=""><img src="assets/sazba/p024-493-2101.webp" loading="lazy" width="902" height="168" alt=""><span class="transcript">P(prohra) = P(auto je za původně vybranými dveřmi) = 1 3 P(výhra) = 1 −P(prohra) = 2 3</span></div>
@@ -281,9 +281,9 @@
 <p>Poučení:</p>
 
 <ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">•</span>U složitého jevu se zamysleme nad jeho doplňkem.</li>
-<li><span class="item-marker" aria-hidden="true">•</span>Pokud veříme, že si po získání nové informace změnou nem ‌užeme uškodit, stojí za úvahu provést změnu i bez výpočtu.</li>
-<li><span class="item-marker" aria-hidden="true">•</span>POZOR: Podmíněná pravděpodobnost nemusí být vyšší než nepodmíněná!</li>
+<li><span class="item-marker" aria-hidden="true">•</span> U složitého jevu se zamysleme nad jeho doplňkem.</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Pokud veříme, že si po získání nové informace změnou nem ‌užeme uškodit, stojí za úvahu provést změnu i bez výpočtu.</li>
+<li><span class="item-marker" aria-hidden="true">•</span> POZOR: Podmíněná pravděpodobnost nemusí být vyšší než nepodmíněná!</li>
 </ul>
 
 <h4 class="topic-heading"><strong>Správná interpretace podmíněné pravděpodobnosti</strong></h4>
@@ -293,9 +293,9 @@
 <div class="admonition example"><p class="admonition-title">Příklad 2.14 <span class="statement-name">(– nehody pod vlivem)<strong>.</strong></span></p>
 
 <ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">•</span>Zjistili jsme, že zhruba 10% smrtelných dopravních nehod je způsobeno řidiči pod vlivem alkoholu (43 z 421 úmrtí na silnicích v ČR v roce 2025 dle <a href="https://policie.gov.cz/documents/202512informace?disposition=attachment">policejní</a> <a href="https://policie.gov.cz/documents/202512informace?disposition=attachment">ročenky</a>).</li>
-<li><span class="item-marker" aria-hidden="true">•</span>To ale znamená, že 90% smrtelných nehod je způsobeno střízlivými řidiči!</li>
-<li><span class="item-marker" aria-hidden="true">•</span>Máme se tedy mít na pozoru před střízlivými řidiči?</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Zjistili jsme, že zhruba 10% smrtelných dopravních nehod je způsobeno řidiči pod vlivem alkoholu (43 z 421 úmrtí na silnicích v ČR v roce 2025 dle <a href="https://policie.gov.cz/documents/202512informace?disposition=attachment">policejní</a> <a href="https://policie.gov.cz/documents/202512informace?disposition=attachment">ročenky</a>).</li>
+<li><span class="item-marker" aria-hidden="true">•</span> To ale znamená, že 90% smrtelných nehod je způsobeno střízlivými řidiči!</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Máme se tedy mít na pozoru před střízlivými řidiči?</li>
 </ul>
 
 <p>Jistě, že ne. Musíme se mít na pozoru před podmíněnými pravděpodobnostmi. Získaný údaj nám říká, že ze všech nehod, podíl těch, co jsou způsobeny opilými řidiči, je 10%. Tedy</p>
@@ -389,8 +389,8 @@
 <p>Připomenutí:</p>
 
 <ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">•</span><em>Q</em>(<em>A</em>) = P(<em>A</em>|<em>C</em>) je pravděpodobnostní míra.</li>
-<li><span class="item-marker" aria-hidden="true">•</span>Podmíněná nezávislost je tedy nezávislost vzhledem k pravděpodobnostní míře <em>Q</em>.</li>
+<li><span class="item-marker" aria-hidden="true">•</span> <em>Q</em>(<em>A</em>) = P(<em>A</em>|<em>C</em>) je pravděpodobnostní míra.</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Podmíněná nezávislost je tedy nezávislost vzhledem k pravděpodobnostní míře <em>Q</em>.</li>
 </ul>
 
 </div>

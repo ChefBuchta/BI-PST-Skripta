@@ -145,13 +145,13 @@
 <p>kde <em>X</em><sub>1</sub><em>, . . . , X</em><sub><em>n</em></sub> jsou <em>i.i.d.</em> náhodné veličiny s E<em> X</em><sub><em>i</em></sub> =<em> µ</em> a var<em> X</em><sub><em>i</em></sub> =<em> σ</em><sup>2</sup>.</p>
 
 <ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">•</span><em>Střední hodnota</em></li>
+<li><span class="item-marker" aria-hidden="true">•</span> <em>Střední hodnota</em></li>
 </ul>
 
 <div class="facsimile" style="width:25.025em" data-crop="99,536,777,1355,888" data-label-masks=""><img src="assets/sazba/p099-536-777.webp" loading="lazy" width="819" height="111" alt=""><span class="transcript">n X n X n X E Xi = nµ Xi = 1 Xi = 1 E ¯Xn = E 1 n = µ. n E n n i=1 i=1 i=1</span></div>
 
 <ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">•</span><em>Rozptyl</em></li>
+<li><span class="item-marker" aria-hidden="true">•</span> <em>Rozptyl</em></li>
 </ul>
 
 <div class="facsimile" style="width:29.731em" data-crop="99,459,974,1432,1085" data-label-masks=""><img src="assets/sazba/p099-459-974.webp" loading="lazy" width="973" height="111" alt=""><span class="transcript">n X n X n X var Xi = nσ2 n2 = σ2 Xi = 1 Xi = 1 var ¯Xn = var 1 n . n2 var n2 n i=1 i=1 i=1</span></div>
@@ -197,8 +197,8 @@
 <p><em>V čem je tento zákon velkých čísel</em> ‘’<em>silnější</em> ‘’?</p>
 
 <ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">•</span>Stačí aby existovala střední hodnota. Ta i rozptyl můžou být nekonečné.</li>
-<li><span class="item-marker" aria-hidden="true">•</span>Konvergence skoro jistě <em>implikuje</em> konvergenci v pravděpodobnosti.</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Stačí aby existovala střední hodnota. Ta i rozptyl můžou být nekonečné.</li>
+<li><span class="item-marker" aria-hidden="true">•</span> Konvergence skoro jistě <em>implikuje</em> konvergenci v pravděpodobnosti.</li>
 </ul>
 
 <h4 class="topic-heading"><strong>Silný zákon velkých čísel – ilustrace</strong></h4>
@@ -272,9 +272,9 @@
 <p>V případě, že <em>X</em> má spojité rozdělení, můžeme pro <em>velká n</em> uvažovat:</p>
 
 <ul class="reading-list" role="list">
-<li><span class="item-marker" aria-hidden="true">•</span>P(<em>X</em><sub><em>n</em></sub> ≤ <em>x</em>) =<em> F</em><sub><em>X</em></sub><sub><em>n</em></sub>(<em>x</em>) ≈ <em>F</em><sub><em>X</em></sub>(<em>x</em>) = P(<em>X</em> ≤ <em>x</em>),</li>
-<li><span class="item-marker" aria-hidden="true">•</span>P(<em>X</em><sub><em>n</em></sub> <em>&gt; x</em>) = 1 − <em>F</em><sub><em>X</em></sub><sub><em>n</em></sub>(<em>x</em>) ≈ 1 − <em>F</em><sub><em>X</em></sub>(<em>x</em>) = P(<em>X &gt; x</em>),</li>
-<li><span class="item-marker" aria-hidden="true">•</span>P(<em>a &lt; X</em><sub><em>n</em></sub> ≤ <em>b</em>) =<em> F</em><sub><em>X</em></sub><sub><em>n</em></sub>(<em>b</em>) − <em>F</em><sub><em>X</em></sub><sub><em>n</em></sub>(<em>a</em>) ≈ <em>F</em><sub><em>X</em></sub>(<em>b</em>) − <em>F</em><sub><em>X</em></sub>(<em>a</em>) = P(<em>a &lt; X</em> ≤ <em>b</em>).</li>
+<li><span class="item-marker" aria-hidden="true">•</span> P(<em>X</em><sub><em>n</em></sub> ≤ <em>x</em>) =<em> F</em><sub><em>X</em></sub><sub><em>n</em></sub>(<em>x</em>) ≈ <em>F</em><sub><em>X</em></sub>(<em>x</em>) = P(<em>X</em> ≤ <em>x</em>),</li>
+<li><span class="item-marker" aria-hidden="true">•</span> P(<em>X</em><sub><em>n</em></sub> <em>&gt; x</em>) = 1 − <em>F</em><sub><em>X</em></sub><sub><em>n</em></sub>(<em>x</em>) ≈ 1 − <em>F</em><sub><em>X</em></sub>(<em>x</em>) = P(<em>X &gt; x</em>),</li>
+<li><span class="item-marker" aria-hidden="true">•</span> P(<em>a &lt; X</em><sub><em>n</em></sub> ≤ <em>b</em>) =<em> F</em><sub><em>X</em></sub><sub><em>n</em></sub>(<em>b</em>) − <em>F</em><sub><em>X</em></sub><sub><em>n</em></sub>(<em>a</em>) ≈ <em>F</em><sub><em>X</em></sub>(<em>b</em>) − <em>F</em><sub><em>X</em></sub>(<em>a</em>) = P(<em>a &lt; X</em> ≤ <em>b</em>).</li>
 </ul>
 
 </div>
@@ -337,7 +337,7 @@
 
 <div class="admonition example"><p class="admonition-title">Příklad 5.11 <span class="statement-name">(– CLV vs. Markovova a Čebyševova nerovnost)<strong>.</strong></span></p>
 
-<p>Pomocí nákladního výtahu s nosností 600 kg potřebujeme vyvézt 25 balíků. Balíky jsou nezávislé, se střední váhou 20 kg a směrodatnou odchylkou 8 kg. <em>Jaká je pravděpodobnost, že výtah přetížíme? Použijte Mar&shy;kovovu a Čebyševovu nerovnost i CLV.</em></p>
+<p>Pomocí nákladního výtahu s nosností 600 kg potřebujeme vyvézt 25 balíků. Balíky jsou nezávislé, se střední váhou 20 kg a směrodatnou odchylkou 8 kg. <em>Jaká je pravděpodobnost, že výtah přetížíme? Použijte Mar&shy;kovovu a Čebyševovu nerovnost i CLV.</em></p>
 
 <p>Nechť <em>X</em><sub><em>i</em></sub> je váha i-tého balíku. Pak</p>
 
