@@ -127,7 +127,7 @@
 <li><span class="item-marker" aria-hidden="true">•</span> <em>Nezamítneme H</em><sub>0</sub>, jestliže <em>θ</em><sub>0</sub> ∈ (<em>L,</em> +∞), tj. <em>θ</em><sub>0</sub> ≥ <em>L</em>.</li>
 </ul>
 
-<p>Poznámky:</p>
+<div class="admonition note"><p class="admonition-title">Poznámky:</p>
 
 <ul class="reading-list" role="list">
 <li><span class="item-marker" aria-hidden="true">•</span> <em>Hladina významnosti</em> je opět <em>α</em>.</li>
@@ -138,6 +138,8 @@
 <div class="facsimile" style="width:16.714em" data-crop="136,672,2084,1219,2136" data-label-masks=""><img src="assets/sazba/p136-672-2084.webp" loading="lazy" width="547" height="52" alt=""><span class="transcript">H0 : θ ≤θ0 proti HA : θ &gt; θ0.</span></div>
 
 <p>Dá se ukázat, že se postup testování založený na intervalech spolehlivosti dá použít stejným způsobem a pro obě formulace tak získáme nejsilnější test.</p>
+
+</div>
 
 <a class="source-page" id="strana-137" href="assets/BI-PST-Textbook.pdf#page=137">Strana 137</a>
 

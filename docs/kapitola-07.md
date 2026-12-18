@@ -10,7 +10,9 @@
 
 <p><em>Bodový odhad</em> parametru<em> θ</em> je funkce <sup>ˆ</sup><em>θ</em><sub><em>n</em></sub>(<em>X</em><sub>1</sub><em>, . . . , X</em><sub><em>n</em></sub>) náhodného výběru, která nezávisí na hodnotách <em>θ</em>.</p>
 
-<p>Poznámky:</p>
+</div>
+
+<div class="admonition note"><p class="admonition-title">Poznámky:</p>
 
 <ul class="reading-list" role="list">
 <li><span class="item-marker" aria-hidden="true">•</span> Bodový odhad je příkladem tzv. <em>statistiky</em>, což je libovolná funkce náhodného výběru, která nezávisí na parametru <em>θ</em>.</li>
@@ -238,7 +240,9 @@
 
 <div class="facsimile" style="width:17.631em" data-crop="120,616,1646,1193,1703" data-label-masks=""><img src="assets/sazba/p120-616-1646.webp" loading="lazy" width="577" height="57" alt=""><span class="transcript">L(ˆθn; x) ≥L(θ; x) pro všechna θ ∈Θ.</span></div>
 
-<p>Poznámky:</p>
+</div>
+
+<div class="admonition note"><p class="admonition-title">Poznámky:</p>
 
 <ul class="reading-list" role="list">
 <li><span class="item-marker" aria-hidden="true">•</span> Jako maximálně věrohodný odhad funkce parametru <em>g</em>(<em>θ</em>) lze vzít <em>g</em>(<sup>ˆ</sup><em>θ</em><sub><em>n</em></sub>).</li>

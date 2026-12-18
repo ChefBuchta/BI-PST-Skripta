@@ -222,9 +222,7 @@
 
 </div>
 
-<div class="admonition example"><p class="admonition-title">Příklad – Alice, Bob a sázka na hod kostkou</p>
-
-</div>
+<h4 class="topic-heading">Příklad – Alice, Bob a sázka na hod kostkou</h4>
 
 <div class="admonition example"><p class="admonition-title">Příklad 4.13 <span class="statement-name">(– podmíněné rozdělení)<strong>.</strong></span></p>
 
@@ -252,9 +250,7 @@
 
 <a class="source-page" id="strana-81" href="assets/BI-PST-Textbook.pdf#page=81">Strana 81</a>
 
-<div class="admonition example"><p class="admonition-title">Příklad – Alice, Bob a sázka na hod kostkou</p>
-
-</div>
+<h4 class="topic-heading">Příklad – Alice, Bob a sázka na hod kostkou</h4>
 
 <div class="admonition example"><p class="admonition-title">Příklad 4.14 <span class="statement-name">(– podmíněná střední hodnota)<strong>.</strong></span></p>
 
@@ -360,15 +356,17 @@
 
 <p>Při zkoumání nezávislosti spojitých náhodných veličin <em>X</em> a <em>Y</em> můžeme s výhodou použít následujícího zjednodušení:</p>
 
-<p><em>Poznámka</em> 4.18<em>.</em> Jestliže se nám povede <em>rozložit f</em><sub><em>X,Y</em></sub> do tvaru</p>
+<div class="admonition note"><p class="admonition-title">Poznámka 4.18.</p>
+
+<p>Jestliže se nám povede <em>rozložit f</em><sub><em>X,Y</em></sub> do tvaru</p>
 
 <div class="facsimile" style="width:40.914em" data-crop="83,235,1846,1574,2255" data-label-masks=""><img src="assets/sazba/p083-235-1846.webp" loading="lazy" width="1339" height="409" alt=""><span class="transcript">fX,Y (x, y) = g(x) · h(y), ∀x, y ∈R, kde g(x) a h(y) jsou nezáporné funkce, pak veličiny X a Y jsou nezávislé. Uvědomme si, že ale funkce g(x) nemusí být přímo hustotou fX(x) a funkce h(y) hustotou fY (y), mohou se od nich lišit multiplikativní konstantou. Tedy v případě, že najdeme rozklad fX,Y (x, y) = g(x) · h(y), pak víme, že náhodné veličiny X a Y jsou nezávislé a jejich hustoty mají tvar fX(x) = k·g(x) a fY (y) = 1 kh(y), kde konstantu k je třeba určit z normalizační podmínky. ✓Důkaz proveďte sami dosazením do vztahu pro výpočet marginálních hustot. Toto tvrzení můžeme formulovat i pro nezávislost více náhodných veličin X1, . . . , Xn.</span></div>
 
+</div>
+
 <a class="source-page" id="strana-84" href="assets/BI-PST-Textbook.pdf#page=84">Strana 84</a>
 
-<div class="admonition example"><p class="admonition-title">Příklad – marginální rozdělení a nezávislost</p>
-
-</div>
+<h4 class="topic-heading">Příklad – marginální rozdělení a nezávislost</h4>
 
 <div class="admonition example"><p class="admonition-title">Příklad 4.19.</p>
 
@@ -797,9 +795,7 @@
 
 <div class="facsimile" style="width:25.269em" data-crop="93,496,398,1323,947" data-label-masks=""><img src="assets/sazba/p093-496-398.webp" loading="lazy" width="827" height="549" alt=""><span class="transcript">10 Y ρ = 0.7 5 X −4 −3 −2 −1 1 2 3 4 −5 −10</span></div>
 
-<div class="admonition example"><p class="admonition-title">Příklad – Alice, Bob a sázka na hod kostkou</p>
-
-</div>
+<h4 class="topic-heading">Příklad – Alice, Bob a sázka na hod kostkou</h4>
 
 <div class="admonition example"><p class="admonition-title">Příklad 4.34 <span class="statement-name">(– kovariance)<strong>.</strong></span></p>
 

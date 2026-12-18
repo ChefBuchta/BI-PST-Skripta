@@ -98,13 +98,15 @@
 <li><span class="item-marker" aria-hidden="true">•</span> atd.</li>
 </ul>
 
-<p>Poznámky:</p>
+<div class="admonition note"><p class="admonition-title">Poznámky:</p>
 
 <ul class="reading-list" role="list">
 <li><span class="item-marker" aria-hidden="true">•</span> pravděpodobnost P(<em>A</em>|<em>B</em>) „žije“ na <em>B</em>: když <em>A</em> ∩ <em>B</em> = ∅, pak P(<em>A</em>|<em>B</em>) = 0</li>
 </ul>
 
 <div class="facsimile" style="width:25.178em" data-crop="20,275,1491,1099,1582" data-label-masks=""><img src="assets/sazba/p020-275-1491.webp" loading="lazy" width="824" height="91" alt=""><span class="transcript">• P(A ∩B|B) = P(A ∩B ∩B) P(B) = P(A ∩B) P(B) = P(A|B).</span></div>
+
+</div>
 
 ### 2.1.1 Rozklad pravděpodobnosti a Bayesova věta {#subsubsection-2-1-1}
 

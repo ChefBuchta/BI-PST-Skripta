@@ -30,7 +30,9 @@ class Article(HTMLParser):
         self.anchors = set()
         self.crops = []
         self.cards = Counter()
-        self.feed(path.read_text(encoding="utf-8"))
+        html = path.read_text(encoding="utf-8")
+        assert not re.search(r'<p class="admonition-title">[^\n]*?</p>\s*</div>', html), path
+        self.feed(html)
 
     def handle_starttag(self, tag, attrs):
         a = dict(attrs)
@@ -157,7 +159,7 @@ def verify(source: Path, site: Path) -> None:
     if failures:
         raise ValueError("\n".join(failures))
     # Counts independently inventoried from headings in this particular edition.
-    assert cards == {"example": 147, "definition": 50, "theorem": 45, "proof": 42}, cards
+    assert cards == {"example": 139, "note": 14, "definition": 50, "theorem": 45, "proof": 42}, cards
     print(f"PDF SHA-256 {EDITION}\n156 stran, {len(links)} položek obsahu, "
           f"{sum(map(len, crops.values()))} shodných výřezů.\nBloky {dict(cards)}")
 

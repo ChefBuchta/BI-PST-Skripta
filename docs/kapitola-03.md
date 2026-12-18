@@ -100,12 +100,14 @@
 
 </details>
 
-<p>Poznámky:</p>
+<div class="admonition note"><p class="admonition-title">Poznámky:</p>
 
 <ul class="reading-list" role="list">
 <li><span class="item-marker" aria-hidden="true">•</span> <em>F</em> je spojitá zprava, protože v její definici jsme povolili rovnost: <em>F</em>(<em>x</em>) = P(<em>X</em> ≤ <em>x</em>).</li>
 <li><span class="item-marker" aria-hidden="true">•</span> Některé knihy používají P(<em>X &lt; x</em>) a jejich distribuční funkce je pak spojitá zleva.</li>
 </ul>
+
+</div>
 
 <h3 class="topic-heading"><strong>Použití distribuční funkce</strong></h3>
 
@@ -196,9 +198,11 @@
 
 <a class="source-page" id="strana-33" href="assets/BI-PST-Textbook.pdf#page=33">Strana 33</a>
 
-<div class="admonition example"><p class="admonition-title">Příklady diskrétních náhodných veličin</p>
+<h3 class="topic-heading">Příklady diskrétních náhodných veličin</h3>
 
-<p><em>Poznámka</em> 3.10<em>.</em> Náhodná veličina <em>X</em> může být diskrétní, i když samotný prostor elementár&shy;ních jevů diskrétní není.</p>
+<div class="admonition note"><p class="admonition-title">Poznámka 3.10.</p>
+
+<p>Náhodná veličina <em>X</em> může být diskrétní, i když samotný prostor elementár&shy;ních jevů diskrétní není.</p>
 
 </div>
 
@@ -229,9 +233,7 @@
 
 <a class="source-page" id="strana-34" href="assets/BI-PST-Textbook.pdf#page=34">Strana 34</a>
 
-<div class="admonition example"><p class="admonition-title">Příklady diskrétních náhodných veličin</p>
-
-</div>
+<h3 class="topic-heading">Příklady diskrétních náhodných veličin</h3>
 
 <div class="admonition example"><p class="admonition-title">Příklad 3.13.</p>
 
@@ -476,7 +478,13 @@
 
 <div class="admonition theorem"><p class="admonition-title">Lemma 3.21</p>
 
-<div class="facsimile" style="width:40.914em" data-crop="39,235,1306,1574,1545" data-label-masks="8,7,128,40 128,7,143,40 143,7,210,40"><img src="assets/sazba/p039-235-1306.webp" loading="lazy" width="1339" height="239" alt=""><span class="transcript">(– funkce obecné náhodné veličiny.). Mějme funkci g : R →R a libovolnou náhodnou veličinu X na (Ω, F, P). Pokud funkce g je měřitelná, pak Y = g(X) je také náhodná veličina na (Ω, F, P). Poznámka: Funkce g je měřitelná, pokud množina {x ∈R : g(x) ≤y} patří do Borelovské σ-algebry B na R pro každé y ∈R.</span></div>
+<div class="facsimile" style="width:40.914em" data-crop="39,235,1306,1574,1434" data-label-masks="8,7,128,40 128,7,143,40 143,7,210,40"><img src="assets/sazba/p039-235-1306.webp" loading="lazy" width="1339" height="128" alt=""><span class="transcript">(– funkce obecné náhodné veličiny.). Mějme funkci g : R →R a libovolnou náhodnou veličinu X na (Ω, F, P). Pokud funkce g je měřitelná, pak Y = g(X) je také náhodná veličina na (Ω, F, P).</span></div>
+
+</div>
+
+<div class="admonition note"><p class="admonition-title">Poznámka:</p>
+
+<div class="facsimile" style="width:40.914em" data-crop="39,235,1451,1574,1545" data-label-masks="8,7,164,40"><img src="assets/sazba/p039-235-1451.webp" loading="lazy" width="1339" height="94" alt=""><span class="transcript">Funkce g je měřitelná, pokud množina {x ∈R : g(x) ≤y} patří do Borelovské σ-algebry B na R pro každé y ∈R.</span></div>
 
 </div>
 
@@ -486,7 +494,9 @@
 
 </details>
 
-<p><em>Poznámka</em> 3.22<em>.</em> Obecně pro <em>distribuční</em> funkci <em>F</em><sub><em>Y</em></sub><sub> (</sub><em>y</em>) veličiny <em>Y</em> =<em> g</em>(<em>X</em>) platí</p>
+<div class="admonition note"><p class="admonition-title">Poznámka 3.22.</p>
+
+<p>Obecně pro <em>distribuční</em> funkci <em>F</em><sub><em>Y</em></sub><sub> (</sub><em>y</em>) veličiny <em>Y</em> =<em> g</em>(<em>X</em>) platí</p>
 
 <div class="facsimile" style="width:28.447em" data-crop="39,439,1953,1370,2005" data-label-masks=""><img src="assets/sazba/p039-439-1953.webp" loading="lazy" width="931" height="52" alt=""><span class="transcript">{ω ∈Ω: g(X(ω)) ≤y} . FY (y) = P(Y ≤y) = P(g(X) ≤y) = P</span></div>
 
@@ -503,6 +513,8 @@
 <a class="source-page" id="strana-40" href="assets/BI-PST-Textbook.pdf#page=40">Strana 40</a>
 
 <div class="facsimile" style="width:40.914em" data-crop="40,235,323,1574,559" data-label-masks=""><img src="assets/sazba/p040-235-323.webp" loading="lazy" width="1339" height="236" alt=""><span class="transcript">• Pokud g je na X(Ω) ryze monotónní, pak g−1 je diferencovatelná a Y = g(X) je spojitá s  dg−1(y) g−1(y) dy . fY (y) = fX ✓Důkazy a další informace viz doporučená literatura.</span></div>
+
+</div>
 
 ## 3.5 Kvantilová funkce a simulace {#subsection-3-5}
 
@@ -613,9 +625,7 @@
 
 <div class="facsimile" style="width:34.192em" data-crop="43,359,329,1478,679" data-label-masks=""><img src="assets/sazba/p043-359-329.webp" loading="lazy" width="1119" height="350" alt=""><span class="transcript">1 2 P(X = x) f(x) ... hustota 1 4 1 8 EX 0 1 3 7 ↑E X je rovnov´aˇzn´y bod  je rovnovážný bod</span></div>
 
-<div class="admonition example"><p class="admonition-title">Příklad výpočtu střední hodnoty</p>
-
-</div>
+<h4 class="topic-heading">Příklad výpočtu střední hodnoty</h4>
 
 <div class="admonition example"><p class="admonition-title">Příklad 3.26 <span class="statement-name">(– hod dvěma mincemi)<strong>.</strong></span></p>
 
@@ -925,7 +935,11 @@
 
 <div class="facsimile" style="width:39.692em" data-crop="50,275,576,1574,797" data-label-masks=""><img src="assets/sazba/p050-275-576.webp" loading="lazy" width="1299" height="221" alt=""><span class="transcript">• σ2 = E(X −E X)2 nazýváme rozptyl (variance) veličiny X a značíme var(X), var X, σ2 nebo σ2 X. • σ = q var(X) nazýváme směrodatnou odchylkou (standardní odchylka) veličiny X (též σX).</span></div>
 
-<p><em>Poznámka</em> 3.39<em>.</em> Rozptyl je kvadratickou mírou disperze, tedy má stejné jednotky jako<em> druhá mocnina X</em>. Směrodatná odchylka jakožto odmocnina z rozptylu má pak stejné jednotky jako <em>X</em>. Toto pozorování bude užitečné později.</p>
+<div class="admonition note"><p class="admonition-title">Poznámka 3.39.</p>
+
+<p>Rozptyl je kvadratickou mírou disperze, tedy má stejné jednotky jako<em> druhá mocnina X</em>. Směrodatná odchylka jakožto odmocnina z rozptylu má pak stejné jednotky jako <em>X</em>. Toto pozorování bude užitečné později.</p>
+
+</div>
 
 <h4 class="topic-heading"><strong>Šikmost</strong></h4>
 
@@ -973,9 +987,7 @@
 
 </div>
 
-<div class="admonition example"><p class="admonition-title">Příklady vytvořujících funkcí</p>
-
-</div>
+<h4 class="topic-heading">Příklady vytvořujících funkcí</h4>
 
 <div class="admonition example"><p class="admonition-title">Příklad 3.42.</p>
 
@@ -1293,7 +1305,11 @@
 
 <p>Předchozí výpočty střední hodnoty a rozptylu přímo z definice jsou dosti náročné. Později, až zavedeme nezávislost náhodných veličin, spočteme střední hodnotu a rozptyl binomického rozdělení snadno jako střední hodnotu a rozptyl součtu<em> n</em> nezávislých náhodných veličin s Ber&shy;noulliho rozdělením.</p>
 
-<p>Poznámka: Střední hodnotu bychom mohli získat i přímým výpočtem rozepsáním kombinač&shy;ního čísla a využitím binomické věty:</p>
+</div>
+
+<div class="admonition note"><p class="admonition-title">Poznámka:</p>
+
+<p>Střední hodnotu bychom mohli získat i přímým výpočtem rozepsáním kombinač&shy;ního čísla a využitím binomické věty:</p>
 
 <div class="facsimile" style="width:31.992em" data-crop="60,381,1802,1428,1915" data-label-masks=""><img src="assets/sazba/p060-381-1802.webp" loading="lazy" width="1047" height="113" alt=""><span class="transcript">n X n X (n −1)! (k −1)!(n −k)! pk−1qn−k = np, k n! k!(n −k)!pkqn−k = np E(X) = k=1 k=0</span></div>
 
@@ -1731,7 +1747,11 @@
 
 </details>
 
-<div class="facsimile" style="width:40.914em" data-crop="72,235,1914,1574,2264" data-label-masks=""><img src="assets/sazba/p072-235-1914.webp" loading="lazy" width="1339" height="350" alt=""><span class="transcript">Poznámka 3.80. Předchozí věta: Pokud X ∼N(µ, σ2), pak Z = X−µ σ ∼N(0, 1). se používá pro získání hodnot distribuční funkce X z tabulek pro standardní normální veličinu Z: X −µ σ ≤x −µ  FX(x) = P(X ≤x) = P σ Z ≤x −µ x −µ    . = P = Φ σ σ</span></div>
+<div class="admonition note"><p class="admonition-title">Poznámka 3.80.</p>
+
+<div class="facsimile" style="width:40.914em" data-crop="72,235,1917,1574,2264" data-label-masks="8,3,153,35 153,3,167,35 167,3,225,35 225,3,235,35"><img src="assets/sazba/p072-235-1917.webp" loading="lazy" width="1339" height="347" alt=""><span class="transcript">Předchozí věta: Pokud X ∼N(µ, σ2), pak Z = X−µ σ ∼N(0, 1). se používá pro získání hodnot distribuční funkce X z tabulek pro standardní normální veličinu Z: X −µ σ ≤x −µ  FX(x) = P(X ≤x) = P σ Z ≤x −µ x −µ    . = P = Φ σ σ</span></div>
+
+</div>
 
 <a class="source-page" id="strana-73" href="assets/BI-PST-Textbook.pdf#page=73">Strana 73</a>
 

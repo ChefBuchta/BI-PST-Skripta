@@ -21,7 +21,7 @@ EDITION = "f2d95f7902e5bdfdc368f5b3e2c9cb036e53f5f2e1f0b6284c69921f80ed0d4a"
 SCALE = 3
 BODY_TOP, BODY_BOTTOM = 88, 761.8
 KINDS = {"Definice": "definition", "Věta": "theorem", "Lemma": "theorem",
-         "Příklad": "example", "Příklady": "example"}
+         "Příklad": "example", "Příklady": "example", "Poznámka": "note", "Poznámky": "note"}
 LABEL = re.compile(r"^(Definice|Věta|Lemma|Příklady?|Příklad|Poznámka)\s+\d+\.\d+\.?")
 
 
@@ -132,9 +132,12 @@ def events_for(page: pdf.Page, lines: list[Line], drawings: list, sections: list
         match = LABEL.match(line.text)
         font = line.spans[0]["font"]
         kind = label = ""
-        if match and "Bold" in font:
+        if match and ("Bold" in font or match[1] == "Poznámka"):
             kind = KINDS.get(match[1], "plain")
             label = match[0] if kind != "plain" else ""
+        elif line.text.startswith(("Poznámka:", "Poznámky:")):
+            kind = "note"
+            label = line.text.partition(":")[0] + ":"
         elif line.text.startswith(("Důkaz.", "Důkaz věty – pokračování.", "Důkaz –")):
             kind = "proof"
             label = line.text.partition(".")[0] + "." if "Italic" in font else "Důkaz"
@@ -351,9 +354,14 @@ class Reader:
         self.assets.mkdir(parents=True, exist_ok=True)
 
     def close(self):
-        if self.kind:
+        if self.kind == "example" and self.out[-1].startswith('<div class="admonition example">'):
+            # A topic heading can immediately precede the numbered example it introduces.
+            title = self.out.pop().split('class="admonition-title">', 1)[1][:-4]
+            tag = f"h{self.section_level + 1}"
+            self.out.append(f'<{tag} class="topic-heading">{title}</{tag}>')
+        elif self.kind:
             self.out.append("</details>" if self.kind == "proof" else "</div>")
-            self.kind = ""
+        self.kind = ""
 
     def event(self, event: Event, page_link: str = ""):
         if event.kind == "end-proof" and self.kind != "proof":

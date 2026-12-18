@@ -3,6 +3,7 @@
   --md-code-font: Consolas, monospace;
 }
 .md-typeset { line-height: 1.65; }
+.md-typeset .note > .admonition-title { background: #385973; color: white !important; }
 .md-typeset .example > .admonition-title { background: #ffce58; color: #332700 !important; }
 .md-typeset .theorem > .admonition-title { background: #2563ae !important; }
 .md-typeset .admonition-title::after { display: none; }

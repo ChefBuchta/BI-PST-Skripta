@@ -125,9 +125,11 @@
 
 <a class="source-page" id="strana-126" href="assets/BI-PST-Textbook.pdf#page=126">Strana 126</a>
 
-<h4 class="topic-heading"><strong>Poznámky a shrnutí</strong></h4>
+<div class="admonition note"><p class="admonition-title">Poznámky a shrnutí</p>
 
 <div class="facsimile" style="width:23.192em" data-crop="126,530,399,1289,1013" data-label-masks=""><img src="assets/sazba/p126-530-399.webp" loading="lazy" width="759" height="614" alt=""><span class="transcript">¯ Xn−µ σ/√n ∼N(0, 1) Z = Oboustrann´y 1 −α α/2 α/2 0 zα/2 −zα/2 = z1−α/2 Jednostrann´y 1 −α α 0 zα −∞</span></div>
+
+</div>
 
 <div class="admonition example"><p class="admonition-title">Příklad 8.3 <span class="statement-name">(– IQ žáků 8.třídy)<strong>.</strong></span></p>
 
@@ -298,7 +300,7 @@
 
 <a class="source-page" id="strana-130" href="assets/BI-PST-Textbook.pdf#page=130">Strana 130</a>
 
-<h4 class="topic-heading"><strong>Poznámky a shrnutí</strong></h4>
+<div class="admonition note"><p class="admonition-title">Poznámky a shrnutí</p>
 
 <div class="facsimile" style="width:40.914em" data-crop="130,235,399,1574,566" data-label-masks=""><img src="assets/sazba/p130-235-399.webp" loading="lazy" width="1339" height="167" alt=""><span class="transcript">V důsledku centrální limitní věty můžeme pro velké n stejné intervaly spolehlivosti použít přibližně i pro náhodný výběr z libovolného rozdělení. Uvažujme náhodný výběr X1, . . . , Xn z rozdělení s E Xi = µ a var Xi = σ2 a předpoklá- dejme, že neznáme rozptyl σ2.</span></div>
 
@@ -324,6 +326,8 @@
 <ul class="reading-list" role="list">
 <li><span class="item-marker" aria-hidden="true">•</span> V limitě <em>n</em> → +∞ obě rozdělení (a tedy i kritické hodnoty) splývají.</li>
 </ul>
+
+</div>
 
 <div class="admonition example"><p class="admonition-title">Příklad 8.10 <span class="statement-name">(– hmotnost kaprů)<strong>.</strong></span></p>
 
