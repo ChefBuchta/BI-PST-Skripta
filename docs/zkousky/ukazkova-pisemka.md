@@ -4,13 +4,18 @@
 
 ## 1. Ranní běh
 
-Spolubydlící chodívá ráno běhat, ne však každý den. Když je venku slunečno, jde určitě, když je zataženo, jde s pravděpodobností 50 % a když prší, jde s pravděpodobností 20 %. Z dlouhodobého sledování víme, že je v našem městě 30 % dní slunečno, 40 % zataženo a 30 % deštivo.
+Spolubydlící chodívá ráno běhat, ne však každý den.<br>
+Když je venku slunečno, jde určitě, když je zataženo, jde s pravděpodobností 50 % a když prší, jde s pravděpodobností 20 %.<br>
+Z dlouhodobého sledování víme, že je v našem městě 30 % dní slunečno, 40 % zataženo a 30 % deštivo.
 
 **(a)** Spočtěte dlouhodobý podíl dní, kdy jde spolubydlící běhat.
 
-**(b)** Spolubydlící právě přišel z běhání, čímž nás probudil. Jaká je pravděpodobnost, že je venku slunečno?
+**(b)** Spolubydlící právě přišel z běhání, čímž nás probudil.<br>
+Jaká je pravděpodobnost, že je venku slunečno?
 
 ??? proof "Řešení"
+    - Větev stromu pro jeden typ počasí má dvě části: jak často takové ráno nastane a jak často při něm spolubydlící běží.
+    - Když víme, že běžel, porovnáváme zastoupení těchto větví už jen mezi rány s během.
     - Pokusem je pozorování jednoho náhodně vybraného rána.
     - Elementární výsledek je dvojice (počasí, běh).
     - Ω = {slunečno, zataženo, déšť} × {běžel, neběžel}.
@@ -43,6 +48,8 @@ Předpokládejme, že doba čekání na autobus (v minutách) má spojité rozd�
 **(c)** Najděte takovou hodnotu *t*, aby doba čekání na autobus byla menší než *t* s pravděpodobností 50 %.
 
 ??? proof "Řešení"
+    - Hustota určuje pravděpodobnost plochou pod grafem, takže tutéž funkci v každé části integrujeme trochu jinak.
+    - Pro normalizaci chceme celou plochu, pro střední dobu čekání vážíme hustotu časem a pro medián hledáme bod, kde jsme nasčítali polovinu plochy.
     - Ω = [3, ∞).
     - Výsledkem pozorování je doba čekání ω v minutách.
     - Náhodná veličina X(ω) = ω měří tuto dobu v minutách.
@@ -68,13 +75,17 @@ Předpokládejme, že doba čekání na autobus (v minutách) má spojité rozd�
 
 ## 3. Momenty a korelace
 
-Nechť X je náhodná veličina, pro kterou E(X) = 0, E(X²) = 1, E(X³) = 0, E(X⁴) = 3. Nechť Y = 1 + 3X + X².
+Nechť X je náhodná veličina, pro kterou E(X) = 0, E(X²) = 1, E(X³) = 0, E(X⁴) = 3.<br>
+Nechť Y = 1 + 3X + X².
 
 **(a)** Najděte E Y a var Y.
 
 **(b)** Najděte korelační koeficient X a Y, tedy ρ(X, Y).
 
 ??? proof "Řešení"
+    - Y je polynom v X, a tak lze všechny potřebné střední hodnoty sestavit ze zadaných momentů.
+    - Pro E(Y²) vznikne po umocnění člen X⁴, což vysvětluje, proč v zadání dostáváme i čtvrtý moment.
+
     **(a)**
 
     - Z linearity střední hodnoty dostaneme E(Y) = 1 + 3E(X) + E(X²) = **2**.
@@ -93,13 +104,18 @@ Nechť X je náhodná veličina, pro kterou E(X) = 0, E(X²) = 1, E(X³) = 0, E(
 
 ## 4. Průměr náhodných znamének
 
-Automat generuje náhodnou posloupnost skládající se z čísel −1 a 1. Obě hodnoty jsou stejně pravděpodobné, výsledky generování jsou nezávislé. Zkoumáme průměr těchto hodnot.
+Automat generuje náhodnou posloupnost skládající se z čísel −1 a 1.<br>
+Obě hodnoty jsou stejně pravděpodobné, výsledky generování jsou nezávislé.<br>
+Zkoumáme průměr těchto hodnot.
 
 **(a)** Určete střední hodnotu a rozptyl průměru n takto vygenerovaných čísel.
 
-**(b)** Kolik čísel musíme vygenerovat, aby byl jejich průměr mezi −1/4 a 1/4 s pravděpodobností 80 %? Použijte CLV!
+**(b)** Kolik čísel musíme vygenerovat, aby byl jejich průměr mezi −1/4 a 1/4 s pravděpodobností 80 %?<br>
+Použijte CLV!
 
 ??? proof "Řešení"
+    - Kladné a záporné výsledky se v průměru vyrovnávají, ale v krátké posloupnosti může jedno znaménko snadno převládnout.
+    - Velikost tohoto kolísání zachycuje směrodatná odchylka průměru, která s počtem nezávislých znamének klesá jako 1/√n.
     - Ω = {−1, 1}ⁿ.
     - Každá posloupnost má díky nezávislosti pravděpodobnost 2<sup>−n</sup>.
     - Veličina Xᵢ je i-tý člen posloupnosti a X̄ₙ = (X₁ + ⋯ + Xₙ)/n.
@@ -124,13 +140,21 @@ Automat generuje náhodnou posloupnost skládající se z čísel −1 a 1. Obě
 
 ## 5. Rozptyl délky trámů
 
-Výrobní linka vyrábí dřevěné trámy o nominální (střední) délce 250 cm. Rozptyl jejich délky by neměl překročit 1 cm². Předpokládáme, že délky trámů jsou normálně rozdělené a nezávislé. Na základě výběru 16 trámů jsme spočítali výběrový průměr a rozptyl jako X̄ₙ = 253 a sₙ² = 2.
+Výrobní linka vyrábí dřevěné trámy o nominální (střední) délce 250 cm.<br>
+Rozptyl jejich délky by neměl překročit 1 cm².<br>
+Předpokládáme, že délky trámů jsou normálně rozdělené a nezávislé.<br>
+Na základě výběru 16 trámů jsme spočítali výběrový průměr a rozptyl jako X̄ₙ = 253 a sₙ² = 2.
 
 **(a)** Nalezněte 90% oboustranný interval spolehlivosti pro rozptyl délky trámů.
 
-**(b)** Navrhněte a proveďte test, na základě kterého se rozhodneme, jestli je potřeba linku seřídit. Postupujte tak, aby pravděpodobnost chyby prvního druhu byla 5 %. Popište přesně jak a proč jste se rozhodli. Pro výpočty použijte vhodné zaokrouhlení.
+**(b)** Navrhněte a proveďte test, na základě kterého se rozhodneme, jestli je potřeba linku seřídit.<br>
+Postupujte tak, aby pravděpodobnost chyby prvního druhu byla 5 %.<br>
+Popište přesně jak a proč jste se rozhodli.<br>
+Pro výpočty použijte vhodné zaokrouhlení.
 
 ??? proof "Řešení"
+    - Úloha se ptá na proměnlivost délky jednotlivých trámů, proto pracujeme se čtverci odchylek naměřených délek od výběrového průměru.
+    - Při rozhodování o seřízení zajímá výrobce překročení povolené variability, takže proti běžnému provozu svědčí pouze horní chvost.
     - Pro nezávislý výběr z normálního rozdělení má (n − 1)Sₙ²/σ² rozdělení χ² s n − 1 = 15 stupni volnosti.
     - Označme qₚ jeho dolní p-kvantil.
     - Pozorovaná hodnota čitatele je 15 · 2 = 30.
@@ -166,6 +190,9 @@ Nechť X₁, …, Xₙ je náhodný výběr z rozdělení s neznámým parametre
 *Nápověda ze zadání.* Hustota N(μ, σ²) je pro x ∈ ℝ rovna f(x) = (1/√(2πσ²)) exp(−(x − μ)²/(2σ²)).
 
 ??? proof "Řešení"
+    - Představ si dvě možné hodnoty θ a tutéž sadu naměřených dat: vyšší věrohodnost získá hodnota θ, při které model přiřadí těmto datům větší součin hustot.
+    - U normálního modelu se známým rozptylem jde zároveň o hledání středu, kolem něhož je součet čtverců odchylek měření nejmenší.
+
     **(a)**
 
     - Určíme množinu přípustných parametrů Θ a zapíšeme hustotu f(x; θ), případně pravděpodobnostní funkci pro diskrétní data.
