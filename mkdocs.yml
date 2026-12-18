@@ -42,6 +42,15 @@ nav:
   - Organizace předmětu: organizace.md
   - Zkoušky:
       - zkousky/index.md
+      - "21. 1. 2026": zkousky/2026-01-21.md
+      - "17. 12. 2025": zkousky/2025-12-17.md
+      - "7. 1. 2025": zkousky/2025-01-07.md
+      - "7. 2. 2023": zkousky/2023-02-07.md
+      - "10. 1. 2023": zkousky/2023-01-10.md
+      - "5. 1. 2023": zkousky/2023-01-05.md
+      - "19. 1. 2022": zkousky/2022-01-19.md
+      - "5. 1. 2022": zkousky/2022-01-05.md
+      - "20. 12. 2021": zkousky/2021-12-20.md
       - Ukázková písemka: zkousky/ukazkova-pisemka.md
   - 1. Základní pojmy pravděpodobnosti: kapitola-01.md
   - 2. Podmíněná pravděp. a nezávislost: kapitola-02.md
