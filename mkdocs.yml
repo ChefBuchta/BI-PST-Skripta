@@ -2,6 +2,8 @@ site_name: BI-PST
 site_url: https://chefbuchta.github.io/BI-PST-Skripta/
 site_description: Pravděpodobnost a statistika – skripta FIT ČVUT
 use_directory_urls: false
+hooks:
+  - tools/navigation.py
 theme:
   name: material
   language: cs

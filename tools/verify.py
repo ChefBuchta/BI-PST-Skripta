@@ -76,6 +76,9 @@ class Article(HTMLParser):
         if tag == "article":
             self.active = False
 
+    def full_text(self):
+        return compact("".join("".join(parts) for parts in self.text.values()))
+
 
 def verify(source: Path, site: Path) -> None:
     for path in (source, SOURCE, site / "assets/BI-PST-Textbook.pdf"):
@@ -84,9 +87,11 @@ def verify(source: Path, site: Path) -> None:
     pages = {}
     crops = defaultdict(list)
     articles = {file.name: Article(file) for file in files}
+    subsections = {file.name: Article(file) for file in site.glob("oddil-*.html")}
+    destinations = articles | subsections
     index = json.loads((site / "search/search_index.json").read_text(encoding="utf-8"))
     indexed = {doc["location"].partition("#")[0] for doc in index["docs"]}
-    assert {*articles, "index.html"} <= indexed, "Chybějící kapitola v indexu vyhledávání."
+    assert {*destinations, "index.html"} <= indexed, "Chybějící stránka v indexu vyhledávání."
     cards = Counter()
     for article in articles.values():
         cards.update(article.cards)
@@ -106,9 +111,10 @@ def verify(source: Path, site: Path) -> None:
         outline = doc.get_toc(False)
         links = [(p, link) for p in list(doc)[:4] for link in p.get_links()]
         assert len(links) == len(cover.toc) == len(outline)
+        subsection_texts = defaultdict(list)
         for (page, link), (url, label), (level, _, target, dest) in zip(links, cover.toc, outline):
             file, anchor = url.split("#")
-            assert anchor in articles[file].anchors
+            assert anchor in destinations[file].anchors
             assert dest["nameddest"] == link["nameddest"]
             assert anchor == dest["nameddest"].replace("*", "-star").replace(".", "-")
             # Compare the label and the printed page number independently of the outline.
@@ -117,7 +123,14 @@ def verify(source: Path, site: Path) -> None:
             right = next(w[4] for w in page.get_text("words") if w[0] > 497 and w[4].isdigit()
                          and box.y0 <= (w[1] + w[3]) / 2 <= box.y1)
             assert compact(label) == compact(printed + right) and int(right) == target, label
-            assert f"strana-{target}" in articles[file].anchors
+            assert f"strana-{target}" in destinations[file].anchors
+            if anchor.startswith(("subsection-", "subsubsection-")):
+                chapter, subsection = anchor.split("-")[1:3]
+                assert file == f"oddil-{chapter}-{subsection}.html", url
+                if level == 2:
+                    subsection_texts[f"kapitola-{int(chapter):02}.html"].append(subsections[file].full_text())
+        for chapter, parts in subsection_texts.items():
+            assert articles[chapter].full_text().endswith("".join(parts)), chapter
         for number, actual in pages.items():
             page = doc[number - 1]
             lines = [line for b in page.get_text("dict")["blocks"] if "lines" in b

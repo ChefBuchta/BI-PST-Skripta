@@ -12,7 +12,7 @@ python -m venv .venv
 .\.venv\Scripts\python -m mkdocs serve
 ```
 
-Čtečku otevři na [localhostu na portu 8000](http://127.0.0.1:8000/). V levém menu vybereš kapitolu, v jejím obsahu konkrétní oddíl. Číslo strany ve výkladu otevírá totéž místo v původním PDF.
+Čtečku otevři na [localhostu na portu 8000](http://127.0.0.1:8000/). V levém menu rozbal kapitolu a vyber podkapitolu, například **3.2 Diskrétní náhodné veličiny**. Mezi podkapitolami můžeš přecházet také šipkami v zápatí. Pro souvislé čtení vyber **Celá kapitola**. Číslo strany ve výkladu otevírá totéž místo v původním PDF.
 
 Statický web pro běžný webový server sestavíš příkazem `.\.venv\Scripts\python -m mkdocs build --strict`. Výstup najdeš ve složce `site`.
 
