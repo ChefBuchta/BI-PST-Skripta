@@ -15,11 +15,13 @@ def on_files(files, *, config):
         if not isinstance(path, str) or not re.fullmatch(r"kapitola-\d+\.md", path):
             continue
 
-        source = files.get_file_from_path(path).content_string
+        chapter = files.get_file_from_path(path)
+        source = chapter.content_string
         headings = list(SUBSECTION.finditer(source))
         if not headings:
             continue
-        children = [{"Celá kapitola": path}]
+        files.remove(chapter)
+        children = []
         item[title] = children
         page_marker = PAGE_MARKER.findall(source[:headings[0].start()])[-1]
 
@@ -33,22 +35,22 @@ def on_files(files, *, config):
 
             name, number = heading.groups()
             uri = f"oddil-{number}.md"
-            body = re.sub(r"^### ", "## ", body, flags=re.MULTILINE)
-            content = f"# {name} {{#subsection-{number}}}\n\n{page_marker}\n\n{body}\n"
+            if i == 0:
+                # The introduction can include text and illustrations before the first subsection.
+                content = source[:heading.end()] + "\n\n" + body
+            else:
+                body = re.sub(r"^### ", "## ", body, flags=re.MULTILINE)
+                content = f"{page_marker}\n\n# {name} {{#subsection-{number}}}\n\n{body}\n"
             files.append(File.generated(config, uri, content=content))
             children.append({name: uri})
             if markers:
                 page_marker = markers[-1]
 
 
-def on_page_markdown(markdown, *, page, **kwargs):
-    if re.fullmatch(r"kapitola-\d+\.md", page.file.src_uri):
-        # Index the chapter introduction here and each subsection on its own page.
-        return re.sub(r"\{#(sub(?:sub)?section-[\d-]+)\}", r"{#\1 data-search-exclude=true}", markdown)
-
-
 def on_page_content(html, **kwargs):
     # The printed contents and exercise solutions refer to headings in the full chapters.
+    html = re.sub(r'href="kapitola-\d+\.html#section-(\d+)"',
+                  r'href="oddil-\1-1.html#section-\1"', html)
     return re.sub(
         r'href="((?:\.\./)*)kapitola-\d+\.html#(sub(?:sub)?section-(\d+-\d+)(?:-\d+)?)"',
         r'href="\1oddil-\3.html#\2"',

@@ -30,7 +30,7 @@ Spolubydlící chodívá ráno běhat, ne však každý den. Když je venku slun
     - Ze všech rán připadá na slunečné ráno s během podíl 0,30 a na ráno s během podíl 0,56.
     - Bayesova věta dává P(S | B) = P(B | S)P(S)/P(B) = 0,30/0,56 = **15/28 ≈ 53,6 %**.
 
-    [Rozklad pravděpodobnosti a Bayesova věta](../kapitola-02.md#subsubsection-2-1-1)
+    [Rozklad pravděpodobnosti a Bayesova věta](../oddil-2-1.md#subsubsection-2-1-1)
 
 ## 2. Čekání na autobus
 
@@ -64,7 +64,7 @@ Předpokládejme, že doba čekání na autobus (v minutách) má spojité rozd�
     - Položením 1 − 9/t² = 1/2 dostaneme t² = 18.
     - V oboru dob čekání leží **t = √18 ≈ 4,24 minuty**.
 
-    [Spojité náhodné veličiny a hustota](../kapitola-03.md#subsection-3-3)
+    [Spojité náhodné veličiny a hustota](../oddil-3-3.md#subsection-3-3)
 
 ## 3. Momenty a korelace
 
@@ -89,7 +89,7 @@ Nechť X je náhodná veličina, pro kterou E(X) = 0, E(X²) = 1, E(X³) = 0, E(
     - Kovariance je proto cov(X, Y) = E(XY) − E(X)E(Y) = 3.
     - Protože var X = 1 − 0² = 1, po vydělení oběma směrodatnými odchylkami dostaneme **ρ(X, Y) = 3/√11 ≈ 0,905**.
 
-    [Kovariance a korelace](../kapitola-04.md#subsection-4-4)
+    [Kovariance a korelace](../oddil-4-4.md#subsection-4-4)
 
 ## 4. Průměr náhodných znamének
 
@@ -120,7 +120,7 @@ Automat generuje náhodnou posloupnost skládající se z čísel −1 a 1. Obě
     - Vychází n ≈ (4 · 1,2816)² ≈ 26,28.
     - Zaokrouhlením nahoru dostaneme podle požadované aproximace **27 čísel**.
 
-    [Centrální limitní věta](../kapitola-05.md#subsection-5-4)
+    [Centrální limitní věta](../oddil-5-4.md#subsection-5-4)
 
 ## 5. Rozptyl délky trámů
 
@@ -141,7 +141,7 @@ Výrobní linka vyrábí dřevěné trámy o nominální (střední) délce 250 
     - Vyřešením nerovností pro σ² se pořadí kvantilů ve jmenovateli obrátí.
     - Interval je (30/24,996; 30/7,261) ≈ **(1,20; 4,13) cm²**.
 
-    [Intervalové odhady](../kapitola-08.md)
+    [Intervalové odhady](../oddil-8-1.md)
 
     **(b)**
 
@@ -153,7 +153,7 @@ Výrobní linka vyrábí dřevěné trámy o nominální (střední) délce 250 
     - Pozorujeme T = 30 > 24,996, tedy **zamítáme H₀ a doporučujeme linku seřídit**.
     - Stejný závěr dává jednostranná 95% dolní mez 30/24,996 ≈ 1,20 cm², která už překračuje přípustný rozptyl.
 
-    [Testy o parametrech normálního rozdělení](../kapitola-09.md#subsection-9-3)
+    [Testy o parametrech normálního rozdělení](../oddil-9-3.md#subsection-9-3)
 
 ## 6. Maximální věrohodnost
 
@@ -187,4 +187,4 @@ Nechť X₁, …, Xₙ je náhodný výběr z rozdělení s neznámým parametre
     - Druhá derivace ℓ″(θ) = −n je záporná pro každé θ.
     - Jde tedy o globální maximum a **odhadem střední hodnoty je výběrový průměr θ̂ = X̄ₙ**.
 
-    [Metoda maximální věrohodnosti](../kapitola-07.md#subsection-7-4)
+    [Metoda maximální věrohodnosti](../oddil-7-4.md#subsection-7-4)
