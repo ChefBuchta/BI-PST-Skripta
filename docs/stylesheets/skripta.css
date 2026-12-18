@@ -153,5 +153,3 @@ article.md-typeset :is(ul, ol).reading-list > li {
     padding-inline: .8rem;
   }
 }
-
-.exam-pdf { width: 100%; height: 75vh; border: 0; }
