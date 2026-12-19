@@ -1,5 +1,9 @@
 # Zkoušky
 
+[10 cvičných testů · 60 úloh s řešením](cvicny-test.md)
+
+## Zkouškové termíny
+
 - [21. 1. 2026](2026-01-21.md)
 - [17. 12. 2025](2025-12-17.md)
 - [7. 1. 2025](2025-01-07.md)

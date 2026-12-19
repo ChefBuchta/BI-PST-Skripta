@@ -42,6 +42,18 @@ nav:
   - Organizace předmětu: organizace.md
   - Zkoušky:
       - zkousky/index.md
+      - Cvičné testy:
+          - Přehled variant: zkousky/cvicny-test.md
+          - Cvičný test 1: zkousky/cvicny-test-01.md
+          - Cvičný test 2: zkousky/cvicny-test-02.md
+          - Cvičný test 3: zkousky/cvicny-test-03.md
+          - Cvičný test 4: zkousky/cvicny-test-04.md
+          - Cvičný test 5: zkousky/cvicny-test-05.md
+          - Cvičný test 6: zkousky/cvicny-test-06.md
+          - Cvičný test 7: zkousky/cvicny-test-07.md
+          - Cvičný test 8: zkousky/cvicny-test-08.md
+          - Cvičný test 9: zkousky/cvicny-test-09.md
+          - Cvičný test 10: zkousky/cvicny-test-10.md
       - "21. 1. 2026": zkousky/2026-01-21.md
       - "17. 12. 2025": zkousky/2025-12-17.md
       - "7. 1. 2025": zkousky/2025-01-07.md
